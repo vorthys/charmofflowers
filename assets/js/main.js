@@ -176,6 +176,7 @@
         if (vis) shown++;
         var name = (it.name && (it.name[L] || it.name.cs)) || '';
         var flowers = (it.flowers && (it.flowers[L] || it.flowers.cs)) || '';
+        var desc = (it.desc && (it.desc[L] || it.desc.cs)) || '';
         var price = (it.price && (it.price[L] || it.price.cs)) || '';
         var alt = (it.alt && (it.alt[L] || it.alt.cs)) || '';
         var tagKey = TAGS[it.tag];
@@ -210,6 +211,7 @@
           '<div class="kat-item__body">' +
           '<h3 class="kat-item__t">' + esc(name) + '</h3>' +
           '<p class="kat-item__f">' + esc(flowers) + '</p>' +
+          (desc ? '<p class="kat-item__d">' + esc(desc) + '</p>' : '') +
           '<div class="kat-item__row">' +
           '<span class="kat-item__price">' + esc(price) + '</span>' +
           '<a class="kat-item__go" href="' + esc(cta) + '">' + esc(UI[L].cta) + '</a>' +

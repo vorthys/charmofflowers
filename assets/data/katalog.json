@@ -61,8 +61,8 @@
         "uk": "Довірюсь флористці"
       },
       "flowers": {
-        "cs": "řeknete rozpočet a příležitost — květiny vybereme my",
-        "uk": "назвіть бюджет і привід — квіти оберемо ми"
+        "cs": "vaše příležitost · váš rozpočet",
+        "uk": "ваш привід · ваш бюджет"
       },
       "alt": {
         "cs": "",
@@ -77,7 +77,11 @@
       "tag": "",
       "cat": "kytice",
       "visible": true,
-      "always": true
+      "always": true,
+      "desc": {
+        "cs": "Řeknete příležitost, rozpočet a pro koho kytice je — a my ji složíme z toho nejkrásnějšího, co ten den ve studiu máme.",
+        "uk": "Скажіть привід, бюджет і для кого букет — і ми зберемо його з найкрасивішого, що є в студії того дня."
+      }
     },
     {
       "id": "jiriny",
@@ -108,7 +112,11 @@
       ],
       "tag": "season",
       "cat": "kytice",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Jiřiny z konce léta v lehkém papíru — kytice, která vypadá, jako by právě přišla ze zahrady. Vážeme z denní nabídky.",
+        "uk": "Жоржини кінця літа в легкому папері — букет, наче щойно з саду. Збираємо з денної пропозиції."
+      }
     },
     {
       "id": "pivonkove-ruze-grand",
@@ -138,7 +146,11 @@
       ],
       "tag": "",
       "cat": "kytice",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Velkorysá náruč trsových pivoňkových růží — dárek, který nepotřebuje slova. Odstín vybereme podle sezóny, od pudrové po sytě růžovou.",
+        "uk": "Щедрий оберемок кущових півонієвих троянд — подарунок, якому не потрібні слова. Відтінок підберемо за сезоном, від пудрового до насичено-рожевого."
+      }
     },
     {
       "id": "anthurie",
@@ -168,7 +180,11 @@
       ],
       "tag": "",
       "cat": "kytice",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Výrazná kytice s anthuriemi pro ty, kdo se nebojí barvy. Skvěle drží tvar i po týdnu ve váze.",
+        "uk": "Виразний букет з антуріумами для тих, хто не боїться кольору. Чудово тримає форму навіть за тиждень у вазі."
+      }
     },
     {
       "id": "bile-pivonkove-ruze",
@@ -198,7 +214,11 @@
       ],
       "tag": "",
       "cat": "kytice",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Bílé trsové růže v krémovém balení — tichá elegance, která se hodí ke gratulaci i k díkům.",
+        "uk": "Білі кущові троянди в кремовому пакуванні — тиха елегантність, що пасує і до привітання, і до подяки."
+      }
     },
     {
       "id": "hortenzie",
@@ -228,7 +248,11 @@
       ],
       "tag": "season",
       "cat": "kytice",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Nadýchané hortenzie, které zaplní celou náruč. Barvu — modrou, růžovou nebo bílou — vybereme podle denní nabídky.",
+        "uk": "Пишні гортензії, що заповнюють цілий оберемок. Колір — блакитний, рожевий чи білий — підберемо за денною пропозицією."
+      }
     },
     {
       "id": "gerbery-a-ruze",
@@ -258,7 +282,11 @@
       ],
       "tag": "",
       "cat": "kytice",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Veselá kytice z gerber a růží, která rozsvítí den. Malá pozornost s velkou radostí — připravíme na počkání.",
+        "uk": "Веселий букет із гербер і троянд, що освітлює день. Маленький знак уваги з великою радістю — зберемо, поки чекаєте."
+      }
     },
     {
       "id": "podzimni-vazba",
@@ -288,7 +316,11 @@
       ],
       "tag": "season",
       "cat": "kytice",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Podzim v jedné kytici: teplé tóny, kaly a barevné listí, převázané stuhou. Složení se mění s tím, co zrovna kvete.",
+        "uk": "Осінь в одному букеті: теплі тони, кали й кольорове листя, перев’язані стрічкою. Склад змінюється разом із тим, що саме квітне."
+      }
     },
     {
       "id": "slunecnice",
@@ -318,7 +350,11 @@
       ],
       "tag": "season",
       "cat": "kytice",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Slunečnice s heřmánkem a delphiniem — kytice, co voní létem. Nejveselejší dárek, jaký u nás najdete.",
+        "uk": "Соняшники з ромашкою та дельфініумом — букет, що пахне літом. Найвеселіший подарунок, який у нас є."
+      }
     },
     {
       "id": "kvetinovy-box",
@@ -348,7 +384,11 @@
       ],
       "tag": "box",
       "cat": "box",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Květiny v pevném boxu se vzkazem — nepotřebují vázu a přežijí i cestu přes celé město. Oblíbená volba k doručení do práce.",
+        "uk": "Квіти в міцній коробці з листівкою — їм не потрібна ваза, і вони переживуть дорогу через усе місто. Улюблений вибір для доставки на роботу."
+      }
     },
     {
       "id": "svatebni-eustomy",
@@ -377,7 +417,11 @@
       ],
       "tag": "wedding",
       "cat": "svatba",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Vzdušná svatební kytice z eustom a frézií. Na konzultaci projdeme šaty, styl i barvy — kytice bude sedět právě vám.",
+        "uk": "Повітряний весільний букет з еустом і фрезій. На консультації розберемо сукню, стиль і кольори — букет пасуватиме саме вам."
+      }
     },
     {
       "id": "svatebni-ruze",
@@ -406,7 +450,11 @@
       ],
       "tag": "wedding",
       "cat": "svatba",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Klasika, která nezklame: krémové růže s frézií. Uvážeme ji tak, aby vydržela celý svatební den.",
+        "uk": "Класика, що не підводить: кремові троянди з фрезією. Зберемо так, щоб букет витримав цілий весільний день."
+      }
     },
     {
       "id": "vyzdoba-prostoru",
@@ -435,7 +483,11 @@
       ],
       "tag": "decor",
       "cat": "vyzdoba",
-      "visible": true
+      "visible": true,
+      "desc": {
+        "cs": "Květiny pro salony, kavárny a akce — od stolních vazeb po výzdobu celého prostoru. Přijedeme, poradíme, nainstalujeme.",
+        "uk": "Квіти для салонів, кав’ярень і подій — від настільних композицій до оформлення цілого простору. Приїдемо, порадимо, встановимо."
+      }
     }
   ]
 }

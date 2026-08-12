@@ -1040,6 +1040,19 @@ section[id], main[id], [id="kontakt"] { scroll-margin-top: 84px; }
 .kat-item--fl .kat-item__row { border-top-color: rgba(219,217,134,.25); }
 .kat-item--fl:hover { border-color: var(--chartreuse); }
 
+/* popis kytice na karte — mluvi hlasem znacky, drzi se na tri radky */
+.kat-item__d {
+  margin: 0 0 .7rem;
+  font-size: .85rem;
+  line-height: 1.5;
+  color: var(--ink-60);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.kat-item--fl .kat-item__d { color: rgba(255,255,255,.72); }
+
 .kat-note {
   margin: clamp(1.6rem, 3vw, 2.2rem) 0 0;
   padding: 1rem 1.2rem;
