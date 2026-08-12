@@ -165,10 +165,12 @@ section[id], main[id], [id="kontakt"] { scroll-margin-top: 84px; }
 /* ---------- 3b. Dekorativní znak (tulipán z brand guide) ---------- */
 .orn {
   display: block;
-  /* vnější <svg> nemá viewBox (nese ho <symbol>) — poměr stran drží CSS */
-  aspect-ratio: 120 / 80;
+  /* vnější <svg> nemá viewBox (nese ho <symbol>) — poměr stran drží CSS.
+     Oficiální znak od designérky (Illustrator) je zhruba čtvercový
+     a kreslený tahem 0,5 — při našich velikostech tah zesilujeme. */
+  aspect-ratio: 100.8 / 100.51;
   height: auto;
-  fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round;
+  fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
 }
 .orn--divider {
   width: 58px; height: auto;
@@ -732,7 +734,9 @@ section[id], main[id], [id="kontakt"] { scroll-margin-top: 84px; }
 }
 /* přesný znak z brand guide — přes CSS masku, aby šel obarvit */
 .story__orn--znak {
-  aspect-ratio: 561 / 559;
+  /* oficialni vektor od designerky — kresba tahem, proto maska
+     potrebuje o neco vyssi kryti nez drivejsi vyplneny trasovany tvar */
+  aspect-ratio: 100.8 / 100.51;
   background: var(--chartreuse);
   -webkit-mask: url(../img/znak.svg) center / contain no-repeat;
   mask: url(../img/znak.svg) center / contain no-repeat;

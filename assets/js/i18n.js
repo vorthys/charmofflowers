@@ -228,13 +228,13 @@
       fmOk: 'Děkujeme! Poptávka odešla — ozveme se co nejdřív.',
 
       /* --- chat --- */
-      chatAria: 'Napište nám',
-      chatT: 'Napište nám',
+      chatAria: 'Objednat zde',
+      chatT: 'Objednat zde',
       chatSub: 'Odpovídáme během otevírací doby, obvykle do pár minut.',
       chatLive: 'Živý chat',
       chatCall: 'Zavolat 723 477 375',
       chatForm: 'Poptávkový formulář',
-      chatBtn: 'Napište nám',
+      chatBtn: 'Objednat zde',
       fCena: 'Cena',
       fPrilez: 'Příležitost',
 
@@ -453,13 +453,13 @@
       fmSend: 'Надіслати запит',
       fmOk: 'Дякуємо! Запит надіслано — відповімо якнайшвидше.',
 
-      chatAria: 'Напишіть нам',
-      chatT: 'Напишіть нам',
+      chatAria: 'Замовити тут',
+      chatT: 'Замовити тут',
       chatSub: 'Відповідаємо в години роботи, зазвичай за кілька хвилин.',
       chatLive: 'Живий чат',
       chatCall: 'Подзвонити 723 477 375',
       chatForm: 'Форма запиту',
-      chatBtn: 'Напишіть нам',
+      chatBtn: 'Замовити тут',
       fCena: 'Ціна',
       fPrilez: 'Привід',
 
