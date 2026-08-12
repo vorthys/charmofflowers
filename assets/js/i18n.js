@@ -77,7 +77,7 @@
       fact3L: 'Domluvíme se',
       fact3V: 'česky · anglicky · ukrajinsky',
       heroCap: 'Hortenzie · sezónní kytice',
-      heroAlt: 'Dvě kytice modrých hortenzií zabalené v bílém papíru',
+      heroAlt: 'Floristka s velkou kyticí modrých a růžových hortenzií pod světelným logem Charm of Flowers',
 
       /* --- služby --- */
       svcEyebrow: 'Co u nás pořídíte',
@@ -126,12 +126,12 @@
       igFollow: 'Sledovat na Instagramu',
       igUpd: 'galerie se obnovuje automaticky · aktualizováno',
       zoom: 'Zvětšit fotku',
-      g1: 'Velká kytice růžových pivoňkových růží před vchodem do květinářství',
-      g3: 'Nevěsta se svatební kyticí z krémových růží',
+      g1: 'Velká kytice růžových pivoňkových růží pod světelným logem studia',
+      g3: 'Velká kytice krémových a růžových pivoňkových růží u světelného nápisu Flowers',
       g4: 'Bílý květinový box Charm of Flowers s krémovými růžemi a eustomou',
-      g5: 'Kytice z anthurií, růží a kopretin před vchodem do květinářství',
-      g6: 'Svatební kytice z bílých eustom a eukalyptu v rukou nevěsty',
-      g10: 'Velká pastelová kytice z růží a karafiátů — koláž se záběrem páru s bílou kyticí',
+      g5: 'Floristka s kyticí červených anthurií, jiřin a růží u kamenné zdi',
+      g6: 'Vysoká bílá kytice z eustom a karafiátů pod světelným logem',
+      g10: 'Velká pastelová kytice z krémových trsových růží pod světelným logem',
 
       /* --- katalog --- */
       katEyebrow: 'Katalog',
@@ -311,7 +311,7 @@
       fact3L: 'Спілкуємось',
       fact3V: 'чеською · англійською · українською',
       heroCap: 'Гортензії · сезонний букет',
-      heroAlt: 'Два букети блакитних гортензій, загорнуті в білий папір',
+      heroAlt: 'Флористка з великим букетом блакитних і рожевих гортензій під світловим логотипом Charm of Flowers',
 
       svcEyebrow: 'Що у нас є',
       svcTitle: 'Чому варто завітати до нас',
@@ -357,12 +357,12 @@
       igFollow: 'Стежити в Instagram',
       igUpd: 'галерея оновлюється автоматично · оновлено',
       zoom: 'Збільшити фото',
-      g1: 'Великий букет рожевих півонієвих троянд перед входом до квіткової студії',
-      g3: 'Наречена з весільним букетом із кремових троянд',
+      g1: 'Великий букет рожевих півонієвих троянд під світловим логотипом студії',
+      g3: 'Великий букет кремових і рожевих півонієвих троянд біля світлового напису Flowers',
       g4: 'Біла квіткова коробка Charm of Flowers з кремовими трояндами та еустомою',
-      g5: 'Букет з антуріумів, троянд і ромашок перед входом до квіткової студії',
-      g6: 'Весільний букет із білих еустом та евкаліпта в руках нареченої',
-      g10: 'Великий пастельний букет із троянд і гвоздик — колаж із кадром пари з білим букетом',
+      g5: 'Флористка з букетом червоних антуріумів, жоржин і троянд біля кам’яної стіни',
+      g6: 'Високий білий букет з еустом і гвоздик під світловим логотипом',
+      g10: 'Великий пастельний букет із кремових кущових троянд під світловим логотипом',
 
       katEyebrow: 'Каталог',
       katTitle: 'Оберіть букет',
