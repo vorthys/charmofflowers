@@ -92,7 +92,7 @@
       svc4P: 'Vozíme každý den od 9:00 do 20:00. Čas doručení si zarezervujete dopředu, ať kytice dorazí ve správnou chvíli.',
       svc5T: 'Květinové předplatné',
       svc5P: 'Kytice pravidelně domů, do kanceláře nebo jako dárek — 2–4× měsíčně. Velikosti S 750 / M 1 200 / L 1 500 Kč.',
-      svcAlt: 'Podzimní kytice z růží, karafiátů a eukalyptu převázaná hedvábnou stuhou',
+      svcAlt: 'Velká podzimní kytice z růží, kal a barevných listů pod světelným logem Charm of Flowers',
 
       /* --- ceník --- */
       budEyebrow: 'Jak si objednat',
@@ -128,7 +128,7 @@
       zoom: 'Zvětšit fotku',
       g1: 'Velká kytice růžových pivoňkových růží před vchodem do květinářství',
       g3: 'Nevěsta se svatební kyticí z krémových růží',
-      g4: 'Květinový box Charm of Flowers s růžemi, hortenzií a gerberami',
+      g4: 'Bílý květinový box Charm of Flowers s krémovými růžemi a eustomou',
       g5: 'Kytice z anthurií, růží a kopretin před vchodem do květinářství',
       g6: 'Svatební kytice z bílých eustom a eukalyptu v rukou nevěsty',
       g10: 'Velká pastelová kytice z růží a karafiátů — koláž se záběrem páru s bílou kyticí',
@@ -325,7 +325,7 @@
       svc4P: 'Возимо щодня з 9:00 до 20:00. Час доставки бронюєте наперед, щоб букет приїхав вчасно.',
       svc5T: 'Квіткова підписка',
       svc5P: 'Букети регулярно — додому, в офіс або на подарунок, 2–4 рази на місяць. Розміри S 750 / M 1 200 / L 1 500 Kč.',
-      svcAlt: 'Осінній букет із троянд, гвоздик та евкаліпта, перев’язаний шовковою стрічкою',
+      svcAlt: 'Великий осінній букет із троянд, кал і кольорового листя під світловим логотипом Charm of Flowers',
 
       budEyebrow: 'Як замовити',
       budTitle: 'Достатньо назвати бюджет',
@@ -359,7 +359,7 @@
       zoom: 'Збільшити фото',
       g1: 'Великий букет рожевих півонієвих троянд перед входом до квіткової студії',
       g3: 'Наречена з весільним букетом із кремових троянд',
-      g4: 'Квіткова коробка Charm of Flowers із трояндами, гортензією та герберами',
+      g4: 'Біла квіткова коробка Charm of Flowers з кремовими трояндами та еустомою',
       g5: 'Букет з антуріумів, троянд і ромашок перед входом до квіткової студії',
       g6: 'Весільний букет із білих еустом та евкаліпта в руках нареченої',
       g10: 'Великий пастельний букет із троянд і гвоздик — колаж із кадром пари з білим букетом',

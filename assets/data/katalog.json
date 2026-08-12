@@ -173,8 +173,8 @@
     {
       "id": "bile-pivonkove-ruze",
       "img": "assets/img/gallery/kytice-03",
-      "w": 640,
-      "h": 1136,
+      "w": 1120,
+      "h": 1400,
       "name": {
         "cs": "Bílé pivoňkové růže",
         "uk": "Білі півонієві троянди"
@@ -184,8 +184,8 @@
         "uk": "кущові троянди в білому"
       },
       "alt": {
-        "cs": "Kytice bílých pivoňkových růží na pultu prodejny",
-        "uk": "Букет білих півонієвих троянд на прилавку студії"
+        "cs": "Kytice bílých pivoňkových růží v krémovém balení",
+        "uk": "Букет білих півонієвих троянд у кремовому пакуванні"
       },
       "tier": "t2",
       "price": {
@@ -233,8 +233,8 @@
     {
       "id": "gerbery-a-ruze",
       "img": "assets/img/gallery/kytice-10",
-      "w": 720,
-      "h": 1280,
+      "w": 1120,
+      "h": 1400,
       "name": {
         "cs": "Gerbery a růže",
         "uk": "Гербери та троянди"
@@ -244,8 +244,8 @@
         "uk": "гербери · троянди · зелень"
       },
       "alt": {
-        "cs": "Zákaznice s kyticí gerber a růží v prodejně pod světelným logem",
-        "uk": "Покупчиня з букетом гербер і троянд у студії під світловим логотипом"
+        "cs": "Kytice růžových gerber, růží a hledíků pod světelným logem studia",
+        "uk": "Букет рожевих гербер, троянд і ротиків під світловим логотипом студії"
       },
       "tier": "t1",
       "price": {
@@ -263,8 +263,8 @@
     {
       "id": "podzimni-vazba",
       "img": "assets/img/gallery/kytice-08",
-      "w": 720,
-      "h": 1280,
+      "w": 1120,
+      "h": 1400,
       "name": {
         "cs": "Podzimní vazba se stuhou",
         "uk": "Осіння композиція зі стрічкою"
@@ -274,8 +274,8 @@
         "uk": "троянди · гвоздики · евкаліпт"
       },
       "alt": {
-        "cs": "Podzimní kytice z růží, karafiátů a eukalyptu převázaná hedvábnou stuhou",
-        "uk": "Осінній букет із троянд, гвоздик та евкаліпта, перев’язаний шовковою стрічкою"
+        "cs": "Velká podzimní kytice z růží, kal a barevných listů pod světelným logem",
+        "uk": "Великий осінній букет із троянд, кал і кольорового листя під світловим логотипом"
       },
       "tier": "t2",
       "price": {
@@ -293,8 +293,8 @@
     {
       "id": "slunecnice",
       "img": "assets/img/gallery/kytice-11",
-      "w": 480,
-      "h": 640,
+      "w": 1120,
+      "h": 1400,
       "name": {
         "cs": "Slunečnice",
         "uk": "Соняшники"
@@ -304,8 +304,8 @@
         "uk": "соняшники · дельфіній · ромашка"
       },
       "alt": {
-        "cs": "Floristka za pultem prodejny se dvěma kyticemi ze slunečnic",
-        "uk": "Флористка за прилавком студії з двома букетами із соняшників"
+        "cs": "Floristka se dvěma kyticemi slunečnic pod světelným logem Charm of Flowers",
+        "uk": "Флористка з двома букетами соняшників під світловим логотипом Charm of Flowers"
       },
       "tier": "t2",
       "price": {
@@ -323,7 +323,7 @@
     {
       "id": "kvetinovy-box",
       "img": "assets/img/gallery/kytice-07",
-      "w": 788,
+      "w": 1120,
       "h": 1400,
       "name": {
         "cs": "Květinový box",
@@ -334,8 +334,8 @@
         "uk": "троянди · гортензія · гербери · листівка"
       },
       "alt": {
-        "cs": "Květinový box Charm of Flowers s růžemi, hortenzií a gerberami",
-        "uk": "Квіткова коробка Charm of Flowers із трояндами, гортензією та герберами"
+        "cs": "Bílý květinový box Charm of Flowers s krémovými růžemi a eustomou",
+        "uk": "Біла квіткова коробка Charm of Flowers з кремовими трояндами та еустомою"
       },
       "tier": "t3",
       "price": {
@@ -411,8 +411,8 @@
     {
       "id": "vyzdoba-prostoru",
       "img": "assets/img/gallery/kytice-12",
-      "w": 360,
-      "h": 640,
+      "w": 1120,
+      "h": 1400,
       "name": {
         "cs": "Květinová výzdoba prostoru",
         "uk": "Квіткове оформлення простору"
@@ -422,8 +422,8 @@
         "uk": "салони · кав’ярні · події"
       },
       "alt": {
-        "cs": "Květinová výzdoba na stolcích v kosmetickém salonu",
-        "uk": "Квіткове оформлення на столиках у косметичному салоні"
+        "cs": "Kytice v interiéru na konferenčním stolku v teplém večerním světle",
+        "uk": "Букет в інтер’єрі на журнальному столику в теплому вечірньому світлі"
       },
       "tier": "ind",
       "price": {
