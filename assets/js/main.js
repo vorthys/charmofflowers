@@ -205,11 +205,13 @@
             '<svg class="orn" focusable="false"><use href="#orn-tulip"/></svg></div>';
         }
 
+        /* fotka i nazev vedou na detail kytice; tmava karta bez fotky ne */
+        var href = (it.img && it.id) ? 'kytice?id=' + encodeURIComponent(it.id) : '';
         html +=
           '<article class="kat-item' + (it.img ? '' : ' kat-item--fl') + (vis ? '' : ' is-hidden') + '" data-i="' + i + '">' +
-          photo +
+          (href ? '<a class="kat-item__link" href="' + href + '">' + photo + '</a>' : photo) +
           '<div class="kat-item__body">' +
-          '<h3 class="kat-item__t">' + esc(name) + '</h3>' +
+          '<h3 class="kat-item__t">' + (href ? '<a href="' + href + '">' + esc(name) + '</a>' : esc(name)) + '</h3>' +
           '<p class="kat-item__f">' + esc(flowers) + '</p>' +
           (desc ? '<p class="kat-item__d">' + esc(desc) + '</p>' : '') +
           '<div class="kat-item__row">' +
@@ -275,6 +277,113 @@
           '<a href="https://www.instagram.com/charmofflowers.cz/">Instagramu</a>, ' +
           'nebo zavolejte +420 723 477 375.</p>';
       });
+  }
+
+
+  /* ---- detail kytice (kytice.html?id=…) ----
+     Sklada se z tychz dat jako katalog, takze uprava v adminu se
+     projevi i tady. "Podobne kytice" = stejna prilezitost nebo
+     stejne cenove pasmo — odpoved na "co kdyz presne tahle neni". */
+  var detailEl = document.getElementById('detail');
+  if (detailEl && detailEl.getAttribute('data-src')) {
+    var dLang = function () { return document.documentElement.lang === 'uk' ? 'uk' : 'cs'; };
+    var dEsc = function (s) {
+      return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    };
+    var DUI = {
+      cs: { back: '← Zpět do katalogu', occ: 'Hodí se na', similar: 'Podobné kytice',
+            cta: 'Chci tuhle', call: 'Zavolat 723 477 375',
+            missing: 'Tuhle kytici jsme nenašli — nabídka se mění podle sezóny.',
+            toCatalog: 'Prohlédnout katalog',
+            note: 'Každá kytice je originál — složení se mění podle sezóny a denní nabídky, fotka je ilustrační. Styl a barevnost vždy zachováme.' },
+      uk: { back: '← Назад до каталогу', occ: 'Пасує на', similar: 'Схожі букети',
+            cta: 'Хочу цей', call: 'Подзвонити 723 477 375',
+            missing: 'Цей букет ми не знайшли — пропозиція змінюється за сезоном.',
+            toCatalog: 'Переглянути каталог',
+            note: 'Кожен букет оригінальний — склад змінюється за сезоном і денною пропозицією, фото ілюстративне. Стиль і кольори завжди збережемо.' }
+    };
+    var dData = null;
+    var dId = new URLSearchParams(location.search).get('id') || '';
+    var dPick = function (o) { var L = dLang(); return (o && (o[L] || o.cs)) || ''; };
+
+    var renderDetail = function () {
+      if (!dData) return;
+      var L = dLang(), T = DUI[L];
+      var it = null;
+      dData.items.forEach(function (x) { if (x.id === dId && x.visible !== false) it = x; });
+      var simSec = document.getElementById('similarSec');
+      if (!it || !it.img) {
+        detailEl.innerHTML =
+          '<p class="kat-note">' + dEsc(T.missing) + '</p>' +
+          '<p class="reviews__cta" style="justify-content:flex-start"><a class="btn btn--solid" href="katalog">' + dEsc(T.toCatalog) + '</a></p>';
+        simSec.hidden = true;
+        return;
+      }
+      var name = dPick(it.name), flowers = dPick(it.flowers), desc = dPick(it.desc),
+          price = dPick(it.price), alt = dPick(it.alt);
+      document.title = name + ' — Charm of Flowers';
+      var occNames = (it.occasions || []).map(function (id) {
+        var hit = null;
+        (dData.filters.prilezitost || []).forEach(function (f) { if (f.id === id) hit = f; });
+        return hit ? (hit[L] || hit.cs) : null;
+      }).filter(Boolean);
+      var b = dEsc(it.img), W = it.w || 1120, has480 = W > 500;
+      var sizes = '(max-width: 900px) 92vw, 46vw';
+      var cta = './?kytice=' + encodeURIComponent(name) + '#kontakt';
+      detailEl.innerHTML =
+        '<p class="detail__back"><a href="katalog">' + dEsc(T.back) + '</a></p>' +
+        '<div class="detail">' +
+        '<figure class="detail__photo"><picture>' +
+        '<source type="image/webp" srcset="' + (has480 ? b + '-480.webp 480w, ' : '') + b + '.webp ' + W + 'w" sizes="' + sizes + '">' +
+        '<img src="' + b + '.jpg"' + (has480 ? ' srcset="' + b + '-480.jpg 480w, ' + b + '.jpg ' + W + 'w" sizes="' + sizes + '"' : '') +
+        (it.w ? ' width="' + it.w + '" height="' + it.h + '"' : '') +
+        ' alt="' + dEsc(alt) + '" decoding="async" fetchpriority="high"></picture></figure>' +
+        '<div class="detail__info">' +
+        '<h1 class="detail__title">' + dEsc(name) + '</h1>' +
+        (flowers ? '<p class="detail__f">' + dEsc(flowers) + '</p>' : '') +
+        (desc ? '<p class="detail__d">' + dEsc(desc) + '</p>' : '') +
+        '<p class="detail__price">' + dEsc(price) + '</p>' +
+        (occNames.length ? '<p class="detail__occ"><span class="detail__occ-l">' + dEsc(T.occ) + '</span>' + occNames.map(dEsc).join(' · ') + '</p>' : '') +
+        '<div class="detail__cta">' +
+        '<a class="btn btn--solid" href="' + dEsc(cta) + '">' + dEsc(T.cta) + '</a>' +
+        '<a class="btn btn--outline" href="tel:+420723477375">' + dEsc(T.call) + '</a></div>' +
+        '<p class="detail__note">' + dEsc(T.note) + '</p>' +
+        '</div></div>';
+
+      var sim = dData.items.filter(function (x) {
+        if (x === it || x.visible === false || !x.img || !x.id) return false;
+        var shared = (x.occasions || []).some(function (o) { return (it.occasions || []).indexOf(o) !== -1; });
+        return shared || (x.tier && x.tier === it.tier);
+      }).slice(0, 3);
+      if (!sim.length) { simSec.hidden = true; return; }
+      simSec.hidden = false;
+      document.getElementById('similarTitle').textContent = T.similar;
+      document.getElementById('similar').innerHTML = sim.map(function (x) {
+        var n = dPick(x.name), p = dPick(x.price), a = dPick(x.alt);
+        var xb = dEsc(x.img), xw = x.w || 1120, x480 = xw > 500;
+        var xh = 'kytice?id=' + encodeURIComponent(x.id);
+        return '<article class="kat-item">' +
+          '<a class="kat-item__link" href="' + xh + '">' +
+          '<figure class="kat-item__photo"><picture>' +
+          '<source type="image/webp" srcset="' + (x480 ? xb + '-480.webp 480w, ' : '') + xb + '.webp ' + xw + 'w" sizes="(max-width: 620px) 46vw, 30vw">' +
+          '<img src="' + xb + '.jpg" loading="lazy" decoding="async" alt="' + dEsc(a) + '"' + (x.w ? ' width="' + x.w + '" height="' + x.h + '"' : '') + '>' +
+          '</picture></figure></a>' +
+          '<div class="kat-item__body">' +
+          '<h3 class="kat-item__t"><a href="' + xh + '">' + dEsc(n) + '</a></h3>' +
+          '<div class="kat-item__row"><span class="kat-item__price">' + dEsc(p) + '</span></div>' +
+          '</div></article>';
+      }).join('');
+    };
+
+    fetch(detailEl.getAttribute('data-src'))
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { dData = d; renderDetail(); })
+      .catch(function () {
+        detailEl.innerHTML = '<p class="kat-note"><a href="katalog">Katalog</a></p>';
+      });
+    document.addEventListener('langchange', renderDetail);
   }
 
   /* ---- galerie z Instagramu ----
