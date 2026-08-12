@@ -921,6 +921,44 @@ section[id], main[id], [id="kontakt"] { scroll-margin-top: 84px; }
   filter: grayscale(.5) sepia(.08);
 }
 
+
+/* vybrana kytice nad formularem (prichod pres "Chci tuhle") */
+.form__pick {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .6rem;
+  margin: 0 0 1.3rem; padding: .65rem .9rem;
+  background: rgba(219, 217, 134, .16);
+  border: 1px solid rgba(86, 90, 32, .25);
+  font-size: .95rem;
+}
+.form__pick-l {
+  font-size: .68rem; font-weight: 500;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: var(--moss);
+}
+.form__pick strong { font-weight: 500; }
+.form__pick-x {
+  margin-left: auto; align-self: center;
+  border: 0; background: none; padding: .1rem .35rem;
+  font-size: 1.05rem; line-height: 1; color: var(--ink-60);
+  cursor: pointer; transition: color .25s var(--ease);
+}
+.form__pick-x:hover { color: var(--moss); }
+
+/* mapa na kliknuti — drzi stejne rozmery jako iframe, ktery ji nahradi */
+.map-load {
+  height: 100%; min-height: 360px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 1.1rem; padding: 1.5rem;
+  text-align: center;
+  background: var(--greige);
+}
+.map-load__pin { width: 28px; height: 28px; fill: var(--moss); opacity: .8; }
+.map-load__t { margin: 0; font-size: .9rem; color: var(--ink-60); }
+@media (min-width: 1200px) {
+  .contact__map .map-load { min-height: 240px; }
+}
+
 /* ---------- 15b. Katalog ---------- */
 /* zkratka "padding: X 0 0" prebijela i spodek z .sec, takze blok koncil
    presne na hrane dalsi sekce (0,00 px) — jinde je vsude 54,4 px */
@@ -1106,6 +1144,9 @@ section[id], main[id], [id="kontakt"] { scroll-margin-top: 84px; }
   color: var(--chartreuse);
 }
 .foot__cols p { margin: 0; line-height: 1.8; }
+
+.foot__sub { font-size: .8rem; opacity: .85; }
+.foot__cols .foot__hours { margin-top: .5rem; font-size: .85rem; }
 .foot a { text-decoration: none; transition: color .3s var(--ease); }
 .foot a:hover { color: var(--chartreuse); }
 
@@ -1160,6 +1201,26 @@ section[id], main[id], [id="kontakt"] { scroll-margin-top: 84px; }
 }
 .detail__cta { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0 0 1.8rem; }
 .detail__note { margin: 0; padding-top: 1.2rem; border-top: 1px solid var(--greige); font-size: .85rem; color: var(--ink-60); max-width: 46ch; }
+
+
+.detail__share {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .6rem;
+  margin: -.8rem 0 1.8rem;
+  font-size: .85rem; color: var(--ink-60);
+}
+.detail__share-l {
+  font-size: .68rem; font-weight: 500;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: var(--moss);
+}
+.detail__share a,
+.detail__copy {
+  border: 0; background: none; padding: 0;
+  font: inherit; color: var(--ink-60); cursor: pointer;
+  text-decoration: none; border-bottom: 1px solid var(--hair-l);
+  transition: color .25s var(--ease), border-color .25s var(--ease);
+}
+.detail__share a:hover, .detail__copy:hover { color: var(--moss); border-color: var(--moss); }
 
 /* proklik z karty: fotka i nazev, bez modreho podtrzeni */
 .kat-item__link { display: block; color: inherit; text-decoration: none; }

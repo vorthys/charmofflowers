@@ -295,11 +295,13 @@
     var DUI = {
       cs: { back: '← Zpět do katalogu', occ: 'Hodí se na', similar: 'Podobné kytice',
             cta: 'Chci tuhle', call: 'Zavolat 723 477 375',
+            share: 'Sdílet', copy: 'Zkopírovat odkaz', copied: 'Zkopírováno \u2713',
             missing: 'Tuhle kytici jsme nenašli — nabídka se mění podle sezóny.',
             toCatalog: 'Prohlédnout katalog',
             note: 'Každá kytice je originál — složení se mění podle sezóny a denní nabídky, fotka je ilustrační. Styl a barevnost vždy zachováme.' },
       uk: { back: '← Назад до каталогу', occ: 'Пасує на', similar: 'Схожі букети',
             cta: 'Хочу цей', call: 'Подзвонити 723 477 375',
+            share: 'Поділитися', copy: 'Скопіювати посилання', copied: 'Скопійовано \u2713',
             missing: 'Цей букет ми не знайшли — пропозиція змінюється за сезоном.',
             toCatalog: 'Переглянути каталог',
             note: 'Кожен букет оригінальний — склад змінюється за сезоном і денною пропозицією, фото ілюстративне. Стиль і кольори завжди збережемо.' }
@@ -349,6 +351,10 @@
         '<div class="detail__cta">' +
         '<a class="btn btn--solid" href="' + dEsc(cta) + '">' + dEsc(T.cta) + '</a>' +
         '<a class="btn btn--outline" href="tel:+420723477375">' + dEsc(T.call) + '</a></div>' +
+        '<p class="detail__share"><span class="detail__share-l">' + dEsc(T.share) + '</span>' +
+        '<a href="https://wa.me/?text=' + encodeURIComponent(name + ' \u2014 ' + location.href) + '" target="_blank" rel="noopener">WhatsApp</a>' +
+        '<span aria-hidden="true">\u00b7</span><button type="button" class="detail__copy">' + dEsc(T.copy) + '</button>' +
+        '</p>' +
         '<p class="detail__note">' + dEsc(T.note) + '</p>' +
         '</div></div>';
 
@@ -383,6 +389,28 @@
       .catch(function () {
         detailEl.innerHTML = '<p class="kat-note"><a href="katalog">Katalog</a></p>';
       });
+    detailEl.addEventListener('click', function (e) {
+      var btn = e.target.closest('.detail__copy');
+      if (!btn) return;
+      var url = location.href;
+      var done = function () {
+        btn.textContent = DUI[dLang()].copied;
+        setTimeout(function () { btn.textContent = DUI[dLang()].copy; }, 2000);
+      };
+      /* starsi prohlizece a kontexty bez focusu: neviditelna textarea */
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { if (document.execCommand('copy')) done(); } catch (err) {}
+        ta.remove();
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, fallback);
+      } else { fallback(); }
+    });
     document.addEventListener('langchange', renderDetail);
   }
 
@@ -422,12 +450,49 @@
       .catch(function () { /* statická galerie zůstává */ });
   }
 
-  /* ---- předvyplnění poptávky z katalogu (?kytice=…) ---- */
-  var msgField = document.getElementById('f-msg');
+  /* ---- vybraná kytice z katalogu (?kytice=…) ----
+     Místo textu ve vzkazu viditelný řádek nad formulářem + skryté pole,
+     takže v e-mailu je kytice samostatná položka a stojí i v předmětu. */
+  var form = document.getElementById('form');
   var wanted = new URLSearchParams(location.search).get('kytice');
-  if (msgField && wanted) {
-    var d = document.documentElement.lang === 'uk' ? 'Мене цікавить: ' : 'Mám zájem o: ';
-    if (!msgField.value) msgField.value = d + wanted + '\n';
+  if (form && wanted) {
+    var PICK_TX = {
+      cs: { l: 'Vybraná kytice', x: 'Zrušit výběr' },
+      uk: { l: 'Обраний букет', x: 'Скасувати вибір' }
+    };
+    var pickHid = document.createElement('input');
+    pickHid.type = 'hidden'; pickHid.name = 'Kytice'; pickHid.value = wanted;
+    form.appendChild(pickHid);
+    var subjEl = form.querySelector('input[name="_subject"]');
+    var subj0 = subjEl ? subjEl.value : '';
+    if (subjEl) subjEl.value = 'Poptávka: ' + wanted + ' — web Charm of Flowers';
+
+    var pick = document.createElement('p');
+    pick.className = 'form__pick';
+    var drawPick = function () {
+      var L = document.documentElement.lang === 'uk' ? 'uk' : 'cs';
+      pick.textContent = '';
+      var l = document.createElement('span');
+      l.className = 'form__pick-l'; l.textContent = PICK_TX[L].l;
+      var st = document.createElement('strong'); st.textContent = wanted;
+      var x = document.createElement('button');
+      x.type = 'button'; x.className = 'form__pick-x';
+      x.setAttribute('aria-label', PICK_TX[L].x); x.title = PICK_TX[L].x;
+      x.textContent = '\u2715';
+      pick.appendChild(l); pick.appendChild(st); pick.appendChild(x);
+    };
+    drawPick();
+    document.addEventListener('langchange', drawPick);
+    pick.addEventListener('click', function (e) {
+      if (!e.target.closest('.form__pick-x')) return;
+      pick.remove(); pickHid.remove();
+      if (subjEl) subjEl.value = subj0;
+      document.removeEventListener('langchange', drawPick);
+    });
+    var note = form.querySelector('.form__note');
+    if (note) { note.insertAdjacentElement('afterend', pick); }
+    else { form.insertBefore(pick, form.firstChild); }
+
     var u2 = new URL(location.href);
     u2.searchParams.delete('kytice');
     history.replaceState(null, '', u2);
@@ -440,6 +505,23 @@
     var u = new URL(location.href);
     u.searchParams.delete('sent');
     history.replaceState(null, '', u);
+  }
+
+  /* ---- mapa se načítá až na kliknutí (iframe Googlu váží ~1 MB) ---- */
+  var mapLoad = document.getElementById('mapLoad');
+  if (mapLoad) {
+    mapLoad.addEventListener('click', function (e) {
+      if (!e.target.closest('.map-load__b')) return;
+      var f = document.createElement('iframe');
+      f.title = document.documentElement.lang === 'uk'
+        ? 'Мапа — Charm of Flowers, Pražská 38/43, Пльзень'
+        : 'Mapa — Charm of Flowers, Pražská 38/43, Plzeň';
+      f.src = 'https://maps.google.com/maps?q=Pra%C5%BEsk%C3%A1%2038%2F43%2C%20301%2000%20Plze%C5%88&z=16&output=embed';
+      f.loading = 'lazy';
+      f.referrerPolicy = 'no-referrer-when-downgrade';
+      f.setAttribute('allowfullscreen', '');
+      mapLoad.replaceWith(f);
+    });
   }
 
   /* ---- dojezd na kotvu z adresy (#kontakt) ----
