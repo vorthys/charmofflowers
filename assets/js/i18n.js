@@ -76,8 +76,8 @@
       fact2V: 'denně 9:00–20:00 · obvykle do 30–60 minut',
       fact3L: 'Domluvíme se',
       fact3V: 'česky · anglicky · ukrajinsky',
-      heroCap: 'Hortenzie · sezónní kytice',
-      heroAlt: 'Floristka s velkou kyticí modrých a růžových hortenzií pod světelným logem Charm of Flowers',
+      heroCap: 'Nataliia — majitelka a floristka',
+      heroAlt: 'Majitelka Nataliia s kyticí bílých květů pod světelným logem Charm of Flowers',
 
       /* --- služby --- */
       svcEyebrow: 'Co u nás pořídíte',
@@ -173,7 +173,7 @@
       stN1: 'otevření v Plzni',
       stN2: 'kytic na Instagramu',
       stN3: 'jazyky za pultem',
-      stAlt: 'Floristka za pultem prodejny se dvěma kyticemi ze slunečnic',
+      stAlt: 'Nataliia Ivasiuk s kyticí pod světelným logem studia',
 
       /* --- FAQ --- */
       faqEyebrow: 'Než se zeptáte',
@@ -310,8 +310,8 @@
       fact2V: 'щодня 9:00–20:00 · зазвичай за 30–60 хвилин',
       fact3L: 'Спілкуємось',
       fact3V: 'чеською · англійською · українською',
-      heroCap: 'Гортензії · сезонний букет',
-      heroAlt: 'Флористка з великим букетом блакитних і рожевих гортензій під світловим логотипом Charm of Flowers',
+      heroCap: 'Наталія — власниця і флористка',
+      heroAlt: 'Власниця Наталія з букетом білих квітів під світловим логотипом Charm of Flowers',
 
       svcEyebrow: 'Що у нас є',
       svcTitle: 'Чому варто завітати до нас',
@@ -401,7 +401,7 @@
       stN1: 'відкриття у Пльзні',
       stN2: 'букетів в Instagram',
       stN3: 'мови за прилавком',
-      stAlt: 'Флористка за прилавком студії з двома букетами із соняшників',
+      stAlt: 'Наталія Івасюк з букетом під світловим логотипом студії',
 
       faqEyebrow: 'Перш ніж спитати',
       faqTitle: 'Часті запитання',
