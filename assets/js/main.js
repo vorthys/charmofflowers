@@ -131,8 +131,10 @@
     var TAGS = { season: 'tagSeason', wedding: 'tagWedding', box: 'tagBox', decor: 'tagDecor' };
     /* překlady mimo slovník i18n — malé UI katalogu */
     var UI = {
-      cs: { all: 'Vše', cta: 'Chci tuhle', want: 'Mám zájem o: ', empty: 'Tomuhle filtru zatím nic neodpovídá — zkuste jiný, nebo nám napište.' },
-      uk: { all: 'Усі', cta: 'Хочу цей', want: 'Мене цікавить: ', empty: 'Під цей фільтр поки нічого не підходить — спробуйте інший або напишіть нам.' }
+      cs: { all: 'Vše', cta: 'Chci tuhle', want: 'Mám zájem o: ', empty: 'Tomuhle filtru zatím nic neodpovídá — zkuste jiný, nebo nám napište.',
+            avSklad: 'Skladem', avPre: 'Na objednávku ~3 dny' },
+      uk: { all: 'Усі', cta: 'Хочу цей', want: 'Мене цікавить: ', empty: 'Під цей фільтр поки нічого не підходить — спробуйте інший або напишіть нам.',
+            avSklad: 'В наявності', avPre: 'Під замовлення ~3 дні' }
     };
     var TAG_TX = {
       tagSeason: { cs: 'Sezónní', uk: 'Сезонний' },
@@ -182,6 +184,7 @@
         var tagKey = TAGS[it.tag];
         var tag = tagKey ? '<span class="kat-item__tag">' + esc(TAG_TX[tagKey][L]) + '</span>' : '';
         var cta = './?kytice=' + encodeURIComponent(name) + '#kontakt';
+        var av = (it.avail === 'sklad' || it.avail === 'pre3') ? it.avail : '';
 
         var photo;
         if (it.img) {
@@ -214,6 +217,7 @@
           '<h3 class="kat-item__t">' + (href ? '<a href="' + href + '">' + esc(name) + '</a>' : esc(name)) + '</h3>' +
           '<p class="kat-item__f">' + esc(flowers) + '</p>' +
           (desc ? '<p class="kat-item__d">' + esc(desc) + '</p>' : '') +
+          (av ? '<p class="kat-item__avail kat-item__avail--' + av + '">' + esc(av === 'sklad' ? UI[L].avSklad : UI[L].avPre) + '</p>' : '') +
           '<div class="kat-item__row">' +
           '<span class="kat-item__price">' + esc(price) + '</span>' +
           '<a class="kat-item__go" href="' + esc(cta) + '">' + esc(UI[L].cta) + '</a>' +
@@ -296,12 +300,14 @@
       cs: { back: '← Zpět do katalogu', occ: 'Hodí se na', similar: 'Podobné kytice',
             cta: 'Chci tuhle', call: 'Zavolat 723 477 375',
             share: 'Sdílet', copy: 'Zkopírovat odkaz', copied: 'Zkopírováno \u2713',
+            avSklad: 'Skladem — po domluvě připravíme ještě dnes', avPre: 'Na předobjednávku — obvykle do 3 dnů',
             missing: 'Tuhle kytici jsme nenašli — nabídka se mění podle sezóny.',
             toCatalog: 'Prohlédnout katalog',
             note: 'Každá kytice je originál — složení se mění podle sezóny a denní nabídky, fotka je ilustrační. Styl a barevnost vždy zachováme.' },
       uk: { back: '← Назад до каталогу', occ: 'Пасує на', similar: 'Схожі букети',
             cta: 'Хочу цей', call: 'Подзвонити 723 477 375',
             share: 'Поділитися', copy: 'Скопіювати посилання', copied: 'Скопійовано \u2713',
+            avSklad: 'В наявності — за домовленістю приготуємо ще сьогодні', avPre: 'Під замовлення — зазвичай до 3 днів',
             missing: 'Цей букет ми не знайшли — пропозиція змінюється за сезоном.',
             toCatalog: 'Переглянути каталог',
             note: 'Кожен букет оригінальний — склад змінюється за сезоном і денною пропозицією, фото ілюстративне. Стиль і кольори завжди збережемо.' }
@@ -331,6 +337,7 @@
         (dData.filters.prilezitost || []).forEach(function (f) { if (f.id === id) hit = f; });
         return hit ? (hit[L] || hit.cs) : null;
       }).filter(Boolean);
+      var dAv = (it.avail === 'sklad' || it.avail === 'pre3') ? it.avail : '';
       var b = dEsc(it.img), W = it.w || 1120, has480 = W > 500;
       var sizes = '(max-width: 900px) 92vw, 46vw';
       var cta = './?kytice=' + encodeURIComponent(name) + '#kontakt';
@@ -347,6 +354,7 @@
         (flowers ? '<p class="detail__f">' + dEsc(flowers) + '</p>' : '') +
         (desc ? '<p class="detail__d">' + dEsc(desc) + '</p>' : '') +
         '<p class="detail__price">' + dEsc(price) + '</p>' +
+        (dAv ? '<p class="detail__avail detail__avail--' + dAv + '">' + dEsc(dAv === 'sklad' ? T.avSklad : T.avPre) + '</p>' : '') +
         (occNames.length ? '<p class="detail__occ"><span class="detail__occ-l">' + dEsc(T.occ) + '</span>' + occNames.map(dEsc).join(' · ') + '</p>' : '') +
         '<div class="detail__cta">' +
         '<a class="btn btn--solid" href="' + dEsc(cta) + '">' + dEsc(T.cta) + '</a>' +

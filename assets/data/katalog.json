@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "_napoveda": "Data katalogu. Upravuje se v admin.html, nebo ručně tady. Každá položka: id (bez mezer), img (cesta bez přípony — vedle sebe musí ležet .jpg i .webp), tier (t1/t2/t3/ind — cenové pásmo pro filtr), price (zobrazený text), occasions (id z filters.prilezitost), tag (season/wedding/box/decor nebo prázdné), visible (true/false), always (true = karta se ukazuje při každém filtru).",
+  "_napoveda": "Data katalogu. Upravuje se v admin.html, nebo ručně tady. Každá položka: id (bez mezer), img (cesta bez přípony — vedle sebe musí ležet .jpg i .webp), tier (t1/t2/t3/ind — cenové pásmo pro filtr), price (zobrazený text), occasions (id z filters.prilezitost), tag (season/wedding/box/decor nebo prázdné), visible (true/false), always (true = karta se ukazuje při každém filtru). Pole avail: sklad = skladem, pre3 = na předobjednávku ~3 dny, prázdné = neukazovat.",
   "filters": {
     "cena": [
       {
@@ -81,7 +81,8 @@
       "desc": {
         "cs": "Řeknete příležitost, rozpočet a pro koho kytice je — a my ji složíme z toho nejkrásnějšího, co ten den ve studiu máme.",
         "uk": "Скажіть привід, бюджет і для кого букет — і ми зберемо його з найкрасивішого, що є в студії того дня."
-      }
+      },
+      "avail": ""
     },
     {
       "id": "jiriny",
@@ -116,7 +117,8 @@
       "desc": {
         "cs": "Jiřiny z konce léta v lehkém papíru — kytice, která vypadá, jako by právě přišla ze zahrady. Vážeme z denní nabídky.",
         "uk": "Жоржини кінця літа в легкому папері — букет, наче щойно з саду. Збираємо з денної пропозиції."
-      }
+      },
+      "avail": "sklad"
     },
     {
       "id": "pivonkove-ruze-grand",
@@ -150,7 +152,8 @@
       "desc": {
         "cs": "Velkorysá náruč trsových pivoňkových růží — dárek, který nepotřebuje slova. Odstín vybereme podle sezóny, od pudrové po sytě růžovou.",
         "uk": "Щедрий оберемок кущових півонієвих троянд — подарунок, якому не потрібні слова. Відтінок підберемо за сезоном, від пудрового до насичено-рожевого."
-      }
+      },
+      "avail": "pre3"
     },
     {
       "id": "anthurie",
@@ -184,7 +187,8 @@
       "desc": {
         "cs": "Výrazná kytice s anthuriemi pro ty, kdo se nebojí barvy. Skvěle drží tvar i po týdnu ve váze.",
         "uk": "Виразний букет з антуріумами для тих, хто не боїться кольору. Чудово тримає форму навіть за тиждень у вазі."
-      }
+      },
+      "avail": "sklad"
     },
     {
       "id": "bile-pivonkove-ruze",
@@ -218,7 +222,8 @@
       "desc": {
         "cs": "Bílé trsové růže v krémovém balení — tichá elegance, která se hodí ke gratulaci i k díkům.",
         "uk": "Білі кущові троянди в кремовому пакуванні — тиха елегантність, що пасує і до привітання, і до подяки."
-      }
+      },
+      "avail": "sklad"
     },
     {
       "id": "hortenzie",
@@ -252,7 +257,8 @@
       "desc": {
         "cs": "Nadýchané hortenzie, které zaplní celou náruč. Barvu — modrou, růžovou nebo bílou — vybereme podle denní nabídky.",
         "uk": "Пишні гортензії, що заповнюють цілий оберемок. Колір — блакитний, рожевий чи білий — підберемо за денною пропозицією."
-      }
+      },
+      "avail": "sklad"
     },
     {
       "id": "gerbery-a-ruze",
@@ -286,7 +292,8 @@
       "desc": {
         "cs": "Veselá kytice z gerber a růží, která rozsvítí den. Malá pozornost s velkou radostí — připravíme na počkání.",
         "uk": "Веселий букет із гербер і троянд, що освітлює день. Маленький знак уваги з великою радістю — зберемо, поки чекаєте."
-      }
+      },
+      "avail": "sklad"
     },
     {
       "id": "podzimni-vazba",
@@ -320,7 +327,8 @@
       "desc": {
         "cs": "Podzim v jedné kytici: teplé tóny, kaly a barevné listí, převázané stuhou. Složení se mění s tím, co zrovna kvete.",
         "uk": "Осінь в одному букеті: теплі тони, кали й кольорове листя, перев’язані стрічкою. Склад змінюється разом із тим, що саме квітне."
-      }
+      },
+      "avail": "pre3"
     },
     {
       "id": "slunecnice",
@@ -354,7 +362,8 @@
       "desc": {
         "cs": "Slunečnice s heřmánkem a delphiniem — kytice, co voní létem. Nejveselejší dárek, jaký u nás najdete.",
         "uk": "Соняшники з ромашкою та дельфініумом — букет, що пахне літом. Найвеселіший подарунок, який у нас є."
-      }
+      },
+      "avail": "sklad"
     },
     {
       "id": "kvetinovy-box",
@@ -388,6 +397,529 @@
       "desc": {
         "cs": "Květiny v pevném boxu se vzkazem — nepotřebují vázu a přežijí i cestu přes celé město. Oblíbená volba k doručení do práce.",
         "uk": "Квіти в міцній коробці з листівкою — їм не потрібна ваза, і вони переживуть дорогу через усе місто. Улюблений вибір для доставки на роботу."
+      },
+      "avail": "sklad"
+    },
+    {
+      "id": "rude-ruze-grand",
+      "img": "assets/img/gallery/kytice-16",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Rudé růže grand",
+        "uk": "Червоні троянди гранд"
+      },
+      "flowers": {
+        "cs": "rudé růže · velký formát",
+        "uk": "червоні троянди · великий формат"
+      },
+      "alt": {
+        "cs": "Floristka s velkou kuželovou kyticí rudých růží ve studiu",
+        "uk": "Флористка з великим конусним букетом червоних троянд у студії"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "laska"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "cs": "Velké gesto beze slov — náruč rudých růží v počtu, který si řeknete. Připravujeme ji na objednávku, aby každý květ stál přesně tam, kde má.",
+        "uk": "Великий жест без слів — оберемок червоних троянд у кількості, яку оберете ви. Готуємо на замовлення, щоб кожна квітка стояла саме там, де треба."
+      }
+    },
+    {
+      "id": "rude-ruze",
+      "img": "assets/img/gallery/kytice-17",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Rudé růže",
+        "uk": "Червоні троянди"
+      },
+      "flowers": {
+        "cs": "rudé růže",
+        "uk": "червоні троянди"
+      },
+      "alt": {
+        "cs": "Kulatá kytice sytě rudých růží pod světelným logem studia",
+        "uk": "Круглий букет насичено червоних троянд під світловим логотипом студії"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "laska",
+        "narozeniny"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad",
+      "desc": {
+        "cs": "Klasika, která nikdy neudělá ostudu. Sytě rudé růže vážeme do kulata a balení vybereme podle toho, komu poputují — decentní, nebo slavnostní.",
+        "uk": "Класика, що ніколи не підведе. Насичено червоні троянди збираємо в круглу форму, а пакування добираємо під того, кому вони поїдуть — стримане чи святкове."
+      }
+    },
+    {
+      "id": "modre-ruze",
+      "img": "assets/img/gallery/kytice-18",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Modré růže v boxu",
+        "uk": "Сині троянди в коробці"
+      },
+      "flowers": {
+        "cs": "modré růže · dárkový box",
+        "uk": "сині троянди · подарункова коробка"
+      },
+      "alt": {
+        "cs": "Bílý dárkový box s modrými růžemi a stuhou",
+        "uk": "Біла подарункова коробка з синіми трояндами та стрічкою"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "laska",
+        "narozeniny"
+      ],
+      "tag": "box",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "cs": "Pro chvíle, kdy má dárek vyrazit dech. Modré růže v bílém boxu se stuhou — neobvyklé, elegantní a rozhodně nezapomenutelné.",
+        "uk": "Для моментів, коли подарунок має перехопити подих. Сині троянди в білій коробці зі стрічкою — незвично, елегантно і точно незабутньо."
+      }
+    },
+    {
+      "id": "ruzovy-grand",
+      "img": "assets/img/gallery/kytice-19",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Růžový grand",
+        "uk": "Рожевий гранд"
+      },
+      "flowers": {
+        "cs": "růže · velký formát",
+        "uk": "троянди · великий формат"
+      },
+      "alt": {
+        "cs": "Velká kulatá kytice růžových růží pod světelným logem studia",
+        "uk": "Великий круглий букет рожевих троянд під світловим логотипом студії"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "laska",
+        "narozeniny"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "cs": "Dokonalá koule z růží, u které se těžko hledá začátek a konec. Odstín vybereme spolu — od pudrové po sytě růžovou.",
+        "uk": "Ідеальна куля з троянд, у якої важко знайти початок і кінець. Відтінок оберемо разом — від пудрового до насичено рожевого."
+      }
+    },
+    {
+      "id": "malinove-trsove-ruze",
+      "img": "assets/img/gallery/kytice-20",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Malinové trsové růže",
+        "uk": "Малинові кущові троянди"
+      },
+      "flowers": {
+        "cs": "trsové růže",
+        "uk": "кущові троянди"
+      },
+      "alt": {
+        "cs": "Kytice malinových trsových růží v růžovém papíru",
+        "uk": "Букет малинових кущових троянд у рожевому папері"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "narozeniny",
+        "radost"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad",
+      "desc": {
+        "cs": "Šťavnatá malinová barva, které sluší jednoduchost. Trsové růže v růžovém papíru — kytice, co rozsvítí celou místnost.",
+        "uk": "Соковитий малиновий колір, якому личить простота. Кущові троянди в рожевому папері — букет, що освітлює всю кімнату."
+      }
+    },
+    {
+      "id": "bile-ruze-grand",
+      "img": "assets/img/gallery/kytice-21",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Bílé růže grand",
+        "uk": "Білі троянди гранд"
+      },
+      "flowers": {
+        "cs": "bílé růže · velký formát",
+        "uk": "білі троянди · великий формат"
+      },
+      "alt": {
+        "cs": "Velká náruč bílých růží focená venku na ulici",
+        "uk": "Великий оберемок білих троянд, знятий на вулиці"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "laska",
+        "svatba"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "cs": "Čistá elegance bez jediného kompromisu. Velká náruč bílých růží pro zásnuby, výročí i omluvu, která má být vidět.",
+        "uk": "Чиста елегантність без жодного компромісу. Великий оберемок білих троянд для заручин, річниці чи вибачення, яке має бути помітним."
+      }
+    },
+    {
+      "id": "jarni-mix",
+      "img": "assets/img/gallery/kytice-22",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Jarní kytice s tulipány",
+        "uk": "Весняний букет із тюльпанами"
+      },
+      "flowers": {
+        "cs": "tulipány · růže · karafiáty",
+        "uk": "тюльпани · троянди · гвоздики"
+      },
+      "alt": {
+        "cs": "Jarní kytice s tulipány a růžemi v pudrových tónech",
+        "uk": "Весняний букет із тюльпанами й трояндами в пудрових тонах"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "sezona",
+        "radost"
+      ],
+      "tag": "season",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "cs": "Jaro svázané stuhou — tulipány, růže a karafiáty v pudrových tónech. V sezóně tulipánů ji máme nejraději čerstvou z rána.",
+        "uk": "Весна, перев’язана стрічкою — тюльпани, троянди й гвоздики в пудрових тонах. У сезон тюльпанів найкраща зранку, щойно зібрана."
+      }
+    },
+    {
+      "id": "tmave-kaly",
+      "img": "assets/img/gallery/kytice-23",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Kytice s tmavými kalami",
+        "uk": "Букет із темними калами"
+      },
+      "flowers": {
+        "cs": "kaly · růže · santini",
+        "uk": "кали · троянди · сантіні"
+      },
+      "alt": {
+        "cs": "Kytice s tmavými kalami, smetanovými růžemi a zelení",
+        "uk": "Букет із темними калами, вершковими трояндами й зеленню"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "podekovani",
+        "radost"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "cs": "Pro ty, kdo mají rádi drama. Tmavé kaly vedle smetanových růží — kontrast, který působí dospěle a stylově.",
+        "uk": "Для тих, хто любить драму. Темні кали поруч із вершковими трояндами — контраст, що виглядає доросло і стильно."
+      }
+    },
+    {
+      "id": "fialove-kaly",
+      "img": "assets/img/gallery/kytice-24",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Fialové kaly a fialy",
+        "uk": "Фіолетові кали та левкої"
+      },
+      "flowers": {
+        "cs": "kaly · fialy · sezónní květy",
+        "uk": "кали · левкої · сезонні квіти"
+      },
+      "alt": {
+        "cs": "Něžná fialová kytice s kalami a fialami v růžovém papíru",
+        "uk": "Ніжний фіолетовий букет із калами й левкоями в рожевому папері"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "narozeniny",
+        "podekovani"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad",
+      "desc": {
+        "cs": "Něžná fialová v několika vrstvách — kaly, voňavé fialy a to nejlepší ze sezóny. Kytice, která voní stejně dobře, jako vypadá.",
+        "uk": "Ніжний фіолет у кількох шарах — кали, запашні левкої та найкраще з сезону. Букет, що пахне так само гарно, як виглядає."
+      }
+    },
+    {
+      "id": "kopretiny",
+      "img": "assets/img/gallery/kytice-25",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Kytice s kopretinami",
+        "uk": "Букет із ромашками"
+      },
+      "flowers": {
+        "cs": "kopretiny · santini",
+        "uk": "ромашки · сантіні"
+      },
+      "alt": {
+        "cs": "Bílá kytice kopretin a santini v světlém balení",
+        "uk": "Білий букет ромашок і сантіні у світлому пакуванні"
+      },
+      "tier": "t1",
+      "price": {
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
+      },
+      "occasions": [
+        "radost",
+        "podekovani"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad",
+      "desc": {
+        "cs": "Bílé kopretiny jako z louky, jen o něco slavnostnější. Kytice, která nic nehraje — a právě proto funguje.",
+        "uk": "Білі ромашки як з луки, тільки трохи святковіші. Букет, який нічого не вдає — і саме тому працює."
+      }
+    },
+    {
+      "id": "exoticka-vazba",
+      "img": "assets/img/gallery/kytice-26",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Exotická vazba",
+        "uk": "Екзотична композиція"
+      },
+      "flowers": {
+        "cs": "anthurie · sezónní květy",
+        "uk": "антуріуми · сезонні квіти"
+      },
+      "alt": {
+        "cs": "Exotická květinová vazba se zelenými anthuriemi na dřevěném stole",
+        "uk": "Екзотична квіткова композиція з зеленими антуріумами на дерев’яному столі"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "podekovani"
+      ],
+      "tag": "decor",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "cs": "Zelené anthurie a květy, které se jen tak nevidí. Vazba pro interiéry, recepce a všechny, kdo chtějí něco jiného než kytici.",
+        "uk": "Зелені антуріуми та квіти, які не побачиш щодня. Композиція для інтер’єрів, рецепцій і всіх, хто хоче щось інше, ніж букет."
+      }
+    },
+    {
+      "id": "darkova-taska",
+      "img": "assets/img/gallery/kytice-27",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Květinová taška",
+        "uk": "Квіткова сумочка"
+      },
+      "flowers": {
+        "cs": "pivoňky · kopretiny · hortenzie",
+        "uk": "півонії · ромашки · гортензії"
+      },
+      "alt": {
+        "cs": "Broskvová dárková taška s pivoňkami, kopretinami a stuhou",
+        "uk": "Персикова подарункова сумочка з півоніями, ромашками та стрічкою"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "narozeniny",
+        "radost"
+      ],
+      "tag": "box",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad",
+      "desc": {
+        "cs": "Kytice, která se nosí jako kabelka. Pivoňky a kopretiny v tašce se stuhou — dárek a efekt v jednom.",
+        "uk": "Букет, який носять як сумочку. Півонії та ромашки в торбинці зі стрічкою — подарунок і ефект в одному."
+      }
+    },
+    {
+      "id": "krabicka-s-klematisem",
+      "img": "assets/img/gallery/kytice-28",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Krabička s klematisem",
+        "uk": "Коробочка з клематисом"
+      },
+      "flowers": {
+        "cs": "růže · klematis · delphinium",
+        "uk": "троянди · клематис · дельфіній"
+      },
+      "alt": {
+        "cs": "Malá krabička s bílými růžemi a modrým klematisem v dlani",
+        "uk": "Маленька коробочка з білими трояндами й синім клематисом у долоні"
+      },
+      "tier": "t1",
+      "price": {
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
+      },
+      "occasions": [
+        "podekovani",
+        "radost"
+      ],
+      "tag": "box",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad",
+      "desc": {
+        "cs": "Malá krabička, velké kouzlo. Bílé růže s modrým klematisem — pozornost, která se vejde do jedné dlaně.",
+        "uk": "Маленька коробочка, великі чари. Білі троянди з синім клематисом — знак уваги, що вміщується в одній долоні."
+      }
+    },
+    {
+      "id": "detska-kytice",
+      "img": "assets/img/gallery/kytice-29",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Dětská kytice s hračkou",
+        "uk": "Дитячий букет з іграшкою"
+      },
+      "flowers": {
+        "cs": "trsové růže · hortenzie · plyšová hračka",
+        "uk": "кущові троянди · гортензія · м’яка іграшка"
+      },
+      "alt": {
+        "cs": "Růžová dětská kytice s plyšovou hračkou uprostřed",
+        "uk": "Рожевий дитячий букет із плюшевою іграшкою всередині"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "narozeniny"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad",
+      "desc": {
+        "cs": "Růžový sen pro malé slečny — jemné květy a plyšový kamarád uprostřed. Hračku vybereme podle toho, co má oslavenkyně ráda.",
+        "uk": "Рожева мрія для маленьких панянок — ніжні квіти та плюшевий друг усередині. Іграшку підберемо під смак іменинниці."
+      }
+    },
+    {
+      "id": "podzimni-s-proteou",
+      "img": "assets/img/gallery/kytice-30",
+      "w": 1120,
+      "h": 1400,
+      "name": {
+        "cs": "Podzimní kytice s proteou",
+        "uk": "Осінній букет із протеєю"
+      },
+      "flowers": {
+        "cs": "protea · růže · eukalyptus",
+        "uk": "протея · троянди · евкаліпт"
+      },
+      "alt": {
+        "cs": "Podzimní kytice s proteou, smetanovými růžemi a rudým eukalyptem",
+        "uk": "Осінній букет із протеєю, вершковими трояндами й червоним евкаліптом"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "sezona",
+        "podekovani"
+      ],
+      "tag": "season",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "cs": "Sametové podzimní tóny okolo protey — kytice, která vydrží dlouho a suší se skoro sama. Pro ty, kdo mají rádi neobvyklé.",
+        "uk": "Оксамитові осінні тони довкола протеї — букет, що довго стоїть і майже сам себе сушить. Для тих, хто любить незвичне."
       }
     },
     {
@@ -421,7 +953,8 @@
       "desc": {
         "cs": "Vzdušná svatební kytice z eustom a frézií. Na konzultaci projdeme šaty, styl i barvy — kytice bude sedět právě vám.",
         "uk": "Повітряний весільний букет з еустом і фрезій. На консультації розберемо сукню, стиль і кольори — букет пасуватиме саме вам."
-      }
+      },
+      "avail": ""
     },
     {
       "id": "svatebni-ruze",
@@ -454,7 +987,8 @@
       "desc": {
         "cs": "Klasika, která nezklame: krémové růže s frézií. Uvážeme ji tak, aby vydržela celý svatební den.",
         "uk": "Класика, що не підводить: кремові троянди з фрезією. Зберемо так, щоб букет витримав цілий весільний день."
-      }
+      },
+      "avail": ""
     },
     {
       "id": "vyzdoba-prostoru",
@@ -487,7 +1021,8 @@
       "desc": {
         "cs": "Květiny pro salony, kavárny a akce — od stolních vazeb po výzdobu celého prostoru. Přijedeme, poradíme, nainstalujeme.",
         "uk": "Квіти для салонів, кав’ярень і подій — від настільних композицій до оформлення цілого простору. Приїдемо, порадимо, встановимо."
-      }
+      },
+      "avail": ""
     }
   ]
 }

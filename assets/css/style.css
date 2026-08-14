@@ -1078,6 +1078,34 @@ section[id], main[id], [id="kontakt"] { scroll-margin-top: 84px; }
 .kat-item--fl .kat-item__row { border-top-color: rgba(219,217,134,.25); }
 .kat-item--fl:hover { border-color: var(--chartreuse); }
 
+
+/* dostupnost: plna tecka = skladem, prazdna = na predobjednavku.
+   Radek se lepi k cenovemu radku (prebira margin-top: auto od nej). */
+.kat-item__avail {
+  display: flex; align-items: center; gap: .4rem;
+  margin: auto 0 0;
+  padding-top: .6rem;
+  font-size: .72rem; letter-spacing: .06em;
+  color: var(--ink-60);
+}
+.kat-item__avail::before {
+  content: ''; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--moss); flex: none;
+}
+.kat-item__avail--pre3::before { background: none; border: 1.5px solid var(--moss); }
+.kat-item__avail + .kat-item__row { margin-top: 0; }
+
+.detail__avail {
+  display: flex; align-items: center; gap: .45rem;
+  margin: -.9rem 0 1.4rem;
+  font-size: .85rem; color: var(--ink-60);
+}
+.detail__avail::before {
+  content: ''; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--moss); flex: none;
+}
+.detail__avail--pre3::before { background: none; border: 1.5px solid var(--moss); }
+
 /* popis kytice na karte — mluvi hlasem znacky, drzi se na tri radky */
 .kat-item__d {
   margin: 0 0 .7rem;
