@@ -547,13 +547,23 @@
   if (location.hash.length > 1) {
     var anchor = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (anchor) {
-      /* scrollIntoView(smooth) tu tise selhaval — liny obsah nad kotvou
-         posouva layout a prohlizec animaci zahodi (mereno: scrollY zustal 0).
-         Skaceme naostro a po plnem nacteni jeste jednou. */
+      /* Dvoji lecba doskoku (mereno na produkci: scrollY drzel 0):
+         1) po replaceState Chrome az do konce nacitani vraci stranku
+            na ulozenou pozici 0 — restoraci vypiname;
+         2) skaceme opakovane (rAF + 250/600/1200 ms + load), protoze
+            liny obsah nad kotvou jeste posouva layout. Jakmile zacne
+            scrollovat clovek, prestaneme mu do toho sahat. */
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      var userTook = false;
+      var mark = function () { userTook = true; };
+      window.addEventListener('wheel', mark, { once: true, passive: true });
+      window.addEventListener('touchstart', mark, { once: true, passive: true });
       var jump = function () {
+        if (userTook) return;
         window.scrollTo({ top: anchor.getBoundingClientRect().top + window.scrollY - 88, behavior: 'instant' });
       };
       requestAnimationFrame(jump);
+      [250, 600, 1200].forEach(function (ms) { setTimeout(jump, ms); });
       window.addEventListener('load', function () { requestAnimationFrame(jump); }, { once: true });
     }
   }
