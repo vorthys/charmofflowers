@@ -109,23 +109,35 @@
     a.click();
   });
 
-  /* rychlé částky */
+  /* rychlé částky — zvolený preset se podsvítí stejně jako chip v katalogu;
+     při ruční částce zhasnou všechny */
+  var quick = Array.prototype.slice.call(document.querySelectorAll('.pay__quick [data-amount]'));
+  function markChip() {
+    var val = String(amountEl.value).trim();
+    quick.forEach(function (b) {
+      var on = b.getAttribute('data-amount') === val;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+  }
   document.querySelectorAll('[data-amount]').forEach(function (b) {
     if (b === dlEl) return;
     b.addEventListener('click', function () {
       amountEl.value = b.getAttribute('data-amount');
+      markChip();
       render();
       amountEl.focus();
     });
   });
 
   var touched = false;
-  amountEl.addEventListener('input', function () { touched = true; render(); });
+  amountEl.addEventListener('input', function () { touched = true; markChip(); render(); });
   msgEl.addEventListener('input', render);
   /* slovník i přepisy z adminu dorazí až po fetchi — když do částky
      zatím nikdo nesáhl, převezmeme novou výchozí zálohu */
   document.addEventListener('langchange', function () {
     if (!touched && !qHasAmount) amountEl.value = defaultAmount();
+    markChip();
     render();
   });
 
@@ -138,6 +150,7 @@
   var qMsg = q.get('zprava') || q.get('msg');
   amountEl.value = qHasAmount ? qAmount : defaultAmount();
   if (qMsg) msgEl.value = qMsg;
+  markChip();
   render();
 
   /* pro ověření ve vývoji: window.__qrPayload() vrátí aktuální řetězec */

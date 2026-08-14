@@ -131,9 +131,9 @@
     var TAGS = { season: 'tagSeason', wedding: 'tagWedding', box: 'tagBox', decor: 'tagDecor' };
     /* překlady mimo slovník i18n — malé UI katalogu */
     var UI = {
-      cs: { all: 'Vše', cta: 'Chci tuhle', want: 'Mám zájem o: ', empty: 'Tomuhle filtru zatím nic neodpovídá — zkuste jiný, nebo nám napište.',
+      cs: { all: 'Vše', cta: 'Chci tuhle', want: 'Mám zájem o: ', empty: 'Tomuhle filtru zatím nic neodpovídá — zkuste jiný, nebo <a href="./#kontakt">nám napište</a>.',
             avSklad: 'Skladem', avPre: 'Na objednávku ~3 dny' },
-      uk: { all: 'Усі', cta: 'Хочу цей', want: 'Мене цікавить: ', empty: 'Під цей фільтр поки нічого не підходить — спробуйте інший або напишіть нам.',
+      uk: { all: 'Усі', cta: 'Хочу цей', want: 'Мене цікавить: ', empty: 'Під цей фільтр поки нічого не підходить — спробуйте інший або <a href="./#kontakt">напишіть нам</a>.',
             avSklad: 'В наявності', avPre: 'Під замовлення ~3 дні' }
     };
     var TAG_TX = {
@@ -208,8 +208,9 @@
             '<svg class="orn" focusable="false"><use href="#orn-tulip"/></svg></div>';
         }
 
-        /* fotka i nazev vedou na detail kytice; tmava karta bez fotky ne */
-        var href = (it.img && it.id) ? 'kytice?id=' + encodeURIComponent(it.id) : '';
+        /* fotka i nazev vedou na detail; tmava karta bez fotky rovnou do formulare —
+           hover-lift jinak sliboval klik, ktery na 97 % plochy nebyl */
+        var href = (it.img && it.id) ? 'kytice?id=' + encodeURIComponent(it.id) : esc(cta);
         html +=
           '<article class="kat-item' + (it.img ? '' : ' kat-item--fl') + (vis ? '' : ' is-hidden') + '" data-i="' + i + '">' +
           (href ? '<a class="kat-item__link" href="' + href + '">' + photo + '</a>' : photo) +
@@ -223,7 +224,8 @@
           '<a class="kat-item__go" href="' + esc(cta) + '">' + esc(UI[L].cta) + '</a>' +
           '</div></div></article>';
       });
-      html += '<p class="kat-note kat-note--empty"' + (shown ? ' hidden' : '') + '>' + esc(UI[L].empty) + '</p>';
+      /* text empty-stavu je nas vlastni retezec s odkazem, ne data */
+      html += '<p class="kat-note kat-note--empty"' + (shown ? ' hidden' : '') + '>' + UI[L].empty + '</p>';
       katEl.innerHTML = html;
     };
 
@@ -265,7 +267,9 @@
         var chip = e.target.closest('.chip');
         if (!chip) return;
         var group = chip.closest('[data-group]').getAttribute('data-group');
-        active[group] = chip.getAttribute('data-f');
+        var fid = chip.getAttribute('data-f');
+        /* opetovny klik na aktivni chip = navrat na Vse */
+        active[group] = (active[group] === fid && fid !== 'all') ? 'all' : fid;
         syncChips();
         applyFilter();
       });
@@ -301,14 +305,16 @@
             cta: 'Chci tuhle', call: 'Zavolat 723 477 375',
             share: 'Sdílet', copy: 'Zkopírovat odkaz', copied: 'Zkopírováno \u2713',
             avSklad: 'Skladem — po domluvě připravíme ještě dnes', avPre: 'Na předobjednávku — obvykle do 3 dnů',
-            missing: 'Tuhle kytici jsme nenašli — nabídka se mění podle sezóny.',
+            missTitle: 'Tuhle kytici jsme nenašli',
+            missing: 'Nabídka se mění podle sezóny — v katalogu najdete, co vážeme právě teď.',
             toCatalog: 'Prohlédnout katalog',
             note: 'Každá kytice je originál — složení se mění podle sezóny a denní nabídky, fotka je ilustrační. Styl a barevnost vždy zachováme.' },
       uk: { back: '← Назад до каталогу', occ: 'Пасує на', similar: 'Схожі букети',
             cta: 'Хочу цей', call: 'Подзвонити 723 477 375',
             share: 'Поділитися', copy: 'Скопіювати посилання', copied: 'Скопійовано \u2713',
             avSklad: 'В наявності — за домовленістю приготуємо ще сьогодні', avPre: 'Під замовлення — зазвичай до 3 днів',
-            missing: 'Цей букет ми не знайшли — пропозиція змінюється за сезоном.',
+            missTitle: 'Цей букет ми не знайшли',
+            missing: 'Пропозиція змінюється за сезоном — у каталозі знайдете те, що збираємо саме зараз.',
             toCatalog: 'Переглянути каталог',
             note: 'Кожен букет оригінальний — склад змінюється за сезоном і денною пропозицією, фото ілюстративне. Стиль і кольори завжди збережемо.' }
     };
@@ -323,9 +329,12 @@
       dData.items.forEach(function (x) { if (x.id === dId && x.visible !== false) it = x; });
       var simSec = document.getElementById('similarSec');
       if (!it || !it.img) {
+        document.title = T.missTitle + ' — Charm of Flowers';
         detailEl.innerHTML =
-          '<p class="kat-note">' + dEsc(T.missing) + '</p>' +
-          '<p class="reviews__cta" style="justify-content:flex-start"><a class="btn btn--solid" href="katalog">' + dEsc(T.toCatalog) + '</a></p>';
+          '<p class="detail__back"><a href="katalog">' + dEsc(T.back) + '</a></p>' +
+          '<h1 class="detail__title">' + dEsc(T.missTitle) + '</h1>' +
+          '<p class="detail__d">' + dEsc(T.missing) + '</p>' +
+          '<div class="detail__cta"><a class="btn btn--solid" href="katalog">' + dEsc(T.toCatalog) + '</a></div>';
         simSec.hidden = true;
         return;
       }
@@ -538,9 +547,14 @@
   if (location.hash.length > 1) {
     var anchor = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (anchor) {
-      requestAnimationFrame(function () {
-        anchor.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-      });
+      /* scrollIntoView(smooth) tu tise selhaval — liny obsah nad kotvou
+         posouva layout a prohlizec animaci zahodi (mereno: scrollY zustal 0).
+         Skaceme naostro a po plnem nacteni jeste jednou. */
+      var jump = function () {
+        window.scrollTo({ top: anchor.getBoundingClientRect().top + window.scrollY - 88, behavior: 'instant' });
+      };
+      requestAnimationFrame(jump);
+      window.addEventListener('load', function () { requestAnimationFrame(jump); }, { once: true });
     }
   }
 
