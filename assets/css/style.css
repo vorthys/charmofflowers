@@ -162,6 +162,14 @@ section[id], main[id], [id="kontakt"] { scroll-margin-top: 84px; }
 /* na světlém pozadí potřebuje skript tmavší tón, aby byl vidět */
 .mark--on-light .mark__of { color: var(--moss); }
 
+
+/* ---------- 3c. Firemni logo (soubor od designerky, str. 13 brand guide) ----------
+   Vysky kopiruji puvodni dvouradkovy textovy mark (2 radky x .92 x font-size). */
+.mark-img { display: block; width: auto; }
+.mark-img--sm { height: clamp(2.4rem, 5vw, 3rem); }
+.mark-img--md { height: clamp(3.5rem, 8vw, 4.75rem); }
+.mark-img--xl { height: clamp(5.9rem, 22vw, 14.7rem); }
+
 /* ---------- 3b. Dekorativní znak (tulipán z brand guide) ---------- */
 .orn {
   display: block;
@@ -1649,6 +1657,7 @@ section[id], main[id], [id="kontakt"] { scroll-margin-top: 84px; }
 
   /* menší logotyp v hero, ať se nadpis nezalamuje přes tři řádky */
   .mark--xl { font-size: clamp(2.9rem, 16vw, 4.2rem); }
+  .mark-img--xl { height: clamp(5.3rem, 29vw, 7.7rem); }
   /* znak nad fotkou se po zkráceni hero ořezával — na telefonu pryč,
      zůstává v oddělovačích; rámeček fotky jemnější */
   .hero__orn { display: none; }
