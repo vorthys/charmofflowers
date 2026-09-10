@@ -1314,6 +1314,8 @@ section[id], main[id], [id="kontakt"] { scroll-margin-top: 84px; }
 .chat__fab:hover { background: var(--green-2); transform: translateY(-2px); }
 .chat__ico { width: 1.2em; height: 1.2em; fill: var(--chartreuse); }
 
+.chat__down { margin: 0 0 .8rem; color: var(--moss); }
+
 .chat__panel {
   width: min(320px, calc(100vw - 2rem));
   padding: 1.4rem 1.4rem 1.1rem;

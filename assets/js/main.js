@@ -76,38 +76,65 @@
        (hideWidget), aby v rohu nebyly dvě. */
     var liveBtn = document.getElementById('liveChat');
     if (liveBtn) {
-      var ssLoaded = false;
-      liveBtn.addEventListener('click', function () {
-        if (!ssLoaded) {
-          ssLoaded = true;
-          liveBtn.classList.add('is-loading');
-          setTimeout(function () { liveBtn.classList.remove('is-loading'); }, 2500);
+      var SS_KEY = '0f089ed21494eb556856f382d2873d177853118b';
+      var ssLoaded = false, ssDead = false;
 
-          window._smartsupp = window._smartsupp || {};
-          window._smartsupp.key = '0f089ed21494eb556856f382d2873d177853118b';
-          window._smartsupp.hideWidget = true;
-          window._smartsupp.color = '#102713';
-          window._smartsupp.privacyNoticeEnabled = true;
+      var loadSmartsupp = function () {
+        window._smartsupp = window._smartsupp || {};
+        window._smartsupp.key = SS_KEY;
+        window._smartsupp.hideWidget = true;
+        window._smartsupp.color = '#102713';
+        window._smartsupp.privacyNoticeEnabled = true;
 
-          (function (d) {
-            var s, c, o = window.smartsupp = function () { o._.push(arguments); };
-            o._ = [];
-            s = d.getElementsByTagName('script')[0];
-            c = d.createElement('script');
-            c.type = 'text/javascript'; c.charset = 'utf-8'; c.async = true;
-            c.src = 'https://www.smartsuppchat.com/loader.js?';
-            s.parentNode.insertBefore(c, s);
-          })(document);
+        (function (d) {
+          var s, c, o = window.smartsupp = function () { o._.push(arguments); };
+          o._ = [];
+          s = d.getElementsByTagName('script')[0];
+          c = d.createElement('script');
+          c.type = 'text/javascript'; c.charset = 'utf-8'; c.async = true;
+          c.src = 'https://www.smartsuppchat.com/loader.js?';
+          s.parentNode.insertBefore(c, s);
+        })(document);
 
-          window.smartsupp('language', document.documentElement.lang === 'uk' ? 'uk' : 'cs');
-          /* Až návštěvník chat zavře, schováme i bublinu Smartsuppu —
-             jinak by sedla přesně na naši a naše kanály by byly nedostupné. */
-          window.smartsupp('on', 'messenger_close', function () { window.smartsupp('chat:hide'); });
-        }
-
+        window.smartsupp('language', document.documentElement.lang === 'uk' ? 'uk' : 'cs');
+        /* Až návštěvník chat zavře, schováme i bublinu Smartsuppu —
+           jinak by sedla přesně na naši a naše kanály by byly nedostupné. */
+        window.smartsupp('on', 'messenger_close', function () { window.smartsupp('chat:hide'); });
+      };
+      var openChat = function () {
         window.smartsupp('chat:show');
         window.smartsupp('chat:open');
         chatSet(false);
+      };
+      /* Účet Smartsuppu může být zablokovaný nebo klíč neplatný (stalo se:
+         server vracel 403 account_blocked) — tlačítko by pak klikalo do
+         prázdna. Ověříme konfiguraci dřív, než skript vůbec stáhneme;
+         při chybě tlačítko schováme a necháme Instagram a Messenger. */
+      var chatDown = function () {
+        ssDead = true;
+        liveBtn.classList.remove('is-loading');
+        liveBtn.hidden = true;
+        var n = document.createElement('p');
+        n.className = 'chat__sub chat__down';
+        n.textContent = document.documentElement.lang === 'uk'
+          ? 'Живий чат тимчасово недоступний — напишіть нам в Instagram або Messenger.'
+          : 'Živý chat je dočasně nedostupný — napište nám na Instagram nebo Messenger.';
+        liveBtn.parentNode.insertBefore(n, liveBtn);
+      };
+
+      liveBtn.addEventListener('click', function () {
+        if (ssDead) return;
+        if (ssLoaded) { openChat(); return; }
+        ssLoaded = true;
+        liveBtn.classList.add('is-loading');
+        fetch('https://bootstrap.smartsuppchat.com/widget/' + SS_KEY + '.json')
+          .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+          .then(function () {
+            loadSmartsupp();
+            setTimeout(function () { liveBtn.classList.remove('is-loading'); }, 2500);
+            openChat();
+          })
+          .catch(chatDown);
       });
     }
   }
