@@ -49,40 +49,62 @@
         "id": "radost",
         "cs": "Pro radost",
         "uk": "Просто так"
+      },
+      {
+        "id": "do-1-000-kc",
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
+      },
+      {
+        "id": "1-000-2-000-kc",
+        "cs": "1 000 - 2 000 Kč",
+        "uk": "1 000 - 2 000 Kč"
+      },
+      {
+        "id": "od-2-000-kc",
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
       }
     ]
   },
   "items": [
     {
-      "id": "floristka",
-      "img": "",
+      "id": "kytice-z-bilych-kopretinovych-chryzantem",
+      "img": "assets/img/gallery/111",
       "name": {
-        "cs": "Nechám to na floristce",
-        "uk": "Довірюсь флористці"
+        "cs": "Kytice z bílých kopretinových chryzantém",
+        "uk": "Букет з білих хризантем (ромашки)"
       },
       "flowers": {
-        "cs": "vaše příležitost · váš rozpočet",
-        "uk": "ваш привід · ваш бюджет"
+        "cs": "chryzantémy",
+        "uk": "хризантеми "
       },
       "alt": {
-        "cs": "",
-        "uk": ""
+        "cs": "Kytice z bílých kopretinových chryzantém",
+        "uk": "Букет з білих хризантем (ромашки)"
       },
-      "tier": "",
+      "tier": "t2",
       "price": {
-        "cs": "dle rozpočtu",
-        "uk": "за бюджетом"
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
       },
-      "occasions": [],
+      "occasions": [
+        "narozeniny",
+        "laska",
+        "podekovani",
+        "svatba",
+        "sezona",
+        "radost"
+      ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
       "always": true,
       "desc": {
-        "cs": "Řeknete příležitost, rozpočet a pro koho kytice je — a my ji složíme z toho nejkrásnějšího, co ten den ve studiu máme.",
-        "uk": "Скажіть привід, бюджет і для кого букет — і ми зберемо його з найкрасивішого, що є в студії того дня."
+        "cs": "Jemná kytice z bílých kopretinových chryzantém – ztělesnění lehkosti, upřímnosti a přirozené krásy. Jednoduchá, a přesto okouzlující kytice, která přinese teplo a dobrou náladu.\n*сena kytice se může lišit v závislosti na počtu květin.",
+        "uk": "Ніжний букет із білих хризантем-ромашок — втілення легкості, щирості та природної краси. Лаконічний й водночас чарівний букет, яка подарує тепло та гарний настрій.\n*ціна букету може змінюватися залежно від кількості квітів"
       },
-      "avail": ""
+      "avail": "pre3"
     },
     {
       "id": "jiriny",
@@ -1053,38 +1075,95 @@
       "avail": "pre3"
     },
     {
-      "id": "vyzdoba-prostoru",
+      "id": "interierova-kytice",
       "img": "assets/img/gallery/kytice-12",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Květinová výzdoba prostoru",
-        "uk": "Квіткове оформлення простору"
+        "cs": "Interiérová kytice",
+        "uk": "Інтер'єрний букет"
       },
       "flowers": {
-        "cs": "salony · kavárny · akce",
-        "uk": "салони · кав’ярні · події"
+        "cs": "Anturie · pivoňky · stračka · růže · eukalyptus",
+        "uk": "антуріум · півонії · дельфініум ·  троянди · евкаліпт "
       },
       "alt": {
-        "cs": "Kytice v interiéru na konferenčním stolku v teplém večerním světle",
-        "uk": "Букет в інтер’єрі на журнальному столику в теплому вечірньому світлі"
+        "cs": "Interiérová kytice",
+        "uk": "Інтер'єрний букет"
       },
-      "tier": "ind",
+      "tier": "t2",
       "price": {
-        "cs": "individuálně",
-        "uk": "індивідуально"
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "svatba",
+        "narozeniny",
+        "laska",
+        "podekovani",
+        "sezona",
+        "radost"
       ],
-      "tag": "decor",
+      "tag": "",
       "cat": "vyzdoba",
       "visible": true,
       "desc": {
-        "cs": "Květiny pro salony, kavárny a akce — od stolních vazeb po výzdobu celého prostoru. Přijedeme, poradíme, nainstalujeme.",
-        "uk": "Квіти для салонів, кав’ярень і подій — від настільних композицій до оформлення цілого простору. Приїдемо, порадимо, встановимо."
+        "cs": "Výrazná interiérová kytice, která kombinuje jedinečné anturie, něžné pivoňky, stračku a růže. Eukalyptus dodává kompozici lehkost a přirozenou harmonii. Stylový doplněk do každého interiéru.",
+        "uk": "Ефектний інтер’єрний букет, у якому поєднуються виразні антуріуми, ніжні півонії, дельфініум і троянди. Евкаліпт додає композиції легкості та природної гармонії. Стильний акцент для будь-якого простору."
       },
-      "avail": ""
+      "avail": "pre3"
+    },
+    {
+      "id": "nova-kytice-1796223105692",
+      "img": "",
+      "name": {
+        "cs": "",
+        "uk": ""
+      },
+      "flowers": {
+        "cs": "",
+        "uk": ""
+      },
+      "alt": {
+        "cs": "",
+        "uk": ""
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad"
+    },
+    {
+      "id": "nova-kytice-1796223133907",
+      "img": "",
+      "name": {
+        "cs": "",
+        "uk": ""
+      },
+      "flowers": {
+        "cs": "",
+        "uk": ""
+      },
+      "alt": {
+        "cs": "",
+        "uk": ""
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad"
     }
   ]
 }
