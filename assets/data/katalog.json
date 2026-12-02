@@ -987,7 +987,7 @@
       "h": 1400,
       "name": {
         "cs": "Svatební kytice z eustom",
-        "uk": "Весільний букет з еустом"
+        "uk": "Ніжні"
       },
       "flowers": {
         "cs": "eustomy · frézie · eukalyptus",
@@ -1007,7 +1007,7 @@
       ],
       "tag": "wedding",
       "cat": "svatba",
-      "visible": true,
+      "visible": false,
       "desc": {
         "cs": "Vzdušná svatební kytice z eustom a frézií. Na konzultaci projdeme šaty, styl i barvy — kytice bude sedět právě vám.",
         "uk": "Повітряний весільний букет з еустом і фрезій. На консультації розберемо сукню, стиль і кольори — букет пасуватиме саме вам."
