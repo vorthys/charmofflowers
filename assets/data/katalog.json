@@ -1064,6 +1064,40 @@
         "uk": "Букет із польових ромашок — втілення ніжності, простоти та природної краси. Легкий і невимушений, він дарує тепло, щирі емоції та атмосферу літнього настрою.",
         "cs": "Kytice z lučních kopretin – ztělesnění něhy, jednoduchosti a přirozené krásy. Lehká a přirozená kytice, která přináší radost, upřímné emoce a atmosféru letní pohody."
       }
+    },
+    {
+      "id": "kvetinovy-mix-v-kabelce",
+      "img": "",
+      "name": {
+        "cs": "Květinový mix v kabelce",
+        "uk": "Квітковий мікс в сумочці"
+      },
+      "flowers": {
+        "cs": "Hortenzie · chryzantémy · růže · karafiáty · ilex",
+        "uk": "гортензії· хризантеми· рози·  гвоздика· ілекс"
+      },
+      "alt": {
+        "cs": "Květinový mix v kabelce",
+        "uk": "Квітковий мікс в сумочці"
+      },
+      "tier": "t1",
+      "price": {
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
+      },
+      "occasions": [
+        "do-1-000-kc",
+        "mix-kytic",
+        "kvetinove-boxy"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Оригінальна квіткова композиція в сумочці, що поєднує ніжні гортензії, хризантеми, троянди та гвоздики з яскравими акцентами ілексу. Стильний і незвичайний подарунок для особливих моментів.",
+        "cs": "Originální květinová kompozice v kabelce, která spojuje něžné hortenzie, chryzantémy, růže a karafiáty s výraznými akcenty ilexu. Stylový a netradiční dárek pro výjimečné okamžiky."
+      }
     }
   ]
 }
