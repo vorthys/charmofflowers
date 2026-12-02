@@ -863,28 +863,28 @@
       "tag": "",
       "cat": "kytice",
       "visible": true,
-      "avail": "sklad",
+      "avail": "pre3",
       "desc": {
         "cs": "Jemná květinová kompozice v originální kabelce – stylové spojení krásy, elegance a půvabu. Výjimečný dárek, který vykouzlí úsměv a přinese nezapomenutelné chvíle",
         "uk": "Ніжна квіткова композиція в оригінальній сумочці — стильне поєднання краси, елегантності та чарівності. Особливий подарунок, який подарує щирі емоції та незабутні враження"
       }
     },
     {
-      "id": "krabicka-s-klematisem",
+      "id": "kvetinova-mixovana-kompozice-v-mini-boxu",
       "img": "assets/img/gallery/kytice-28",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Krabička s klematisem",
-        "uk": "Коробочка з клематисом"
+        "cs": "Květinová mixovaná kompozice v mini boxu",
+        "uk": "Композиція мікс квітів в міні боксі"
       },
       "flowers": {
-        "cs": "růže · klematis · delphinium",
-        "uk": "троянди · клематис · дельфіній"
+        "cs": "Růže · plamének · stračka · eustomy",
+        "uk": "троянди · клематист · дельфініум · еустома"
       },
       "alt": {
-        "cs": "Malá krabička s bílými růžemi a modrým klematisem v dlani",
-        "uk": "Маленька коробочка з білими трояндами й синім клематисом у долоні"
+        "cs": "Květinová mixovaná kompozice v mini boxu",
+        "uk": "Композиція мікс квітів в міні боксі"
       },
       "tier": "t1",
       "price": {
@@ -893,15 +893,19 @@
       },
       "occasions": [
         "podekovani",
-        "radost"
+        "radost",
+        "narozeniny",
+        "laska",
+        "sezona",
+        "svatba"
       ],
       "tag": "box",
       "cat": "kytice",
       "visible": true,
-      "avail": "sklad",
+      "avail": "pre3",
       "desc": {
-        "cs": "Malá krabička, velké kouzlo. Bílé růže s modrým klematisem — pozornost, která se vejde do jedné dlaně.",
-        "uk": "Маленька коробочка, великі чари. Білі троянди з синім клематисом — знак уваги, що вміщується в одній долоні."
+        "cs": "Elegantní květinová kompozice v mini boxu, která spojuje něžné růže, jemné plaménky, stračku a eustomy. Malý formát plný krásy a osobitého kouzla.",
+        "uk": "Вишукана квіткова композиція в мінібоксі, що поєднує ніжні троянди, витончені клематиси, дельфініум та еустоми. Невеликий формат, сповнений краси та особливого шарму"
       }
     },
     {
