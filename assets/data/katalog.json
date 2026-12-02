@@ -562,7 +562,7 @@
       ],
       "tag": "",
       "cat": "kytice",
-      "visible": true,
+      "visible": false,
       "avail": "pre3",
       "desc": {
         "cs": "Dokonalá koule z růží, u které se těžko hledá začátek a konec. Odstín vybereme spolu — od pudrové po sytě růžovou.",
@@ -597,7 +597,7 @@
       ],
       "tag": "",
       "cat": "kytice",
-      "visible": true,
+      "visible": false,
       "avail": "sklad",
       "desc": {
         "cs": "Šťavnatá malinová barva, které sluší jednoduchost. Trsové růže v růžovém papíru — kytice, co rozsvítí celou místnost.",
@@ -605,38 +605,42 @@
       }
     },
     {
-      "id": "bile-ruze-grand",
+      "id": "51-vysokych-bilych-ruzi-odrudy-avalanche-100-cm",
       "img": "assets/img/gallery/kytice-21",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Bílé růže grand",
-        "uk": "Білі троянди гранд"
+        "cs": "51 vysokých bílých růží odrůdy Avalanche 100 cm",
+        "uk": "51 висока біла троянда сорту Avalanche 100 cm"
       },
       "flowers": {
-        "cs": "bílé růže · velký formát",
-        "uk": "білі троянди · великий формат"
+        "cs": "bílé růže ",
+        "uk": "білі троянди"
       },
       "alt": {
-        "cs": "Velká náruč bílých růží focená venku na ulici",
-        "uk": "Великий оберемок білих троянд, знятий на вулиці"
+        "cs": "51 vysokých bílých růží odrůdy Avalanche",
+        "uk": "51 висока біла троянда сорту Avalanche"
       },
       "tier": "t3",
       "price": {
-        "cs": "od 2 000 Kč",
-        "uk": "від 2 000 Kč"
+        "cs": "od 6 000 Kč",
+        "uk": "ві 6 000 Kč"
       },
       "occasions": [
         "laska",
-        "svatba"
+        "svatba",
+        "narozeniny",
+        "podekovani",
+        "sezona",
+        "radost"
       ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
       "avail": "pre3",
       "desc": {
-        "cs": "Čistá elegance bez jediného kompromisu. Velká náruč bílých růží pro zásnuby, výročí i omluvu, která má být vidět.",
-        "uk": "Чиста елегантність без жодного компромісу. Великий оберемок білих троянд для заручин, річниці чи вибачення, яке має бути помітним."
+        "cs": "51 bílá růže odrůdy Avalanche – ztělesnění něhy, čistoty a luxusu. Velké květy a elegantní vzhled vytvářejí nádhernou kytici, která se stane nezapomenutelným symbolem upřímných citů. \n*сena kytice se může lišit v závislosti na počtu květin.",
+        "uk": "51 біла троянда сорту Avalanche — втілення ніжності, чистоти та розкоші. Великі бутони й витончений вигляд створюють розкішний букет, який стане незабутнім символом щирих почуттів. \n*ціна букету може змінюватися залежно від кількості квітів\n"
       }
     },
     {
