@@ -644,38 +644,42 @@
       }
     },
     {
-      "id": "jarni-mix",
+      "id": "jemna-michana-kytice",
       "img": "assets/img/gallery/kytice-22",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Jarní kytice s tulipány",
-        "uk": "Весняний букет із тюльпанами"
+        "cs": "Jemná míchaná kytice",
+        "uk": "Ніжний мікс букет"
       },
       "flowers": {
-        "cs": "tulipány · růže · karafiáty",
-        "uk": "тюльпани · троянди · гвоздики"
+        "cs": "Tulipány · růže · karafiáty · hortenzie",
+        "uk": "тюльпани · троянди · гвоздики · гортензії"
       },
       "alt": {
-        "cs": "Jarní kytice s tulipány a růžemi v pudrových tónech",
-        "uk": "Весняний букет із тюльпанами й трояндами в пудрових тонах"
+        "cs": "Jemná míchaná kytice",
+        "uk": "Ніжний мікс букет"
       },
       "tier": "t2",
       "price": {
-        "cs": "1 000 – 2 000 Kč",
-        "uk": "1 000 – 2 000 Kč"
+        "cs": "1 500-2 000 Kč",
+        "uk": "1 500-2 000 Kč"
       },
       "occasions": [
         "sezona",
-        "radost"
+        "radost",
+        "narozeniny",
+        "laska",
+        "podekovani",
+        "svatba"
       ],
-      "tag": "season",
+      "tag": "",
       "cat": "kytice",
       "visible": true,
       "avail": "pre3",
       "desc": {
-        "cs": "Jaro svázané stuhou — tulipány, růže a karafiáty v pudrových tónech. V sezóně tulipánů ji máme nejraději čerstvou z rána.",
-        "uk": "Весна, перев’язана стрічкою — тюльпани, троянди й гвоздики в пудрових тонах. У сезон тюльпанів найкраща зранку, щойно зібрана."
+        "cs": "Jemná kombinace tulipánů, růží, karafiátů a hortenzií – harmonické spojení barev a struktur. Elegantní kytice, která přináší radost, něhu a výjimečnou atmosféru.",
+        "uk": "Ніжний мікс із тюльпанів, троянд, гвоздик і гортензій — гармонійне поєднання кольорів та текстур. Витончений букет, що дарує тепло, ніжність і особливий настрій"
       }
     },
     {
