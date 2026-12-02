@@ -683,38 +683,42 @@
       }
     },
     {
-      "id": "tmave-kaly",
+      "id": "autorska-kytice-v-tmavych-odstinech",
       "img": "assets/img/gallery/kytice-23",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Kytice s tmavými kalami",
-        "uk": "Букет із темними калами"
+        "cs": "Autorská kytice v tmavých odstínech",
+        "uk": "Авторський букет в темних відтінках"
       },
       "flowers": {
-        "cs": "kaly · růže · santini",
-        "uk": "кали · троянди · сантіні"
+        "cs": "Kaly · růže · karafiáty",
+        "uk": "кали · троянди · гвоздики"
       },
       "alt": {
-        "cs": "Kytice s tmavými kalami, smetanovými růžemi a zelení",
-        "uk": "Букет із темними калами, вершковими трояндами й зеленню"
+        "cs": "Autorská kytice v tmavých odstínech",
+        "uk": "Авторський букет в темних відтінках"
       },
       "tier": "t2",
       "price": {
-        "cs": "1 000 – 2 000 Kč",
-        "uk": "1 000 – 2 000 Kč"
+        "cs": "1 200– 1 500 Kč",
+        "uk": "1 200– 1 500 Kč"
       },
       "occasions": [
         "podekovani",
-        "radost"
+        "radost",
+        "narozeniny",
+        "laska",
+        "svatba",
+        "sezona"
       ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
       "avail": "pre3",
       "desc": {
-        "cs": "Pro ty, kdo mají rádi drama. Tmavé kaly vedle smetanových růží — kontrast, který působí dospěle a stylově.",
-        "uk": "Для тих, хто любить драму. Темні кали поруч із вершковими трояндами — контраст, що виглядає доросло і стильно."
+        "cs": "Stylová autorská kytice z kal, růží a karafiátů v hlubokých odstínech. Výrazná kombinace květin vytváří elegantní kompozici s jedinečným charakterem.",
+        "uk": "Стильний авторський букет із кал, троянд і гвоздик у глибоких відтінках. Сміливе поєднання квітів створює вишукану композицію з особливим характером. "
       }
     },
     {
