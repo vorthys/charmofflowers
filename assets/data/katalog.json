@@ -1123,6 +1123,38 @@
         "uk": "Ефектний інтер’єрний букет, у якому поєднуються виразні антуріуми, ніжні півонії, дельфініум і троянди. Евкаліпт додає композиції легкості та природної гармонії. Стильний акцент для будь-якого простору."
       },
       "avail": "pre3"
+    },
+    {
+      "id": "kytice-z-lucnich-kopretin",
+      "img": "assets/img/gallery/2222222222222",
+      "name": {
+        "cs": "Kytice z lučních kopretin.",
+        "uk": "Букет з польових ромашок"
+      },
+      "flowers": {
+        "cs": "tanacetum",
+        "uk": "танацетум"
+      },
+      "alt": {
+        "cs": "Kytice z lučních kopretin.",
+        "uk": "Букет з польових ромашок"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 3 500 Kč",
+        "uk": "від 3 500 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Букет із польових ромашок — втілення ніжності, простоти та природної краси. Легкий і невимушений, він дарує тепло, щирі емоції та атмосферу літнього настрою.",
+        "cs": "Kytice z lučních kopretin – ztělesnění něhy, jednoduchosti a přirozené krásy. Lehká a přirozená kytice, která přináší radost, upřímné emoce a atmosféru letní pohody."
+      }
     }
   ]
 }
