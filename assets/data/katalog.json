@@ -1015,38 +1015,42 @@
       "avail": ""
     },
     {
-      "id": "svatebni-ruze",
+      "id": "21-pivonkovych-ruzi",
       "img": "assets/img/gallery/kytice-06",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Svatební kytice z růží",
-        "uk": "Весільний букет із троянд"
+        "cs": "21 pivoňkových růží",
+        "uk": "21 півоноподібна троянда "
       },
       "flowers": {
-        "cs": "krémové růže · frézie",
-        "uk": "кремові троянди · фрезії"
+        "cs": "pivoňkove růží",
+        "uk": "півоноподібні троянди "
       },
       "alt": {
-        "cs": "Velká kytice krémových a růžových pivoňkových růží u světelného nápisu",
-        "uk": "Великий букет кремових і рожевих півонієвих троянд біля світлового напису"
+        "cs": "21 pivoňkových růží",
+        "uk": "21 півоноподібна троянда "
       },
-      "tier": "ind",
+      "tier": "t3",
       "price": {
-        "cs": "individuálně",
-        "uk": "індивідуально"
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "svatba",
+        "radost",
+        "podekovani",
+        "laska",
+        "narozeniny"
       ],
-      "tag": "wedding",
+      "tag": "",
       "cat": "svatba",
       "visible": true,
       "desc": {
-        "cs": "Klasika, která nezklame: krémové růže s frézií. Uvážeme ji tak, aby vydržela celý svatební den.",
-        "uk": "Класика, що не підводить: кремові троянди з фрезією. Зберемо так, щоб букет витримав цілий весільний день."
+        "cs": "21 pivoňková růže – luxusní kytice s bohatými květy a jemnými okvětními lístky. Ztělesnění romantiky, elegance a upřímných citů.",
+        "uk": "21 півоноподібна троянда — розкішний букет із пишними бутонами та ніжними пелюстками. Втілення романтики, елегантності та щирих почуттів."
       },
-      "avail": ""
+      "avail": "pre3"
     },
     {
       "id": "vyzdoba-prostoru",
