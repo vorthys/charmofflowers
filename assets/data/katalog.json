@@ -796,21 +796,21 @@
       }
     },
     {
-      "id": "exoticka-vazba",
+      "id": "trendy-dopaminova-svatebni-kytice",
       "img": "assets/img/gallery/kytice-26",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Exotická vazba",
-        "uk": "Екзотична композиція"
+        "cs": "Trendy dopaminová svatební kytice",
+        "uk": "Трендовий дофаміновий весільний букет"
       },
       "flowers": {
-        "cs": "anthurie · sezónní květy",
-        "uk": "антуріуми · сезонні квіти"
+        "cs": "Anturie · pivoňky · pryskyřníky · keřové růže.",
+        "uk": "антуріуми · півонії · ранункулюси · кущові троянди"
       },
       "alt": {
-        "cs": "Exotická květinová vazba se zelenými anthuriemi na dřevěném stole",
-        "uk": "Екзотична квіткова композиція з зеленими антуріумами на дерев’яному столі"
+        "cs": "Dopaminová svatební kytice. ",
+        "uk": "Дофаміновий весільний букет"
       },
       "tier": "t3",
       "price": {
@@ -818,15 +818,16 @@
         "uk": "від 2 000 Kč"
       },
       "occasions": [
-        "podekovani"
+        "svatba",
+        "laska"
       ],
-      "tag": "decor",
+      "tag": "wedding",
       "cat": "kytice",
       "visible": true,
       "avail": "pre3",
       "desc": {
-        "cs": "Zelené anthurie a květy, které se jen tak nevidí. Vazba pro interiéry, recepce a všechny, kdo chtějí něco jiného než kytici.",
-        "uk": "Зелені антуріуми та квіти, які не побачиш щодня. Композиція для інтер’єрів, рецепцій і всіх, хто хоче щось інше, ніж букет."
+        "cs": "Výrazná svatební kytice pro nevěstu, která se nebojí být výjimečná. Kombinace anturií, pivoněk, pryskyřníků a keřových růží vytváří odvážnou, něžnou a nezapomenutelnou kompozici.",
+        "uk": "Яскравий весільний букет для нареченої, яка не боїться бути особливою. Поєднання антуріумів, півоній, ранункулюсів і кущових троянд створює сміливу, ніжну та незабутню композицію. "
       }
     },
     {
