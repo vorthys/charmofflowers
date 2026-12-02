@@ -831,21 +831,21 @@
       }
     },
     {
-      "id": "darkova-taska",
+      "id": "jemna-kvetinova-kompozice-v-kabelce",
       "img": "assets/img/gallery/kytice-27",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Květinová taška",
-        "uk": "Квіткова сумочка"
+        "cs": "Jemná květinová kompozice v kabelce",
+        "uk": "ніжна квіткова композиція в сумочці"
       },
       "flowers": {
-        "cs": "pivoňky · kopretiny · hortenzie",
-        "uk": "півонії · ромашки · гортензії"
+        "cs": "Pivoňky · heřmánky · chryzantémy · keřové růže",
+        "uk": "півонії · ромашки · хризантеми · кущові рози"
       },
       "alt": {
-        "cs": "Broskvová dárková taška s pivoňkami, kopretinami a stuhou",
-        "uk": "Персикова подарункова сумочка з півоніями, ромашками та стрічкою"
+        "cs": "Jemná květinová kompozice v kabelce",
+        "uk": "ніжна квіткова композиція в сумочці"
       },
       "tier": "t2",
       "price": {
@@ -854,15 +854,19 @@
       },
       "occasions": [
         "narozeniny",
-        "radost"
+        "radost",
+        "laska",
+        "podekovani",
+        "svatba",
+        "sezona"
       ],
-      "tag": "box",
+      "tag": "",
       "cat": "kytice",
       "visible": true,
       "avail": "sklad",
       "desc": {
-        "cs": "Kytice, která se nosí jako kabelka. Pivoňky a kopretiny v tašce se stuhou — dárek a efekt v jednom.",
-        "uk": "Букет, який носять як сумочку. Півонії та ромашки в торбинці зі стрічкою — подарунок і ефект в одному."
+        "cs": "Jemná květinová kompozice v originální kabelce – stylové spojení krásy, elegance a půvabu. Výjimečný dárek, který vykouzlí úsměv a přinese nezapomenutelné chvíle",
+        "uk": "Ніжна квіткова композиція в оригінальній сумочці — стильне поєднання краси, елегантності та чарівності. Особливий подарунок, який подарує щирі емоції та незабутні враження"
       }
     },
     {
