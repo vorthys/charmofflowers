@@ -722,38 +722,42 @@
       }
     },
     {
-      "id": "fialove-kaly",
+      "id": "autorska-kytice-v-serikovych-odstinech",
       "img": "assets/img/gallery/kytice-24",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Fialové kaly a fialy",
-        "uk": "Фіолетові кали та левкої"
+        "cs": "Autorská kytice v šeříkových odstínech",
+        "uk": "Авторський букет в бузкових відтінках"
       },
       "flowers": {
-        "cs": "kaly · fialy · sezónní květy",
-        "uk": "кали · левкої · сезонні квіти"
+        "cs": "Kaly · keřové růže · hortenzie · matiola ",
+        "uk": "кали · кущові рози· гортензії · матіола"
       },
       "alt": {
-        "cs": "Něžná fialová kytice s kalami a fialami v růžovém papíru",
-        "uk": "Ніжний фіолетовий букет із калами й левкоями в рожевому папері"
+        "cs": "Autorská kytice v šeříkových odstínech",
+        "uk": "Авторський букет в бузкових відтінках"
       },
-      "tier": "t2",
+      "tier": "t1",
       "price": {
-        "cs": "1 000 – 2 000 Kč",
-        "uk": "1 000 – 2 000 Kč"
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
       },
       "occasions": [
         "narozeniny",
-        "podekovani"
+        "podekovani",
+        "laska",
+        "sezona",
+        "radost",
+        "svatba"
       ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
-      "avail": "sklad",
+      "avail": "pre3",
       "desc": {
-        "cs": "Něžná fialová v několika vrstvách — kaly, voňavé fialy a to nejlepší ze sezóny. Kytice, která voní stejně dobře, jako vypadá.",
-        "uk": "Ніжний фіолет у кількох шарах — кали, запашні левкої та найкраще з сезону. Букет, що пахне так само гарно, як виглядає."
+        "cs": "Elegantní autorská kytice z kal, keřových růží, hortenzií a matioly v jemných šeříkových odstínech. Harmonické spojení struktur a barev vytváří atmosféru něhy a romantiky. ",
+        "uk": "Вишуканий авторський букет із кал, кущових троянд, гортензій та матіоли в ніжних бузкових відтінках. Гармонійне поєднання фактур і кольорів створює атмосферу ніжності та романтики. "
       }
     },
     {
