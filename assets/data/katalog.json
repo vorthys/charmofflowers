@@ -1200,29 +1200,69 @@
     },
     {
       "id": "kytice-mix-trendy-chryzantem",
-      "img": "",
+      "img": "assets/img/gallery/777",
       "name": {
         "cs": "Kytice – mix trendy chryzantém",
         "uk": "Букет мікс трендових хризантем"
       },
       "flowers": {
-        "cs": "",
-        "uk": "хризантема Бігуді · "
+        "cs": "Chryzantéma Bigoudi · chryzantéma Wien",
+        "uk": "хризантема Bigoudi · хризантема Wien"
       },
       "alt": {
-        "cs": "",
-        "uk": ""
+        "cs": "Kytice – mix trendy chryzantém",
+        "uk": "Букет мікс трендових хризантем"
       },
       "tier": "t2",
       "price": {
         "cs": "1 000 – 2 000 Kč",
         "uk": "1 000 – 2 000 Kč"
       },
-      "occasions": [],
+      "occasions": [
+        "1-000-2-000-kc",
+        "chryzantemy"
+      ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
-      "avail": "sklad"
+      "avail": "pre3",
+      "desc": {
+        "uk": "Стильний букет-мікс із трендових хризантем Bigoudi та Wien. Незвичайна форма пелюсток, цікаві фактури та гармонійне поєднання квітів створюють виразну й водночас ніжну композицію. Чудовий вибір для тих, хто цінує оригінальність і сучасну флористику.\n*ціна букету може змінюватися залежно від кількості квітів",
+        "cs": "Stylová míchaná kytice z trendy chryzantém Bigoudi a Wiena. Neobvyklý tvar okvětních lístků, zajímavé struktury a harmonické spojení květin vytvářejí výraznou, a přesto jemnou kompozici. Skvělá volba pro ty, kteří oceňují originalitu a moderní floristiku.\n*сena kytice se může lišit v závislosti na počtu květin."
+      }
+    },
+    {
+      "id": "michana-kytice-z-35-trsovych-pivonkovych-ruzi",
+      "img": "assets/img/gallery/88888",
+      "name": {
+        "cs": "Míchaná kytice z 35 trsových pivoňkových růží",
+        "uk": "Букет мікс 35 півоноподібних кущових троянд"
+      },
+      "flowers": {
+        "cs": "Trsové růže odrůd Giselle a Sofia",
+        "uk": "кущові троянди сорту Giselle та Sofia"
+      },
+      "alt": {
+        "cs": "Míchaná kytice z 35 trsových pivoňkových růží",
+        "uk": "Букет мікс 35 півоноподібних кущових троянд"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 3 500 Kč",
+        "uk": "від 3 500 Kč"
+      },
+      "occasions": [
+        "trsove-ruze",
+        "od-2-000-kc"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Вишуканий букет із кущових троянд сортів Giselle та Sofia. Ніжні бутони, витончені пелюстки та гармонійне поєднання відтінків створюють романтичну й водночас елегантну композицію. Чудовий подарунок для особливих моментів і щирих почуттів.\n*ціна букету може змінюватися залежно від кількості квітів",
+        "cs": "Elegantní kytice z trsových růží odrůd Giselle a Sofia. Něžné květy, jemné okvětní lístky a harmonické spojení odstínů vytvářejí romantickou a zároveň elegantní kompozici. Krásný dárek pro výjimečné chvíle a upřímné city.\n*сena kytice se může lišit v závislosti na počtu květin."
+      }
     }
   ]
 }
