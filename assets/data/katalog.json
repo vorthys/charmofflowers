@@ -437,8 +437,8 @@
       },
       "tier": "t3",
       "price": {
-        "cs": "od 5 000 Kč",
-        "uk": "від 5 000 Kč"
+        "cs": "od 4 500 Kč",
+        "uk": "від 4 500 Kč"
       },
       "occasions": [
         "laska",
@@ -458,38 +458,42 @@
       }
     },
     {
-      "id": "rude-ruze",
+      "id": "51-cervena-ruze-odrudy-freedom-70-cm",
       "img": "assets/img/gallery/kytice-17",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Rudé růže",
-        "uk": "Червоні троянди"
+        "cs": "51 Červená růže odrůdy Freedom 70 cm",
+        "uk": "51 червона троянда сорту Freedom 70 cm"
       },
       "flowers": {
-        "cs": "rudé růže",
+        "cs": "Červené růže ",
         "uk": "червоні троянди"
       },
       "alt": {
-        "cs": "Kulatá kytice sytě rudých růží pod světelným logem studia",
-        "uk": "Круглий букет насичено червоних троянд під світловим логотипом студії"
+        "cs": "51 Červená růže odrůdy Freedom 70 cm",
+        "uk": "51 червона троянда сорту Freedom 70 cm"
       },
-      "tier": "t2",
+      "tier": "t3",
       "price": {
-        "cs": "1 000 – 2 000 Kč",
-        "uk": "1 000 – 2 000 Kč"
+        "cs": "od 4 000 Kč",
+        "uk": "від 4 000 Kč"
       },
       "occasions": [
         "laska",
-        "narozeniny"
+        "narozeniny",
+        "podekovani",
+        "svatba",
+        "sezona",
+        "radost"
       ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
       "avail": "sklad",
       "desc": {
-        "cs": "Klasika, která nikdy neudělá ostudu. Sytě rudé růže vážeme do kulata a balení vybereme podle toho, komu poputují — decentní, nebo slavnostní.",
-        "uk": "Класика, що ніколи не підведе. Насичено червоні троянди збираємо в круглу форму, а пакування добираємо під того, кому вони поїдуть — стримане чи святкове."
+        "cs": "Červené růže odrůdy Explorer – ztělesnění vášně, luxusu a elegance. Jejich sytě červená barva a velké květy vytvářejí působivou kompozici, která vyjadřuje city beze slov. \n*сena kytice se může lišit v závislosti na počtu květin.",
+        "uk": "Червоні троянди сорту Explorer — втілення пристрасті, розкоші та вишуканості. Глибокий червоний відтінок і великі бутони створюють ефектну композицію, яка говорить про почуття без слів. \n*ціна букету може змінюватися залежно від кількості квітів"
       }
     },
     {
