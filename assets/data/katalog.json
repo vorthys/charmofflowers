@@ -1164,6 +1164,39 @@
         "uk": "Ніжна квіткова композиція в коробці, що поєднує пишні гортензії, кущові та класичні троянди й витончені гвоздики. Гармонійне поєднання форм і відтінків створює атмосферу ніжності та елегантності. Чудовий подарунок, який подарує радість і приємні емоції.",
         "cs": "Jemná květinová kompozice v boxu, která spojuje bohaté hortenzie, trsové i klasické růže a elegantní karafiáty. Harmonické spojení tvarů a odstínů vytváří atmosféru něhy a elegance. Krásný dárek, který potěší a vykouzlí úsměv."
       }
+    },
+    {
+      "id": "kytice-z-trendy-chryzantem-bigudi",
+      "img": "assets/img/gallery/6666",
+      "name": {
+        "cs": "Kytice z trendy chryzantém Bigudi",
+        "uk": "Букет з трендових хризантем Бігуді"
+      },
+      "flowers": {
+        "cs": "chryzantémy Bigudi",
+        "uk": "хризантеми Бігуді"
+      },
+      "alt": {
+        "cs": "Kytice z trendy chryzantém Bigudi",
+        "uk": "Букет з трендових хризантем Бігуді"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc",
+        "chryzantemy"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Букет із трендових хризантем Бігуді — стильна композиція з незвичайними фактурними пелюстками, що привертають увагу своєю оригінальністю. Об’ємні квіти створюють виразний та водночас ніжний образ. Чудовий вибір для тих, хто цінує сучасну флористику й нестандартну красу.\n*ціна букету може змінюватися залежно від кількості квітів",
+        "cs": "Kytice z trendy chryzantém Bigudi – stylová kompozice s netradičními strukturovanými okvětními lístky, které zaujmou svou originalitou. Bohaté květy vytvářejí výrazný, a přesto jemný vzhled. Skvělá volba pro ty, kteří oceňují moderní floristiku a nevšední krásu.\n*сena kytice se může lišit v závislosti na počtu květin."
+      }
     }
   ]
 }
