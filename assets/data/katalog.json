@@ -1329,6 +1329,36 @@
         "uk": "Ніжний букет-мікс, у якому гармонійно поєдналися хризантеми, кущові троянди, еустоми та  гербери. Різноманітність форм і відтінків створює легку, життєрадісну композицію, сповнену свіжості та чарівності. Чудовий подарунок, який подарує гарний настрій і приємні емоції.",
         "cs": "Jemná míchaná kytice, ve které se harmonicky snoubí chryzantémy, trsové růže, eustomy a gerbery. Rozmanitost tvarů a odstínů vytváří lehkou a veselou kompozici plnou svěžesti a půvabu. Krásný dárek, který potěší a vykouzlí úsměv."
       }
+    },
+    {
+      "id": "jemne-ruzova-michana-kytice",
+      "img": "",
+      "name": {
+        "cs": "Jemně růžová míchaná kytice",
+        "uk": "Ніжно-рожевий букет мікс квітів "
+      },
+      "flowers": {
+        "cs": "Chryzantéma · trsová růže · eustoma · hortenzie · anturie",
+        "uk": "хризантема · кущова троянда· еустома · гортензія · антуріум"
+      },
+      "alt": {
+        "cs": "Jemně růžová míchaná kytice",
+        "uk": "Ніжно-рожевий букет мікс квітів "
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 800– 2 000 Kč",
+        "uk": "1 800– 2 000 Kč"
+      },
+      "occasions": [],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Вишуканий букет-мікс, у якому поєдналися ніжні хризантеми, кущові троянди, витончені еустоми, пишні гортензії та екзотичні антуріуми. Різноманітність форм і фактур створює оригінальну композицію з особливим характером. Ідеальний подарунок для тих, хто цінує красу, стиль та незвичайні квіткові поєднання.",
+        "cs": "Elegantní míchaná kytice, ve které se snoubí něžné chryzantémy, trsové růže, půvabné eustomy, bohaté hortenzie a exotické anturie. Rozmanitost tvarů a struktur vytváří originální kompozici s osobitým charakterem. Ideální dárek pro ty, kteří oceňují krásu, styl a nevšední květinové kombinace."
+      }
     }
   ]
 }
