@@ -497,21 +497,21 @@
       }
     },
     {
-      "id": "modre-ruze",
+      "id": "kytice-z-modrych-ruzi",
       "img": "assets/img/gallery/kytice-18",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Modré růže v boxu",
-        "uk": "Сині троянди в коробці"
+        "cs": "Kytice z modrých růží",
+        "uk": "Букет з синіх троянд"
       },
       "flowers": {
-        "cs": "modré růže · dárkový box",
-        "uk": "сині троянди · подарункова коробка"
+        "cs": "modré růže",
+        "uk": "сині троянди "
       },
       "alt": {
-        "cs": "Bílý dárkový box s modrými růžemi a stuhou",
-        "uk": "Біла подарункова коробка з синіми трояндами та стрічкою"
+        "cs": "Kytice z modrých růží",
+        "uk": "Букет з синіх троянд"
       },
       "tier": "t3",
       "price": {
@@ -520,15 +520,18 @@
       },
       "occasions": [
         "laska",
-        "narozeniny"
+        "narozeniny",
+        "podekovani",
+        "sezona",
+        "radost"
       ],
-      "tag": "box",
+      "tag": "",
       "cat": "kytice",
       "visible": true,
       "avail": "pre3",
       "desc": {
-        "cs": "Pro chvíle, kdy má dárek vyrazit dech. Modré růže v bílém boxu se stuhou — neobvyklé, elegantní a rozhodně nezapomenutelné.",
-        "uk": "Для моментів, коли подарунок має перехопити подих. Сині троянди в білій коробці зі стрічкою — незвично, елегантно і точно незабутньо."
+        "cs": "Kytice z modrých růží – neobvyklá a elegantní kompozice, která symbolizuje tajemství, jedinečnost a obdiv. Ideální volba pro ty, kteří oceňují originalitu a chtějí darovat nezapomenutelné emoce.\n*сena kytice se může lišit v závislosti na počtu květin.\n",
+        "uk": "Букет із синіх троянд — незвичайна та вишукана композиція, що символізує загадковість, унікальність і захоплення. Ідеальний вибір для тих, хто цінує оригінальність та хоче подарувати незабутні емоції.\n*ціна букету може змінюватися залежно від кількості квітів\n"
       }
     },
     {
