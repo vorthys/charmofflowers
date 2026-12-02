@@ -1131,6 +1131,39 @@
         "uk": "Кущові півоноподібні троянди — поєднання ніжності, розкоші та природної краси. Їхні пишні бутони й безліч пелюсток створюють особливий об’єм та вишуканий вигляд. Чудовий вибір для тих, хто хоче подарувати щирі емоції та незабутню красу.",
         "cs": "Trsové pivoňkové růže – spojení něhy, luxusu a přirozené krásy. Jejich bohaté květy s množstvím okvětních lístků vytvářejí nádherný objem a elegantní vzhled. Ideální volba pro každého, kdo chce darovat upřímné emoce a nezapomenutelnou krásu."
       }
+    },
+    {
+      "id": "jemna-kvetinova-kompozice-v-boxu",
+      "img": "assets/img/gallery/5555",
+      "name": {
+        "cs": "Jemná květinová kompozice v boxu",
+        "uk": "Ніжна квіткова композиція в коробці "
+      },
+      "flowers": {
+        "cs": "Hortenzie · trsové růže · růže · karafiáty",
+        "uk": "гортензії· кущові рози· рози·  гвоздика"
+      },
+      "alt": {
+        "cs": "Jemná květinová kompozice v boxu",
+        "uk": "Ніжна квіткова композиція в коробці "
+      },
+      "tier": "t1",
+      "price": {
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
+      },
+      "occasions": [
+        "do-1-000-kc",
+        "kvetinove-boxy"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Ніжна квіткова композиція в коробці, що поєднує пишні гортензії, кущові та класичні троянди й витончені гвоздики. Гармонійне поєднання форм і відтінків створює атмосферу ніжності та елегантності. Чудовий подарунок, який подарує радість і приємні емоції.",
+        "cs": "Jemná květinová kompozice v boxu, která spojuje bohaté hortenzie, trsové i klasické růže a elegantní karafiáty. Harmonické spojení tvarů a odstínů vytváří atmosféru něhy a elegance. Krásný dárek, který potěší a vykouzlí úsměv."
+      }
     }
   ]
 }
