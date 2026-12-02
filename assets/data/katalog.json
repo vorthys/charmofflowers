@@ -21,34 +21,9 @@
     ],
     "prilezitost": [
       {
-        "id": "narozeniny",
-        "cs": "Narozeniny",
-        "uk": "День народження"
-      },
-      {
-        "id": "laska",
-        "cs": "Láska a výročí",
-        "uk": "Кохання та річниці"
-      },
-      {
-        "id": "podekovani",
-        "cs": "Poděkování",
-        "uk": "Подяка"
-      },
-      {
         "id": "svatba",
         "cs": "Svatba",
         "uk": "Весілля"
-      },
-      {
-        "id": "sezona",
-        "cs": "Sezónní",
-        "uk": "Сезонні"
-      },
-      {
-        "id": "radost",
-        "cs": "Pro radost",
-        "uk": "Просто так"
       },
       {
         "id": "do-1-000-kc",
@@ -68,12 +43,32 @@
       {
         "id": "kytice-z-ruzi",
         "cs": "Kytice z růží",
-        "uk": "букет з троянд"
+        "uk": "троянди"
       },
       {
         "id": "mix-kytic",
         "cs": "mix kytic",
         "uk": "мікс букети"
+      },
+      {
+        "id": "chryzantemy",
+        "cs": "Chryzantémy",
+        "uk": "хризантеми"
+      },
+      {
+        "id": "kvetinove-boxy",
+        "cs": "Květinové boxy",
+        "uk": "квіткові бокси"
+      },
+      {
+        "id": "trsove-ruze",
+        "cs": "Trsové růže",
+        "uk": "кущові троянди"
+      },
+      {
+        "id": "vanoce",
+        "cs": "Vánoce",
+        "uk": "Різдво"
       }
     ]
   },
@@ -133,11 +128,7 @@
         "cs": "1 000 – 2 000 Kč",
         "uk": "1 000 – 2 000 Kč"
       },
-      "occasions": [
-        "sezona",
-        "radost",
-        "narozeniny"
-      ],
+      "occasions": [],
       "tag": "season",
       "cat": "kytice",
       "visible": false,
@@ -170,10 +161,6 @@
         "uk": "від 5000 Kč"
       },
       "occasions": [
-        "laska",
-        "narozeniny",
-        "podekovani",
-        "radost",
         "svatba"
       ],
       "tag": "",
@@ -207,13 +194,7 @@
         "cs": "od 3 500 Kč",
         "uk": "від 3 500  Kč"
       },
-      "occasions": [
-        "narozeniny",
-        "podekovani",
-        "sezona",
-        "radost",
-        "laska"
-      ],
+      "occasions": [],
       "tag": "",
       "cat": "kytice",
       "visible": true,
@@ -246,10 +227,6 @@
         "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
-        "laska",
-        "radost",
-        "narozeniny",
-        "podekovani",
         "svatba"
       ],
       "tag": "",
@@ -283,10 +260,7 @@
         "cs": "individuálně",
         "uk": "індивідуально"
       },
-      "occasions": [
-        "sezona",
-        "radost"
-      ],
+      "occasions": [],
       "tag": "season",
       "cat": "kytice",
       "visible": false,
@@ -319,10 +293,6 @@
         "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
-        "podekovani",
-        "radost",
-        "narozeniny",
-        "laska",
         "svatba"
       ],
       "tag": "",
@@ -356,13 +326,7 @@
         "cs": "od 5 000 Kč",
         "uk": "від 5 000 Kč"
       },
-      "occasions": [
-        "sezona",
-        "podekovani",
-        "narozeniny",
-        "laska",
-        "radost"
-      ],
+      "occasions": [],
       "tag": "season",
       "cat": "kytice",
       "visible": true,
@@ -394,10 +358,7 @@
         "cs": "1 000 – 2 000 Kč",
         "uk": "1 000 – 2 000 Kč"
       },
-      "occasions": [
-        "sezona",
-        "radost"
-      ],
+      "occasions": [],
       "tag": "season",
       "cat": "kytice",
       "visible": false,
@@ -430,11 +391,7 @@
         "uk": "від 2 700 Kč"
       },
       "occasions": [
-        "narozeniny",
-        "laska",
-        "podekovani",
-        "svatba",
-        "radost"
+        "svatba"
       ],
       "tag": "",
       "cat": "box",
@@ -468,12 +425,7 @@
         "uk": "від 4 500 Kč"
       },
       "occasions": [
-        "laska",
-        "narozeniny",
-        "podekovani",
-        "svatba",
-        "sezona",
-        "radost"
+        "svatba"
       ],
       "tag": "",
       "cat": "kytice",
@@ -507,12 +459,7 @@
         "uk": "від 4 000 Kč"
       },
       "occasions": [
-        "laska",
-        "narozeniny",
-        "podekovani",
-        "svatba",
-        "sezona",
-        "radost"
+        "svatba"
       ],
       "tag": "",
       "cat": "kytice",
@@ -545,13 +492,7 @@
         "cs": "od 2 000 Kč",
         "uk": "від 2 000 Kč"
       },
-      "occasions": [
-        "laska",
-        "narozeniny",
-        "podekovani",
-        "sezona",
-        "radost"
-      ],
+      "occasions": [],
       "tag": "",
       "cat": "kytice",
       "visible": true,
@@ -583,10 +524,7 @@
         "cs": "od 2 000 Kč",
         "uk": "від 2 000 Kč"
       },
-      "occasions": [
-        "laska",
-        "narozeniny"
-      ],
+      "occasions": [],
       "tag": "",
       "cat": "kytice",
       "visible": false,
@@ -618,10 +556,7 @@
         "cs": "1 000 – 2 000 Kč",
         "uk": "1 000 – 2 000 Kč"
       },
-      "occasions": [
-        "narozeniny",
-        "radost"
-      ],
+      "occasions": [],
       "tag": "",
       "cat": "kytice",
       "visible": false,
@@ -654,12 +589,7 @@
         "uk": "ві 6 000 Kč"
       },
       "occasions": [
-        "laska",
-        "svatba",
-        "narozeniny",
-        "podekovani",
-        "sezona",
-        "radost"
+        "svatba"
       ],
       "tag": "",
       "cat": "kytice",
@@ -693,11 +623,6 @@
         "uk": "1 500-2 000 Kč"
       },
       "occasions": [
-        "sezona",
-        "radost",
-        "narozeniny",
-        "laska",
-        "podekovani",
         "svatba"
       ],
       "tag": "",
@@ -732,12 +657,7 @@
         "uk": "1 200– 1 500 Kč"
       },
       "occasions": [
-        "podekovani",
-        "radost",
-        "narozeniny",
-        "laska",
-        "svatba",
-        "sezona"
+        "svatba"
       ],
       "tag": "",
       "cat": "kytice",
@@ -771,11 +691,6 @@
         "uk": "до 1 000 Kč"
       },
       "occasions": [
-        "narozeniny",
-        "podekovani",
-        "laska",
-        "sezona",
-        "radost",
         "svatba"
       ],
       "tag": "",
@@ -809,10 +724,7 @@
         "cs": "do 1 000 Kč",
         "uk": "до 1 000 Kč"
       },
-      "occasions": [
-        "radost",
-        "podekovani"
-      ],
+      "occasions": [],
       "tag": "",
       "cat": "kytice",
       "visible": false,
@@ -845,8 +757,7 @@
         "uk": "від 2 000 Kč"
       },
       "occasions": [
-        "svatba",
-        "laska"
+        "svatba"
       ],
       "tag": "wedding",
       "cat": "kytice",
@@ -880,12 +791,7 @@
         "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
-        "narozeniny",
-        "radost",
-        "laska",
-        "podekovani",
-        "svatba",
-        "sezona"
+        "svatba"
       ],
       "tag": "",
       "cat": "kytice",
@@ -919,11 +825,6 @@
         "uk": "до 1 000 Kč"
       },
       "occasions": [
-        "podekovani",
-        "radost",
-        "narozeniny",
-        "laska",
-        "sezona",
         "svatba"
       ],
       "tag": "box",
@@ -957,9 +858,7 @@
         "cs": "1 000 – 2 000 Kč",
         "uk": "1 000 – 2 000 Kč"
       },
-      "occasions": [
-        "narozeniny"
-      ],
+      "occasions": [],
       "tag": "",
       "cat": "kytice",
       "visible": false,
@@ -991,13 +890,7 @@
         "cs": "do 1 000 Kč",
         "uk": "до 1 000 Kč"
       },
-      "occasions": [
-        "sezona",
-        "podekovani",
-        "narozeniny",
-        "laska",
-        "radost"
-      ],
+      "occasions": [],
       "tag": "season",
       "cat": "kytice",
       "visible": true,
@@ -1064,11 +957,7 @@
         "uk": "від 2 000 Kč"
       },
       "occasions": [
-        "svatba",
-        "radost",
-        "podekovani",
-        "laska",
-        "narozeniny"
+        "svatba"
       ],
       "tag": "",
       "cat": "svatba",
@@ -1102,12 +991,7 @@
         "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
-        "svatba",
-        "narozeniny",
-        "laska",
-        "podekovani",
-        "sezona",
-        "radost"
+        "svatba"
       ],
       "tag": "",
       "cat": "vyzdoba",
