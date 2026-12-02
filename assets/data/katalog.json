@@ -64,6 +64,16 @@
         "id": "od-2-000-kc",
         "cs": "od 2 000 Kč",
         "uk": "від 2 000 Kč"
+      },
+      {
+        "id": "kytice-z-ruzi",
+        "cs": "Kytice z růží",
+        "uk": "букет з троянд"
+      },
+      {
+        "id": "mix-kytic",
+        "cs": "mix kytic",
+        "uk": "мікс букети"
       }
     ]
   },
