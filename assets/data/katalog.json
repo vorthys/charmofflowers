@@ -419,37 +419,42 @@
       "avail": "pre3"
     },
     {
-      "id": "rude-ruze-grand",
+      "id": "51-cervena-ruze-odrudy-explorer-80-cm",
       "img": "assets/img/gallery/kytice-16",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Rudé růže grand",
-        "uk": "Червоні троянди гранд"
+        "cs": "51 Červená růže odrůdy Explorer 80 cm",
+        "uk": "51 червона троянда сорту Explorer 80 cm"
       },
       "flowers": {
-        "cs": "rudé růže · velký formát",
-        "uk": "червоні троянди · великий формат"
+        "cs": "Červené růže ",
+        "uk": "червоні троянди "
       },
       "alt": {
-        "cs": "Floristka s velkou kuželovou kyticí rudých růží ve studiu",
-        "uk": "Флористка з великим конусним букетом червоних троянд у студії"
+        "cs": "Červené růže ",
+        "uk": "червоні троянди "
       },
       "tier": "t3",
       "price": {
-        "cs": "od 2 000 Kč",
-        "uk": "від 2 000 Kč"
+        "cs": "od 5 000 Kč",
+        "uk": "від 5 000 Kč"
       },
       "occasions": [
-        "laska"
+        "laska",
+        "narozeniny",
+        "podekovani",
+        "svatba",
+        "sezona",
+        "radost"
       ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
       "avail": "pre3",
       "desc": {
-        "cs": "Velké gesto beze slov — náruč rudých růží v počtu, který si řeknete. Připravujeme ji na objednávku, aby každý květ stál přesně tam, kde má.",
-        "uk": "Великий жест без слів — оберемок червоних троянд у кількості, яку оберете ви. Готуємо на замовлення, щоб кожна квітка стояла саме там, де треба."
+        "cs": "Luxusní červené růže odrůdy Explorer – symbol vášně, lásky a elegance. Jejich sytá barva a ušlechtilá krása zanechají nezapomenutelný dojem. \n*сena kytice se může lišit v závislosti na počtu květin.",
+        "uk": "Розкішні червоні троянди сорту Explorer — символ пристрасті, кохання та елегантності. Їхній насичений відтінок і благородна краса створюють незабутнє враження.\n*ціна букету може змінюватися залежно від кількості квітів\n"
       }
     },
     {
