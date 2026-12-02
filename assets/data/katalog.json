@@ -992,8 +992,8 @@
       "cat": "svatba",
       "visible": true,
       "desc": {
-        "cs": "21 pivoňková růže – luxusní kytice s bohatými květy a jemnými okvětními lístky. Ztělesnění romantiky, elegance a upřímných citů.",
-        "uk": "21 півоноподібна троянда — розкішний букет із пишними бутонами та ніжними пелюстками. Втілення романтики, елегантності та щирих почуттів."
+        "cs": "21 pivoňková růže – luxusní kytice s bohatými květy a jemnými okvětními lístky. Ztělesnění romantiky, elegance a upřímných citů.\n*сena kytice se může lišit v závislosti na počtu květin",
+        "uk": "21 півоноподібна троянда — розкішний букет із пишними бутонами та ніжними пелюстками. Втілення романтики, елегантності та щирих почуттів.\n*ціна букету може змінюватися залежно від кількості квітів"
       },
       "avail": "pre3"
     },
@@ -1061,8 +1061,8 @@
       "visible": true,
       "avail": "pre3",
       "desc": {
-        "uk": "Букет із польових ромашок — втілення ніжності, простоти та природної краси. Легкий і невимушений, він дарує тепло, щирі емоції та атмосферу літнього настрою.",
-        "cs": "Kytice z lučních kopretin – ztělesnění něhy, jednoduchosti a přirozené krásy. Lehká a přirozená kytice, která přináší radost, upřímné emoce a atmosféru letní pohody."
+        "uk": "Букет із польових ромашок — втілення ніжності, простоти та природної краси. Легкий і невимушений, він дарує тепло, щирі емоції та атмосферу літнього настрою.\n*ціна букету може змінюватися залежно від кількості квітів",
+        "cs": "Kytice z lučních kopretin – ztělesnění něhy, jednoduchosti a přirozené krásy. Lehká a přirozená kytice, která přináší radost, upřímné emoce a atmosféru letní pohody.\n*сena kytice se může lišit v závislosti na počtu květin."
       }
     },
     {
@@ -1128,8 +1128,8 @@
       "visible": true,
       "avail": "pre3",
       "desc": {
-        "uk": "Кущові півоноподібні троянди — поєднання ніжності, розкоші та природної краси. Їхні пишні бутони й безліч пелюсток створюють особливий об’єм та вишуканий вигляд. Чудовий вибір для тих, хто хоче подарувати щирі емоції та незабутню красу.",
-        "cs": "Trsové pivoňkové růže – spojení něhy, luxusu a přirozené krásy. Jejich bohaté květy s množstvím okvětních lístků vytvářejí nádherný objem a elegantní vzhled. Ideální volba pro každého, kdo chce darovat upřímné emoce a nezapomenutelnou krásu."
+        "uk": "Кущові півоноподібні троянди — поєднання ніжності, розкоші та природної краси. Їхні пишні бутони й безліч пелюсток створюють особливий об’єм та вишуканий вигляд. Чудовий вибір для тих, хто хоче подарувати щирі емоції та незабутню красу.\n*ціна букету може змінюватися залежно від кількості квітів",
+        "cs": "Trsové pivoňkové růže – spojení něhy, luxusu a přirozené krásy. Jejich bohaté květy s množstvím okvětních lístků vytvářejí nádherný objem a elegantní vzhled. Ideální volba pro každého, kdo chce darovat upřímné emoce a nezapomenutelnou krásu.\n*сena kytice se může lišit v závislosti na počtu květin."
       }
     },
     {
