@@ -251,10 +251,10 @@
         "cs": " hortenzií ",
         "uk": "Гортензії"
       },
-      "tier": "t1",
+      "tier": "ind",
       "price": {
-        "cs": "do 1 000 Kč",
-        "uk": "до 1 000 Kč"
+        "cs": "individuálně",
+        "uk": "індивідуально"
       },
       "occasions": [
         "sezona",
@@ -264,10 +264,10 @@
       "cat": "kytice",
       "visible": false,
       "desc": {
-        "cs": "Nadýchané hortenzie, které zaplní celou náruč. Barvu — modrou, růžovou nebo bílou — vybereme podle denní nabídky.",
-        "uk": "Пишні гортензії, що заповнюють цілий оберемок. Колір — блакитний, рожевий чи білий — підберемо за денною пропозицією."
+        "cs": "Kytice z hortenzií – něžná a elegantní kompozice, která okouzlí svou bohatostí a krásou. Ideální dárek pro každou výjimečnou chvíli\n*сena kytice se může lišit v závislosti na počtu květin.",
+        "uk": "Букет із гортензій — ніжна та вишукана композиція, що зачаровує своєю пишністю й красою. Ідеальний подарунок для будь-якої особливої миті\n*ціна букету може змінюватися залежно від кількості квітів"
       },
-      "avail": "sklad"
+      "avail": "pre3"
     },
     {
       "id": "gerbery-a-ruze",
@@ -279,30 +279,33 @@
         "uk": "Ніжний мікс квітів у боксі"
       },
       "flowers": {
-        "cs": "gerbery · růže · zeleň",
-        "uk": "гербери · троянди · зелень"
+        "cs": "Gerbery · růže · eustomy",
+        "uk": "гербери · троянди · еустоми"
       },
       "alt": {
         "cs": "Kytice růžových gerber, růží a hledíků pod světelným logem studia",
-        "uk": "Букет рожевих гербер, троянд і ротиків під світловим логотипом студії"
+        "uk": "Ніжний мікс квітів у боксі"
       },
-      "tier": "t1",
+      "tier": "t2",
       "price": {
-        "cs": "do 1 000 Kč",
-        "uk": "до 1 000 Kč"
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
         "podekovani",
-        "radost"
+        "radost",
+        "narozeniny",
+        "laska",
+        "svatba"
       ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
       "desc": {
-        "cs": "Veselá kytice z gerber a růží, která rozsvítí den. Malá pozornost s velkou radostí — připravíme na počkání.",
-        "uk": "Веселий букет із гербер і троянд, що освітлює день. Маленький знак уваги з великою радістю — зберемо, поки чекаєте."
+        "cs": "Jemná květinová kompozice v boxu, která spojuje krásu, lehkost a harmonii. Ideální dárek pro radost a výjimečné okamžiky",
+        "uk": "Ніжна квіткова композиція в боксі, що поєднує красу, легкість і гармонію. Ідеальний подарунок, щоб подарувати особливі емоції та приємні миті"
       },
-      "avail": "sklad"
+      "avail": "pre3"
     },
     {
       "id": "podzimni-vazba",
