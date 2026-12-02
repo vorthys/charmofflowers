@@ -1428,6 +1428,40 @@
         "uk": "Ніжний та водночас виразний букет-мікс, у якому поєдналися класичні й кущові троянди, витончені еустоми, гортензії та яскраві гербери. Гармонійне поєднання квітів створює об’ємну композицію, сповнену ніжності, свіжості та чарівності. Чудовий подарунок для особливих моментів і приємних емоцій.",
         "cs": "Jemná a zároveň výrazná míchaná kytice, ve které se snoubí klasické i trsové růže, půvabné eustomy, hortenzie a výrazné gerbery. Harmonické spojení květin vytváří bohatou kompozici plnou něhy, svěžesti a půvabu. Krásný dárek pro výjimečné chvíle a radostné okamžiky."
       }
+    },
+    {
+      "id": "bilo-zeleny-mix-kvetin-v-boxu",
+      "img": "assets/img/gallery/15",
+      "name": {
+        "cs": "Bílo-zelený mix květin v boxu",
+        "uk": "Біло-зелений мікс квітів у боксі"
+      },
+      "flowers": {
+        "cs": "Trsová růže · eukalyptus · matiola · hortenzie · eustomy",
+        "uk": "кущова троянда· евкаліпт· матіола· гортензія· еустоми"
+      },
+      "alt": {
+        "cs": "Bílo-zelený mix květin v boxu",
+        "uk": "Біло-зелений мікс квітів у боксі"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "1-000-2-000-kc",
+        "kvetinove-boxy",
+        "mix-kytic"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Ніжна квіткова композиція в біло-зеленій гамі, що поєднує кущові троянди, ароматний евкаліпт, витончену матіолу, пишні гортензії та ніжні еустоми. Гармонійне поєднання природних відтінків і різноманітних фактур створює атмосферу свіжості, легкості та елегантності. Ідеальний подарунок для особливих моментів.",
+        "cs": "Jemná květinová kompozice v bílo-zelených tónech, která spojuje trsové růže, voňavý eukalyptus, elegantní matiolu, bohaté hortenzie a něžné eustomy. Harmonické spojení přírodních odstínů a rozmanitých struktur vytváří atmosféru svěžesti, lehkosti a elegance. Ideální dárek pro výjimečné okamžiky."
+      }
     }
   ]
 }
