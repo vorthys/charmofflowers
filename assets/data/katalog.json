@@ -1296,6 +1296,39 @@
         "uk": "Екзотичний букет-мікс, у якому поєдналися незвичайні хризантеми Bigoudi, червоні троянди, виразні антуріуми та оригінальна целозія. Різноманітність форм і фактур створює сміливу, стильну композицію з особливим характером. Ідеальний вибір для тих, хто любить нестандартні квіткові поєднання.",
         "cs": "Exotická míchaná kytice, ve které se snoubí netradiční chryzantémy Bigoudi, něžné růže, výrazné anturie a originální nevadlec. Rozmanitost tvarů a struktur vytváří odvážnou a stylovou kompozici s osobitým charakterem. Ideální volba pro ty, kteří mají rádi nevšední květinové kombinace."
       }
+    },
+    {
+      "id": "michana-kytice-kvetin",
+      "img": "assets/img/gallery/10",
+      "name": {
+        "cs": "Míchaná kytice květin",
+        "uk": "Букет мікс квітів "
+      },
+      "flowers": {
+        "cs": "Chryzantéma · trsová růže · eustoma · gerbera",
+        "uk": "хризантема · кущова троянда· еустома· гербера"
+      },
+      "alt": {
+        "cs": "Míchaná kytice květin",
+        "uk": "Букет мікс квітів "
+      },
+      "tier": "t1",
+      "price": {
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
+      },
+      "occasions": [
+        "do-1-000-kc",
+        "mix-kytic"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Ніжний букет-мікс, у якому гармонійно поєдналися хризантеми, кущові троянди, еустоми та яскраві гербери. Різноманітність форм і відтінків створює легку, життєрадісну композицію, сповнену свіжості та чарівності. Чудовий подарунок, який подарує гарний настрій і приємні емоції.",
+        "cs": "Jemná míchaná kytice, ve které se harmonicky snoubí chryzantémy, trsové růže, eustomy a výrazné gerbery. Rozmanitost tvarů a odstínů vytváří lehkou a veselou kompozici plnou svěžesti a půvabu. Krásný dárek, který potěší a vykouzlí úsměv."
+      }
     }
   ]
 }
