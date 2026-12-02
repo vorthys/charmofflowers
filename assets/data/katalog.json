@@ -1098,6 +1098,39 @@
         "uk": "Оригінальна квіткова композиція в сумочці, що поєднує ніжні гортензії, хризантеми, троянди та гвоздики з яскравими акцентами ілексу. Стильний і незвичайний подарунок для особливих моментів.",
         "cs": "Originální květinová kompozice v kabelce, která spojuje něžné hortenzie, chryzantémy, růže a karafiáty s výraznými akcenty ilexu. Stylový a netradiční dárek pro výjimečné okamžiky."
       }
+    },
+    {
+      "id": "syte-ruzove-trsove-ruze",
+      "img": "assets/img/gallery/444",
+      "name": {
+        "cs": "Sytě růžové trsové růže",
+        "uk": "Яскраво-рожеві кущові троянди "
+      },
+      "flowers": {
+        "cs": "Trsové pivoňkové růže",
+        "uk": "кущові півоноподібні троянди"
+      },
+      "alt": {
+        "cs": "Sytě růžové trsové růže",
+        "uk": "Яскраво-рожеві кущові троянди "
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc",
+        "trsove-ruze"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Кущові півоноподібні троянди — поєднання ніжності, розкоші та природної краси. Їхні пишні бутони й безліч пелюсток створюють особливий об’єм та вишуканий вигляд. Чудовий вибір для тих, хто хоче подарувати щирі емоції та незабутню красу.",
+        "cs": "Trsové pivoňkové růže – spojení něhy, luxusu a přirozené krásy. Jejich bohaté květy s množstvím okvětních lístků vytvářejí nádherný objem a elegantní vzhled. Ideální volba pro každého, kdo chce darovat upřímné emoce a nezapomenutelnou krásu."
+      }
     }
   ]
 }
