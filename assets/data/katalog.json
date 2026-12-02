@@ -90,8 +90,8 @@
       "w": 1050,
       "h": 1400,
       "name": {
-        "cs": "Jiřiny v letním balení",
-        "uk": "Жоржини в літньому пакуванні"
+        "cs": "Jiřiny ",
+        "uk": "Жоржини "
       },
       "flowers": {
         "cs": "jiřiny · sezónní nabídka",
@@ -113,34 +113,34 @@
       ],
       "tag": "season",
       "cat": "kytice",
-      "visible": true,
+      "visible": false,
       "desc": {
-        "cs": "Jiřiny z konce léta v lehkém papíru — kytice, která vypadá, jako by právě přišla ze zahrady. Vážeme z denní nabídky.",
-        "uk": "Жоржини кінця літа в легкому папері — букет, наче щойно з саду. Збираємо з денної пропозиції."
+        "cs": "Kytice oranžových jiřin v růžovém balení se stuhou Charm of Flowers. ",
+        "uk": "Букет помаранчевих жоржин у рожевому пакуванні зі стрічкою Charm of Flowers. \n"
       },
-      "avail": "sklad"
+      "avail": ""
     },
     {
-      "id": "pivonkove-ruze-grand",
+      "id": "pivonkove-ruze-pink-exspression",
       "img": "assets/img/gallery/kytice-09",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Pivoňkové růže grand",
-        "uk": "Півонієві троянди гранд"
+        "cs": "Pivoňkové růže Pink Exspression",
+        "uk": "Піоноподібні троянди Pink Exspression"
       },
       "flowers": {
-        "cs": "trsové pivoňkové růže",
-        "uk": "кущові півонієві троянди"
+        "cs": "pivoňkové růže",
+        "uk": "Піоноподібні троянди"
       },
       "alt": {
-        "cs": "Velká kytice růžových pivoňkových růží pod světelným logem studia",
-        "uk": "Великий букет рожевих півонієвих троянд під світловим логотипом студії"
+        "cs": "Kytice z 51 pivoňkových růží odrůdy Pink Expression",
+        "uk": "букет з 51 піоноподібної троянди сорту Pink Exspression"
       },
       "tier": "t3",
       "price": {
-        "cs": "od 2 000 Kč",
-        "uk": "від 2 000 Kč"
+        "cs": "od 5000 Kč",
+        "uk": "від 5000 Kč"
       },
       "occasions": [
         "laska",
@@ -150,62 +150,65 @@
       "cat": "kytice",
       "visible": true,
       "desc": {
-        "cs": "Velkorysá náruč trsových pivoňkových růží — dárek, který nepotřebuje slova. Odstín vybereme podle sezóny, od pudrové po sytě růžovou.",
-        "uk": "Щедрий оберемок кущових півонієвих троянд — подарунок, якому не потрібні слова. Відтінок підберемо за сезоном, від пудрового до насичено-рожевого."
+        "cs": "Kytice z 51 pivoňkových růží odrůdy Pink Expression\n*сena kytice se může lišit v závislosti na počtu květin.",
+        "uk": "букет з 51 піоноподібної троянди сорту Pink Exspression \n*ціна букету може змінюватися залежно від кількості квітів"
       },
       "avail": "pre3"
     },
     {
-      "id": "anthurie",
+      "id": "autorska-kvetinova-kompozice-v-boxu",
       "img": "assets/img/gallery/kytice-01",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Kytice s anthurii",
-        "uk": "Букет з антуріумами"
+        "cs": "Autorská květinová kompozice v boxu",
+        "uk": "Авторська композиція в боксі "
       },
       "flowers": {
-        "cs": "anthurie · růže · kopretiny",
-        "uk": "антуріуми · троянди · ромашки"
+        "cs": "anturie · růže · hortenzie",
+        "uk": "антуріуми · троянди · гортензії"
       },
       "alt": {
-        "cs": "Floristka s kyticí červených anthurií, jiřin a růží u kamenné zdi",
-        "uk": "Флористка з букетом червоних антуріумів, жоржин і троянд біля кам’яної стіни"
+        "cs": "Autorská kompozice v boxu v sytých červených tónech",
+        "uk": "Авторська композиція в боксі в насичених червоних барвах"
       },
-      "tier": "t2",
+      "tier": "t3",
       "price": {
-        "cs": "1 000 – 2 000 Kč",
-        "uk": "1 000 – 2 000 Kč"
+        "cs": "od 3 500 Kč",
+        "uk": "від 3 500  Kč"
       },
       "occasions": [
         "narozeniny",
-        "podekovani"
+        "podekovani",
+        "sezona",
+        "radost",
+        "laska"
       ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
       "desc": {
-        "cs": "Výrazná kytice s anthuriemi pro ty, kdo se nebojí barvy. Skvěle drží tvar i po týdnu ve váze.",
-        "uk": "Виразний букет з антуріумами для тих, хто не боїться кольору. Чудово тримає форму навіть за тиждень у вазі."
+        "cs": "Autorská kompozice v boxu v sytých červených tónech",
+        "uk": "Авторська композиція в боксі в насичених червоних барвах"
       },
-      "avail": "sklad"
+      "avail": "pre3"
     },
     {
-      "id": "bile-pivonkove-ruze",
+      "id": "bile-pivonkove-trsove-ruze",
       "img": "assets/img/gallery/kytice-03",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Bílé pivoňkové růže",
-        "uk": "Білі півонієві троянди"
+        "cs": "Bílé pivoňkové trsové růže",
+        "uk": "Білі піоноподібні кущові троянди "
       },
       "flowers": {
-        "cs": "trsové růže v bílé",
-        "uk": "кущові троянди в білому"
+        "cs": "pivoňkové  trsové růže",
+        "uk": "піоноподібні кущові троянди "
       },
       "alt": {
-        "cs": "Kytice bílých pivoňkových růží v krémovém balení",
-        "uk": "Букет білих півонієвих троянд у кремовому пакуванні"
+        "cs": "Kytice bílých pivoňkových růží v jemném balení",
+        "uk": "Букет білих піоноподібних троянд у ніжному пакуванні"
       },
       "tier": "t2",
       "price": {
@@ -220,8 +223,8 @@
       "cat": "kytice",
       "visible": true,
       "desc": {
-        "cs": "Bílé trsové růže v krémovém balení — tichá elegance, která se hodí ke gratulaci i k díkům.",
-        "uk": "Білі кущові троянди в кремовому пакуванні — тиха елегантність, що пасує і до привітання, і до подяки."
+        "cs": "Bílé trsové růže v jemném balení – elegance pro každou příležitost.\n*сena kytice se může lišit v závislosti na počtu květin.",
+        "uk": "Білі кущові троянди в ніжному пакуванні — елегантність на будь-який привід.\n*ціна букету може змінюватися залежно від кількості квітів"
       },
       "avail": "sklad"
     },
