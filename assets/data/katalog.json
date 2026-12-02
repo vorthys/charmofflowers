@@ -1263,6 +1263,39 @@
         "uk": "Вишуканий букет із кущових троянд сортів Giselle та Sofia. Ніжні бутони, витончені пелюстки та гармонійне поєднання відтінків створюють романтичну й водночас елегантну композицію. Чудовий подарунок для особливих моментів і щирих почуттів.\n*ціна букету може змінюватися залежно від кількості квітів",
         "cs": "Elegantní kytice z trsových růží odrůd Giselle a Sofia. Něžné květy, jemné okvětní lístky a harmonické spojení odstínů vytvářejí romantickou a zároveň elegantní kompozici. Krásný dárek pro výjimečné chvíle a upřímné city.\n*сena kytice se může lišit v závislosti na počtu květin."
       }
+    },
+    {
+      "id": "exoticka-michana-kytice",
+      "img": "assets/img/gallery/999",
+      "name": {
+        "cs": "Exotická míchaná kytice",
+        "uk": "Екзотичний букет мікс "
+      },
+      "flowers": {
+        "cs": "Chryzantéma Bigoudi · růže · anturie · nevadlec",
+        "uk": "хризантема Bigoudi · троянди · антуріум · целозія"
+      },
+      "alt": {
+        "cs": "Exotická míchaná kytice",
+        "uk": "Екзотичний букет мікс "
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc",
+        "mix-kytic"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Екзотичний букет-мікс, у якому поєдналися незвичайні хризантеми Bigoudi, червоні троянди, виразні антуріуми та оригінальна целозія. Різноманітність форм і фактур створює сміливу, стильну композицію з особливим характером. Ідеальний вибір для тих, хто любить нестандартні квіткові поєднання.",
+        "cs": "Exotická míchaná kytice, ve které se snoubí netradiční chryzantémy Bigoudi, něžné růže, výrazné anturie a originální nevadlec. Rozmanitost tvarů a struktur vytváří odvážnou a stylovou kompozici s osobitým charakterem. Ideální volba pro ty, kteří mají rádi nevšední květinové kombinace."
+      }
     }
   ]
 }
