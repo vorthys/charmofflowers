@@ -373,7 +373,7 @@
       ],
       "tag": "season",
       "cat": "kytice",
-      "visible": true,
+      "visible": false,
       "desc": {
         "cs": "Slunečnice s heřmánkem a delphiniem — kytice, co voní létem. Nejveselejší dárek, jaký u nás najdete.",
         "uk": "Соняшники з ромашкою та дельфініумом — букет, що пахне літом. Найвеселіший подарунок, який у нас є."
@@ -381,39 +381,42 @@
       "avail": "sklad"
     },
     {
-      "id": "kvetinovy-box",
+      "id": "elegantni-mix-kvetin-v-boxu",
       "img": "assets/img/gallery/kytice-07",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Květinový box",
-        "uk": "Квіткова коробка"
+        "cs": "Elegantní mix květin v boxu",
+        "uk": "Елегантний мікс квітів у боксі"
       },
       "flowers": {
-        "cs": "růže · hortenzie · gerbery · vzkaz",
-        "uk": "троянди · гортензія · гербери · листівка"
+        "cs": "Růže · hortenzie · eustomy · eukalyptus",
+        "uk": "троянди · гортензія · еустоми · евкаліпт"
       },
       "alt": {
-        "cs": "Bílý květinový box Charm of Flowers s krémovými růžemi a eustomou",
-        "uk": "Біла квіткова коробка Charm of Flowers з кремовими трояндами та еустомою"
+        "cs": "Elegantní mix květin v boxu",
+        "uk": "Елегантний мікс квітів у боксі"
       },
       "tier": "t3",
       "price": {
-        "cs": "od 2 000 Kč",
-        "uk": "від 2 000 Kč"
+        "cs": "od 2 700 Kč",
+        "uk": "від 2 700 Kč"
       },
       "occasions": [
         "narozeniny",
-        "laska"
+        "laska",
+        "podekovani",
+        "svatba",
+        "radost"
       ],
-      "tag": "box",
+      "tag": "",
       "cat": "box",
       "visible": true,
       "desc": {
-        "cs": "Květiny v pevném boxu se vzkazem — nepotřebují vázu a přežijí i cestu přes celé město. Oblíbená volba k doručení do práce.",
-        "uk": "Квіти в міцній коробці з листівкою — їм не потрібна ваза, і вони переживуть дорогу через усе місто. Улюблений вибір для доставки на роботу."
+        "cs": "Elegantní květinová kompozice, ve které se něžné růže, bohaté hortenzie a eustomy harmonicky snoubí se svěžestí eukalyptu. Ideální dárek pro výjimečné okamžiky",
+        "uk": "Вишукана квіткова композиція, у якій ніжні троянди, пишні гортензії та еустоми гармонійно поєднуються зі свіжістю евкаліпта. Ідеальний подарунок для особливих моментів"
       },
-      "avail": "sklad"
+      "avail": "pre3"
     },
     {
       "id": "rude-ruze-grand",
