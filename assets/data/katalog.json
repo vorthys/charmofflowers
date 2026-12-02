@@ -935,7 +935,7 @@
       ],
       "tag": "",
       "cat": "kytice",
-      "visible": true,
+      "visible": false,
       "avail": "sklad",
       "desc": {
         "cs": "Růžový sen pro malé slečny — jemné květy a plyšový kamarád uprostřed. Hračku vybereme podle toho, co má oslavenkyně ráda.",
@@ -943,38 +943,41 @@
       }
     },
     {
-      "id": "podzimni-s-proteou",
+      "id": "stylova-podzimni-kytice",
       "img": "assets/img/gallery/kytice-30",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Podzimní kytice s proteou",
-        "uk": "Осінній букет із протеєю"
+        "cs": "Stylová podzimní kytice",
+        "uk": "Стильний осінній букет "
       },
       "flowers": {
-        "cs": "protea · růže · eukalyptus",
-        "uk": "протея · троянди · евкаліпт"
+        "cs": "Chryzantémy · růže · eukalyptus · kaly",
+        "uk": "хризантема · троянди · евкаліпт · кали "
       },
       "alt": {
-        "cs": "Podzimní kytice s proteou, smetanovými růžemi a rudým eukalyptem",
-        "uk": "Осінній букет із протеєю, вершковими трояндами й червоним евкаліптом"
+        "cs": "Stylová podzimní kytice",
+        "uk": "Стильний осінній букет "
       },
-      "tier": "t2",
+      "tier": "t1",
       "price": {
-        "cs": "1 000 – 2 000 Kč",
-        "uk": "1 000 – 2 000 Kč"
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
       },
       "occasions": [
         "sezona",
-        "podekovani"
+        "podekovani",
+        "narozeniny",
+        "laska",
+        "radost"
       ],
       "tag": "season",
       "cat": "kytice",
       "visible": true,
       "avail": "pre3",
       "desc": {
-        "cs": "Sametové podzimní tóny okolo protey — kytice, která vydrží dlouho a suší se skoro sama. Pro ty, kdo mají rádi neobvyklé.",
-        "uk": "Оксамитові осінні тони довкола протеї — букет, що довго стоїть і майже сам себе сушить. Для тих, хто любить незвичне."
+        "cs": "Stylová kytice v teplých podzimních tónech, ve které se chryzantémy, růže a kaly harmonicky snoubí se svěžestí eukalyptu. Elegantní kompozice s jedinečným charakterem.",
+        "uk": "Стильний букет у теплих осінніх настроях, де хризантеми, троянди та кали гармонійно поєднуються зі свіжістю евкаліпта. Вишукана композиція з особливим характером."
       }
     },
     {
