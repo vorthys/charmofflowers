@@ -94,7 +94,8 @@
         "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
-        "1-000-2-000-kc"
+        "1-000-2-000-kc",
+        "chryzantemy"
       ],
       "tag": "",
       "cat": "kytice",
@@ -161,7 +162,8 @@
         "uk": "від 5000 Kč"
       },
       "occasions": [
-        "svatba"
+        "od-2-000-kc",
+        "kytice-z-ruzi"
       ],
       "tag": "",
       "cat": "kytice",
@@ -194,7 +196,10 @@
         "cs": "od 3 500 Kč",
         "uk": "від 3 500  Kč"
       },
-      "occasions": [],
+      "occasions": [
+        "mix-kytic",
+        "od-2-000-kc"
+      ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
@@ -227,7 +232,8 @@
         "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "trsove-ruze",
+        "1-000-2-000-kc"
       ],
       "tag": "",
       "cat": "kytice",
@@ -293,7 +299,8 @@
         "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "kvetinove-boxy",
+        "1-000-2-000-kc"
       ],
       "tag": "",
       "cat": "kytice",
@@ -326,7 +333,10 @@
         "cs": "od 5 000 Kč",
         "uk": "від 5 000 Kč"
       },
-      "occasions": [],
+      "occasions": [
+        "mix-kytic",
+        "od-2-000-kc"
+      ],
       "tag": "season",
       "cat": "kytice",
       "visible": true,
@@ -391,7 +401,9 @@
         "uk": "від 2 700 Kč"
       },
       "occasions": [
-        "svatba"
+        "od-2-000-kc",
+        "mix-kytic",
+        "kvetinove-boxy"
       ],
       "tag": "",
       "cat": "box",
@@ -425,7 +437,8 @@
         "uk": "від 4 500 Kč"
       },
       "occasions": [
-        "svatba"
+        "kytice-z-ruzi",
+        "od-2-000-kc"
       ],
       "tag": "",
       "cat": "kytice",
@@ -459,7 +472,8 @@
         "uk": "від 4 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "kytice-z-ruzi",
+        "od-2-000-kc"
       ],
       "tag": "",
       "cat": "kytice",
@@ -492,7 +506,10 @@
         "cs": "od 2 000 Kč",
         "uk": "від 2 000 Kč"
       },
-      "occasions": [],
+      "occasions": [
+        "od-2-000-kc",
+        "kytice-z-ruzi"
+      ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
@@ -589,7 +606,8 @@
         "uk": "ві 6 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "od-2-000-kc",
+        "kytice-z-ruzi"
       ],
       "tag": "",
       "cat": "kytice",
@@ -623,7 +641,8 @@
         "uk": "1 500-2 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "1-000-2-000-kc",
+        "mix-kytic"
       ],
       "tag": "",
       "cat": "kytice",
@@ -657,7 +676,8 @@
         "uk": "1 200– 1 500 Kč"
       },
       "occasions": [
-        "svatba"
+        "1-000-2-000-kc",
+        "mix-kytic"
       ],
       "tag": "",
       "cat": "kytice",
@@ -691,7 +711,8 @@
         "uk": "до 1 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "do-1-000-kc",
+        "mix-kytic"
       ],
       "tag": "",
       "cat": "kytice",
@@ -757,7 +778,9 @@
         "uk": "від 2 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "svatba",
+        "od-2-000-kc",
+        "mix-kytic"
       ],
       "tag": "wedding",
       "cat": "kytice",
@@ -791,7 +814,8 @@
         "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "1-000-2-000-kc",
+        "kvetinove-boxy"
       ],
       "tag": "",
       "cat": "kytice",
@@ -825,7 +849,8 @@
         "uk": "до 1 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "do-1-000-kc",
+        "kvetinove-boxy"
       ],
       "tag": "box",
       "cat": "kytice",
@@ -890,7 +915,10 @@
         "cs": "do 1 000 Kč",
         "uk": "до 1 000 Kč"
       },
-      "occasions": [],
+      "occasions": [
+        "do-1-000-kc",
+        "mix-kytic"
+      ],
       "tag": "season",
       "cat": "kytice",
       "visible": true,
@@ -957,7 +985,8 @@
         "uk": "від 2 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "od-2-000-kc",
+        "kytice-z-ruzi"
       ],
       "tag": "",
       "cat": "svatba",
@@ -991,7 +1020,8 @@
         "uk": "1 000 – 2 000 Kč"
       },
       "occasions": [
-        "svatba"
+        "1-000-2-000-kc",
+        "mix-kytic"
       ],
       "tag": "",
       "cat": "vyzdoba",
