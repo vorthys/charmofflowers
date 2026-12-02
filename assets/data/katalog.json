@@ -308,37 +308,40 @@
       "avail": "pre3"
     },
     {
-      "id": "podzimni-vazba",
+      "id": "velka-michana-kytice-v-podzimnich-barvach",
       "img": "assets/img/gallery/kytice-08",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Podzimní vazba se stuhou",
-        "uk": "Осіння композиція зі стрічкою"
+        "cs": "Velká míchaná kytice v podzimních barvách",
+        "uk": "Великий мікс букет в осінніх барвах"
       },
       "flowers": {
-        "cs": "růže · karafiáty · eukalyptus",
-        "uk": "троянди · гвоздики · евкаліпт"
+        "cs": "Růže · chryzantémy · eustomy · kaly · hortenzie",
+        "uk": "троянди · хризантеми· еустоми · кали · гортензії"
       },
       "alt": {
         "cs": "Velká podzimní kytice z růží, kal a barevných listů pod světelným logem",
-        "uk": "Великий осінній букет із троянд, кал і кольорового листя під світловим логотипом"
+        "uk": "Великий мікс букет в осінніх барвах"
       },
-      "tier": "t2",
+      "tier": "t3",
       "price": {
-        "cs": "1 000 – 2 000 Kč",
-        "uk": "1 000 – 2 000 Kč"
+        "cs": "od 5 000 Kč",
+        "uk": "від 5 000 Kč"
       },
       "occasions": [
         "sezona",
-        "podekovani"
+        "podekovani",
+        "narozeniny",
+        "laska",
+        "radost"
       ],
       "tag": "season",
       "cat": "kytice",
       "visible": true,
       "desc": {
-        "cs": "Podzim v jedné kytici: teplé tóny, kaly a barevné listí, převázané stuhou. Složení se mění s tím, co zrovna kvete.",
-        "uk": "Осінь в одному букеті: теплі тони, кали й кольорове листя, перев’язані стрічкою. Склад змінюється разом із тим, що саме квітне."
+        "cs": "Bohatá kytice v teplých podzimních odstínech, která spojuje výraznost, útulnost a přirozenou krásu",
+        "uk": "Пишний букет у теплих осінніх відтінках, що поєднує яскравість, затишок і природну красу"
       },
       "avail": "pre3"
     },
