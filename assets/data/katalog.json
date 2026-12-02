@@ -144,7 +144,10 @@
       },
       "occasions": [
         "laska",
-        "narozeniny"
+        "narozeniny",
+        "podekovani",
+        "radost",
+        "svatba"
       ],
       "tag": "",
       "cat": "kytice",
@@ -217,33 +220,36 @@
       },
       "occasions": [
         "laska",
-        "radost"
+        "radost",
+        "narozeniny",
+        "podekovani",
+        "svatba"
       ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
       "desc": {
         "cs": "Bílé trsové růže v jemném balení – elegance pro každou příležitost.\n*сena kytice se může lišit v závislosti na počtu květin.",
-        "uk": "Білі кущові троянди в ніжному пакуванні — елегантність на будь-який привід.\n*ціна букету може змінюватися залежно від кількості квітів"
+        "uk": "Білі кущові троянди в ніжному пакуванні — елегантність на будь-який привід.                                                                                                                        \n                                                                   *ціна букету може змінюватися залежно від кількості квітів"
       },
-      "avail": "sklad"
+      "avail": "pre3"
     },
     {
-      "id": "hortenzie",
+      "id": "sezonni-hortenzie",
       "img": "assets/img/gallery/kytice-05",
       "w": 1120,
       "h": 1400,
       "name": {
-        "cs": "Hortenzie v bílém",
-        "uk": "Гортензія в білому"
+        "cs": "Sezonni hortenzie ",
+        "uk": "Сезонні гортензії"
       },
       "flowers": {
-        "cs": "hortenzie · bílé balení",
-        "uk": "гортензія · біле пакування"
+        "cs": "hortenzie ",
+        "uk": "гортензія "
       },
       "alt": {
-        "cs": "Floristka s velkou kyticí modrých a růžových hortenzií pod světelným logem",
-        "uk": "Флористка з великим букетом блакитних і рожевих гортензій під світловим логотипом"
+        "cs": " hortenzií ",
+        "uk": "Гортензії"
       },
       "tier": "t1",
       "price": {
@@ -256,7 +262,7 @@
       ],
       "tag": "season",
       "cat": "kytice",
-      "visible": true,
+      "visible": false,
       "desc": {
         "cs": "Nadýchané hortenzie, které zaplní celou náruč. Barvu — modrou, růžovou nebo bílou — vybereme podle denní nabídky.",
         "uk": "Пишні гортензії, що заповнюють цілий оберемок. Колір — блакитний, рожевий чи білий — підберемо за денною пропозицією."
@@ -270,7 +276,7 @@
       "h": 1400,
       "name": {
         "cs": "Gerbery a růže",
-        "uk": "Гербери та троянди"
+        "uk": "Ніжний мікс квітів у боксі"
       },
       "flowers": {
         "cs": "gerbery · růže · zeleň",
