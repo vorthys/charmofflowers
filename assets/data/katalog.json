@@ -2486,6 +2486,39 @@
         "uk": "Весільний букет «Bridal Elegance» — вишукане поєднання еустом, троянд Playa Blanca, амаранту, антуріуму та орхідеї. Смілива гармонія ніжності й оригінальних форм створює сучасний та елегантний образ нареченої.",
         "cs": "Svatební kytice „Bridal Elegance“ je elegantní kombinací eustom, růží Playa Blanca, amarantu, anthuria a orchideje. Originální spojení jemnosti a výrazných tvarů vytváří moderní a sofistikovaný vzhled nevěsty."
       }
+    },
+    {
+      "id": "svatebni-kytice-marshmallow-kiss",
+      "img": "assets/img/gallery/svatebni-56",
+      "name": {
+        "cs": "Svatební kytice „Marshmallow Kiss“",
+        "uk": "Весільний букет \"Marshmallow Kiss\""
+      },
+      "flowers": {
+        "cs": "eustomy · jiřiny · hledíky",
+        "uk": "еустоми· жоржини · антірінум "
+      },
+      "alt": {
+        "cs": "Svatební kytice „Marshmallow Kiss“",
+        "uk": "Весільний букет \"Marshmallow Kiss\""
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 500– 1 700 Kč",
+        "uk": "1 500– 1 700 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "1-000-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет «Marshmallow Kiss» — ніжне поєднання пишних жоржин, витончених еустом та антиринуму. Повітряна композиція з легким солодким настроєм, що додасть образу нареченої особливої чарівності.",
+        "cs": "Svatební kytice „Marshmallow Kiss“ je něžnou kombinací bohatých jiřin, elegantních eustom a hledíků. Vzdušné aranžmá s jemně sladkým nádechem, které dodá nevěstě jedinečné kouzlo."
+      }
     }
   ]
 }
