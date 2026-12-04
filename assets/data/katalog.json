@@ -1462,6 +1462,39 @@
         "uk": "Ніжна квіткова композиція в біло-зеленій гамі, що поєднує кущові троянди, ароматний евкаліпт, витончену матіолу, пишні гортензії та ніжні еустоми. Гармонійне поєднання природних відтінків і різноманітних фактур створює атмосферу свіжості, легкості та елегантності. Ідеальний подарунок для особливих моментів.",
         "cs": "Jemná květinová kompozice v bílo-zelených tónech, která spojuje trsové růže, voňavý eukalyptus, elegantní matiolu, bohaté hortenzie a něžné eustomy. Harmonické spojení přírodních odstínů a rozmanitých struktur vytváří atmosféru svěžesti, lehkosti a elegance. Ideální dárek pro výjimečné okamžiky."
       }
+    },
+    {
+      "id": "vanocni-aranzma-v-krabicce",
+      "img": "assets/img/gallery/19",
+      "name": {
+        "cs": "Vánoční aranžmá v krabičce",
+        "uk": "Різдвяна композиція в коробці"
+      },
+      "flowers": {
+        "cs": "eukalyptus · borovicové větve · větve nobilisu · ilex · dekorace",
+        "uk": "евкаліпт · гілки сосни · гілки нобелісу · ілекс · декор"
+      },
+      "alt": {
+        "cs": "Vánoční aranžmá v krabičce",
+        "uk": "Різдвяна композиція в коробці"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "1-000-2-000-kc",
+        "vanoce"
+      ],
+      "tag": "season",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Різдвяна композиція в коробці — стильна святкова прикраса, що наповнить ваш простір атмосферою затишку та Різдва. Поєднання ароматного евкаліпта, соснових гілок і благородного нобелісу доповнене яскравими гілочками ілексу та святковим декором. Чудово підійде для прикрашання оселі або як особливий подарунок близьким.",
+        "cs": "Vánoční aranžmá v krabičce je stylová sváteční dekorace, která vnese do vašeho domova atmosféru Vánoc a útulnou náladu. Kombinace voňavého eukalyptu, borovicových větví a elegantního nobilisu je doplněna výraznými větvičkami ilexu a vánočními dekoracemi. Skvěle se hodí jako ozdoba interiéru nebo jako krásný dárek pro vaše blízké."
+      }
     }
   ]
 }
