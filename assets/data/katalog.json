@@ -2223,6 +2223,39 @@
         "uk": "Букет із 51 білої троянди сорту Mondial — втілення ніжності, елегантності та витонченості. Розкішний подарунок, який підкреслить особливість моменту та подарує незабутні емоції.\n*ціна букету може змінюватися залежно від кількості квітів",
         "cs": "Kytice z 51 bílých růží odrůdy Mondial je symbolem něhy, elegance a půvabu. Luxusní dárek, který podtrhne výjimečnost okamžiku a přinese nezapomenutelnou radost.\n*сena kytice se může lišit v závislosti na počtu květin."
       }
+    },
+    {
+      "id": "svatebni-kytice-z-bilych-pivonek",
+      "img": "assets/img/gallery/svatebni-47",
+      "name": {
+        "cs": "Svatební kytice z bílých pivoněk",
+        "uk": "Весільний букет з білих піонів"
+      },
+      "flowers": {
+        "cs": "pivoňky",
+        "uk": "піони"
+      },
+      "alt": {
+        "cs": "Svatební kytice z bílých pivoněk",
+        "uk": "Весільний букет з білих піонів"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 3 500 Kč",
+        "uk": "від 3 500 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "od-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет із білих півоній — втілення ніжності, романтики та природної краси. Квіти створюють витончену композицію, яка стане особливим доповненням образу нареченої.",
+        "cs": "Svatební kytice z bílých pivoněk je ztělesněním něhy, romantiky a přirozené krásy. Bohaté květy vytvářejí elegantní aranžmá, které bude dokonalým doplňkem nevěstina vzhledu."
+      }
     }
   ]
 }
