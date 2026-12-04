@@ -2453,6 +2453,39 @@
         "uk": "Весільний букет «White Romance» — ніжне поєднання еустом, троянд Playa Blanca, кущових троянд та антиринуму. Легка й витончена композиція, сповнена романтики, що гармонійно доповнить образ нареченої.",
         "cs": "Svatební kytice „White Romance“ je něžnou kombinací eustom, růží Playa Blanca, trsových růží a hledíků. Lehké a elegantní aranžmá plné romantiky, které dokonale doplní vzhled nevěsty."
       }
+    },
+    {
+      "id": "svatebni-kytice-bridal-elegance",
+      "img": "assets/img/gallery/svatebni-55",
+      "name": {
+        "cs": "Svatební kytice „Bridal Elegance“",
+        "uk": "Весільний букет \"Bridal Elegance\""
+      },
+      "flowers": {
+        "cs": "eustomy · růže Playa Blanca · amarant · anthurium · orchidej",
+        "uk": "еустоми· троянди playa blanca  · амарант · антуріум · орхідея"
+      },
+      "alt": {
+        "cs": "Svatební kytice „Bridal Elegance“",
+        "uk": "Весільний букет \"Bridal Elegance\""
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 800 Kč",
+        "uk": "від 2 800 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "od-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет «Bridal Elegance» — вишукане поєднання еустом, троянд Playa Blanca, амаранту, антуріуму та орхідеї. Смілива гармонія ніжності й оригінальних форм створює сучасний та елегантний образ нареченої.",
+        "cs": "Svatební kytice „Bridal Elegance“ je elegantní kombinací eustom, růží Playa Blanca, amarantu, anthuria a orchideje. Originální spojení jemnosti a výrazných tvarů vytváří moderní a sofistikovaný vzhled nevěsty."
+      }
     }
   ]
 }
