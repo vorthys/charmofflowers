@@ -1562,6 +1562,39 @@
         "uk": "Ніжний мікс квітів у боксі — витончена композиція, створена для особливих моментів і приємних емоцій. Розкішні троянди гармонійно поєднуються з ніжними еустомами та свіжою зеленню евкаліпта, створюючи легкий і романтичний образ. Такий квітковий подарунок стане чудовим способом висловити ніжність, любов і турботу.",
         "cs": "Jemný mix květin v boxu je elegantní aranžmá vytvořené pro výjimečné chvíle a krásné emoce. Nádherné růže se harmonicky snoubí s něžnými eustomami a svěží zelení eukalyptu a vytvářejí lehký a romantický vzhled. Tento květinový dárek je krásným způsobem, jak vyjádřit něhu, lásku a péči."
       }
+    },
+    {
+      "id": "pestra-michana-kytice-kvetin",
+      "img": "assets/img/gallery/23",
+      "name": {
+        "cs": "Pestrá míchaná kytice květin",
+        "uk": "Яскравий букет мікс квітів"
+      },
+      "flowers": {
+        "cs": "chryzantéma · trsová růže · růže · asparágus",
+        "uk": "хризантема · кущова троянда· троянда· аспарагус"
+      },
+      "alt": {
+        "cs": "Pestrá míchaná kytice květin",
+        "uk": "Яскравий букет мікс квітів"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 500– 2 000 Kč",
+        "uk": "1 1500– 2 000 Kč"
+      },
+      "occasions": [
+        "1-000-2-000-kc",
+        "mix-kytic"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Яскравий букет мікс квітів — чудове поєднання різноманітних відтінків і фактур, що створює сонячний та життєрадісний настрій. Ніжні хризантеми гармонійно доповнюються кущовими та класичними трояндами, а аспарагус надає композиції об’єму й витонченості. Ідеальний вибір для привітання, подарунка або просто приємного сюрпризу без особливого приводу.",
+        "cs": "Pestrá míchaná kytice květin je krásnou kombinací různých barev a struktur, která přináší radost a dobrou náladu. Jemné chryzantémy se harmonicky doplňují s trsovými i klasickými růžemi a  asparáguі dodává kytici objem a eleganci. Ideální volba k narozeninám, jako dárek nebo jen tak pro radost."
+      }
     }
   ]
 }
