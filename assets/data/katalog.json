@@ -2389,30 +2389,37 @@
       }
     },
     {
-      "id": "nova-kytice-1796396387601",
-      "img": "",
+      "id": "svatebni-kytice-delicate-beauty",
+      "img": "assets/img/gallery/svatebni-54",
       "name": {
-        "cs": "",
-        "uk": ""
+        "cs": "Svatební kytice „Delicate Beauty“",
+        "uk": "Весільний букет \"Delicate Beauty\""
       },
       "flowers": {
-        "cs": "",
-        "uk": ""
+        "cs": "karafiát · růže White O’Hara · anthurium · hortenzie · eustoma",
+        "uk": "гвоздика· троянди White O'Hara  · антуріум · гортензія · еустома"
       },
       "alt": {
-        "cs": "",
-        "uk": ""
+        "cs": "Svatební kytice „Delicate Beauty“",
+        "uk": "Весільний букет \"Delicate Beauty\""
       },
       "tier": "t2",
       "price": {
-        "cs": "1 000 – 2 000 Kč",
-        "uk": "1 000 – 2 000 Kč"
+        "cs": "1 800– 2 000 Kč",
+        "uk": "1 800– 2 000 Kč"
       },
-      "occasions": [],
-      "tag": "",
+      "occasions": [
+        "1-000-2-000-kc",
+        "svatba"
+      ],
+      "tag": "wedding",
       "cat": "kytice",
       "visible": true,
-      "avail": "sklad"
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет «Delicate Beauty» — ніжне поєднання троянд White O’Hara, гвоздик, антуріумів, гортензій та еустом. Гармонія витончених форм і текстур створює елегантну композицію, що підкреслить красу образу нареченої.",
+        "cs": "Svatební kytice „Delicate Beauty“ je něžnou kombinací růží White O’Hara, karafiátů, anturií, hortenzií a eustom. Harmonie elegantních tvarů a struktur vytváří půvabné aranžmá, které podtrhne krásu nevěsty."
+      }
     }
   ]
 }
