@@ -2091,6 +2091,39 @@
         "uk": "Різдвяна композиція в дерев’яному кашпо — поєднання природної краси хвойних гілок і святкового декору. Затишна прикраса, що додасть вашому інтер’єру тепла та різдвяного настрою.",
         "cs": "Vánoční aranžmá v dřevěném květináči spojuje přirozenou krásu jehličnatých větví a svátečních dekorací. Útulná ozdoba, která vnese do vašeho interiéru teplo a vánoční atmosféru."
       }
+    },
+    {
+      "id": "adventni-venec-s-cervenymi-svickami",
+      "img": "assets/img/gallery/39",
+      "name": {
+        "cs": "Adventní věnec s červenými svíčkami",
+        "uk": "Адвентний вінок з червоними свічками"
+      },
+      "flowers": {
+        "cs": "borovicové větve · větve nobilisu · přírodní dekorace · svíčky",
+        "uk": "гілки сосни · гілки нобелісу  · натуральний декор · свічки"
+      },
+      "alt": {
+        "cs": "Adventní věnec s červenými svíčkami",
+        "uk": "Адвентний вінок з червоними свічками"
+      },
+      "tier": "t1",
+      "price": {
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
+      },
+      "occasions": [
+        "do-1-000-kc",
+        "vanoce"
+      ],
+      "tag": "season",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Адвентний вінок із червоними свічками — традиційна різдвяна прикраса з хвойних гілок, доповнена натуральним декором. Створить атмосферу затишку та допоможе відчути наближення Різдва.",
+        "cs": "Adventní věnec s červenými svíčkami je tradiční vánoční dekorace z jehličnatých větví, doplněná přírodními ozdobami. Vnese do vašeho domova útulnou atmosféru a kouzlo blížících se Vánoc."
+      }
     }
   ]
 }
