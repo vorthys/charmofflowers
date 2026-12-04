@@ -2190,6 +2190,39 @@
         "uk": "Білий різдвяний вінок — ніжна святкова прикраса з натуральних прутів, доповнена природним декором і свічками. Створить атмосферу затишку та додасть інтер’єру особливого різдвяного шарму.",
         "cs": "Bílý vánoční věnec je jemná sváteční dekorace z přírodního proutí, doplněná přírodními ozdobami a svíčkami. Vnese do interiéru útulnost a jedinečné vánoční kouzlo."
       }
+    },
+    {
+      "id": "kytice-z-51-ruzi-odrudy-mondial",
+      "img": "assets/img/gallery/42",
+      "name": {
+        "cs": "Kytice z 51 růží odrůdy Mondial",
+        "uk": "Букет з 51 троянди сорту Mondial"
+      },
+      "flowers": {
+        "cs": "růží odrůdy Mondial",
+        "uk": "троянди сорту Mondial"
+      },
+      "alt": {
+        "cs": "Kytice z 51 růží odrůdy Mondial",
+        "uk": "Букет з 51 троянди сорту Mondial"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 4 000 Kč",
+        "uk": "від 4 000 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc",
+        "kytice-z-ruzi"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Букет із 51 білої троянди сорту Mondial — втілення ніжності, елегантності та витонченості. Розкішний подарунок, який підкреслить особливість моменту та подарує незабутні емоції.\n*ціна букету може змінюватися залежно від кількості квітів",
+        "cs": "Kytice z 51 bílých růží odrůdy Mondial je symbolem něhy, elegance a půvabu. Luxusní dárek, který podtrhne výjimečnost okamžiku a přinese nezapomenutelnou radost.\n*сena kytice se může lišit v závislosti na počtu květin."
+      }
     }
   ]
 }
