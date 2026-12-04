@@ -2289,6 +2289,39 @@
         "uk": "Весільний букет із ранункулюсів — ніжна та романтична композиція з чарівними багатошаровими пелюстками. Витончений акцент, що підкреслить красу образу нареченої.",
         "cs": "Svatební kytice z pryskyřníků je něžné a romantické aranžmá s půvabnými mnohovrstevnatými okvětními lístky. Elegantní doplněk, který podtrhne krásu nevěsty."
       }
+    },
+    {
+      "id": "svatebni-kytice-z-bilych-eustoma",
+      "img": "assets/img/gallery/svatebni-49",
+      "name": {
+        "cs": "Svatební kytice z bílých eustoma",
+        "uk": "Весільний букет з білих еустом"
+      },
+      "flowers": {
+        "cs": "eustoma",
+        "uk": "еустома"
+      },
+      "alt": {
+        "cs": "Svatební kytice z bílých eustoma",
+        "uk": "Весільний букет з білих еустом"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 500– 2 000 Kč",
+        "uk": "1 500– 2 000 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "1-000-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет із білих еустом — втілення ніжності, легкості та елегантності. Витончені квіти створюють романтичну композицію, яка гармонійно доповнить образ нареченої.",
+        "cs": "Svatební kytice z bílých eustom je ztělesněním něhy, lehkosti a elegance. Jemné květiny vytvářejí romantické aranžmá, které dokonale doplní vzhled nevěsty."
+      }
     }
   ]
 }
