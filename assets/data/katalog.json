@@ -2157,6 +2157,39 @@
         "uk": "Різдвяна композиція в кашпо з евкаліптом — витончене поєднання хвойних гілок, свіжого евкаліпта та натурального декору. Доповнена свічками, вона створить атмосферу затишку й різдвяного тепла.",
         "cs": "Vánoční aranžmá v květináči s eukalyptem je elegantní kombinací jehličnatých větví, svěžího eukalyptu a přírodních dekorací. Doplněné svíčkami vytvoří atmosféru útulnosti a vánoční pohody."
       }
+    },
+    {
+      "id": "bily-vanocni-venec-s-prirodnimi-dekoracemi",
+      "img": "assets/img/gallery/41",
+      "name": {
+        "cs": "Bílý vánoční věnec s přírodními dekoracemi",
+        "uk": "Білий різдвяний вінок з натуральний декором"
+      },
+      "flowers": {
+        "cs": "proutí · přírodní dekorace · svíčky",
+        "uk": "прути· натуральний декор · свічки"
+      },
+      "alt": {
+        "cs": "Bílý vánoční věnec s přírodními dekoracemi",
+        "uk": "Білий різдвяний вінок з натуральний декором"
+      },
+      "tier": "t1",
+      "price": {
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
+      },
+      "occasions": [
+        "do-1-000-kc",
+        "vanoce"
+      ],
+      "tag": "season",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Білий різдвяний вінок — ніжна святкова прикраса з натуральних прутів, доповнена природним декором і свічками. Створить атмосферу затишку та додасть інтер’єру особливого різдвяного шарму.",
+        "cs": "Bílý vánoční věnec je jemná sváteční dekorace z přírodního proutí, doplněná přírodními ozdobami a svíčkami. Vnese do interiéru útulnost a jedinečné vánoční kouzlo."
+      }
     }
   ]
 }
