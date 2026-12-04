@@ -1826,6 +1826,39 @@
         "uk": "Букет «Blue Romance» — ніжне поєднання блакитних гортензій і персикових кущових троянд, що створює вишукану гармонію кольорів. Об’ємні гортензії додають композиції легкості та свіжості, а ніжні троянди — тепла й романтичного настрою. Елегантний букет для особливих моментів, щирих привітань або красивого прояву уваги.",
         "cs": "Kytice „Blue Romance“ je něžnou kombinací modrých hortenzií a meruňkových trsových růží, které společně vytvářejí elegantní barevnou harmonii. Bohaté hortenzie dodávají kytici lehkost a svěžest, zatímco jemné růže přinášejí teplo a romantickou atmosféru. Elegantní kytice pro výjimečné chvíle, upřímná blahopřání nebo krásné gesto pozornosti."
       }
+    },
+    {
+      "id": "kytice-silva-pink-31-ks",
+      "img": "assets/img/gallery/31",
+      "name": {
+        "cs": "Kytice \"Silva Pink\" (31 ks)",
+        "uk": "Букет \"Silva Pink\" (31 шт)"
+      },
+      "flowers": {
+        "cs": "trsové růže odrůdy Silva Pink",
+        "uk": "кущові рози сорту Silva Pink"
+      },
+      "alt": {
+        "cs": "Kytice \"Silva Pink\"",
+        "uk": "Букет \"Silva Pink\""
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 3 500 Kč",
+        "uk": "від 3 500 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc",
+        "trsove-ruze"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Букет з чарівних кущових троянд однойменного сорту. Їхні пишні суцвіття та витончений рожевий відтінок створюють романтичний і водночас елегантний образ. Чудовий вибір для привітання, особливого подарунка або просто приємного знаку уваги.\n*ціна букету може змінюватися залежно від кількості квітів",
+        "cs": "Kytice z půvabných trsových růží stejnojmenné odrůdy. Jejich bohatá květenství a elegantní růžový odstín vytvářejí romantický a zároveň sofistikovaný vzhled. Skvělá volba k narozeninám, jako výjimečný dárek nebo jen tak pro radost.\n*сena kytice se může lišit v závislosti na počtu květin."
+      }
     }
   ]
 }
