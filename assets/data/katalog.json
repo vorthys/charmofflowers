@@ -1891,6 +1891,40 @@
         "uk": "Різдвяна композиція «Christmas Elegance» — вишукане поєднання троянд, амарилісу, гвоздик та ілексу. Стильна святкова прикраса, що додасть вашому інтер’єру особливої атмосфери Різдва.",
         "cs": "Vánoční aranžmá „Christmas Elegance“ je elegantní kombinací růží, amarylisu, karafiátů a ilexu. Stylová vánoční dekorace, která vnese do vašeho interiéru kouzelnou sváteční atmosféru."
       }
+    },
+    {
+      "id": "exoticky-mix-kvetin-v-boxu",
+      "img": "assets/img/gallery/33",
+      "name": {
+        "cs": "Exotický mix květin v boxu",
+        "uk": "Екзотичний мікс в боксі "
+      },
+      "flowers": {
+        "cs": "růže · frézie · chryzantéma · eustoma · exotické květiny",
+        "uk": "троянди · фрезія · хрихантема· еустома · екзотичні квіти"
+      },
+      "alt": {
+        "cs": "Exotický mix květin v boxu",
+        "uk": "Екзотичний мікс в боксі "
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 3 500 Kč",
+        "uk": "від 3 500 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc",
+        "kvetinove-boxy",
+        "vanoce"
+      ],
+      "tag": "season",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Екзотичний мікс у боксі — яскрава та стильна композиція, що поєднує троянди, ароматну фрезію, хризантеми, еустоми та незвичайні екзотичні квіти. Оригінальний подарунок для особливих моментів і приємних емоцій.",
+        "cs": "Exotický mix květin v boxu je pestré a stylové aranžmá, které spojuje růže, voňavé frézie, chryzantémy, eustomy a nevšední exotické květiny. Originální dárek pro výjimečné chvíle a radostné okamžiky."
+      }
     }
   ]
 }
