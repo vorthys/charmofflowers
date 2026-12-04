@@ -2585,6 +2585,39 @@
         "uk": "Букет «Blooming Love» — ніжне поєднання пишних півоній та ароматної фрезії. Легка, романтична композиція, у якій природна краса квітів говорить сама за себе.",
         "cs": "Kytice „Blooming Love“ je něžnou kombinací bohatých pivoněk a voňavých frézií. Lehké a romantické aranžmá, ve kterém přirozená krása květin vyniká sama o sobě."
       }
+    },
+    {
+      "id": "svatebni-kytice-pure-love",
+      "img": "assets/img/gallery/svatebni-60",
+      "name": {
+        "cs": "Svatební kytice „Pure Love“",
+        "uk": "Весільний букет \"Pure Love\""
+      },
+      "flowers": {
+        "cs": "růže Candlelight · matthiola · eustoma · jiřina · zvonek prostřední",
+        "uk": "троянди Candlelight · матіола· еустома · жоржина · кампанула"
+      },
+      "alt": {
+        "cs": "Svatební kytice „Pure Love“",
+        "uk": "Весільний букет \"Pure Love\""
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 500 Kč",
+        "uk": "від 2 500 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "od-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет «Pure Love» — гармонійне поєднання кремових троянд Candlelight, запашної матіоли, ніжних еустом, жоржин та витонченої кампанули. М’які відтінки й різноманіття форм надають композиції особливої романтичності та шарму.",
+        "cs": "Svatební kytice „Pure Love“ je harmonickou kombinací krémových růží Candlelight, voňavé matthioly, jemných eustom, jiřin a elegantního zvonku prostředního. Jemné odstíny a rozmanité tvary dodávají aranžmá romantický nádech a osobité kouzlo."
+      }
     }
   ]
 }
