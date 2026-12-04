@@ -1958,6 +1958,40 @@
         "uk": "Різдвяна інтер’єрна композиція — гармонійне поєднання екзотичних квітів, хвойних гілок та натурального декору. Стильна святкова прикраса, що додасть вашому простору затишку й особливої атмосфери Різдва.",
         "cs": "Vánoční interiérové aranžmá je harmonickou kombinací exotických květin, jehličnatých větví a přírodních dekorací. Stylová sváteční ozdoba, která vnese do vašeho prostoru útulnost a jedinečnou vánoční atmosféru."
       }
+    },
+    {
+      "id": "kvetinovy-box-blue-white",
+      "img": "assets/img/gallery/35",
+      "name": {
+        "cs": "Květinový box \"Blue & White\"",
+        "uk": "Квіткоий бокс \"Blue & White\""
+      },
+      "flowers": {
+        "cs": "růže",
+        "uk": "троянди "
+      },
+      "alt": {
+        "cs": "Květinový box \"Blue & White\"",
+        "uk": "Квіткоий бокс \"Blue & White\""
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 6 000 Kč",
+        "uk": "від 6 000 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc",
+        "kvetinove-boxy",
+        "kytice-z-ruzi"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Квітковий бокс «Blue & White» — елегантне поєднання синіх і білих троянд, що створює вишукану гармонію кольорів. Стильний подарунок для особливих моментів.",
+        "cs": "Květinový box „Blue & White“ je elegantní kombinací modrých a bílých růží, které společně vytvářejí nádhernou barevnou harmonii. Stylový dárek pro výjimečné chvíle."
+      }
     }
   ]
 }
