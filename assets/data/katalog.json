@@ -1528,6 +1528,40 @@
         "uk": "Адвентний вінок зі свічками — традиційна різдвяна прикраса, яка створює особливу атмосферу тепла, затишку та очікування свята. Виготовлений із гілок сосни та благородного нобелісу, він доповнений натуральним декором і чотирма свічками, що символізують чотири тижні Адвенту. Чудово прикрасить святковий стіл або стане затишним акцентом у вашому інтер’єрі.",
         "cs": "Adventní věnec se svíčkami je tradiční vánoční dekorace, která vytváří jedinečnou atmosféru tepla, útulnosti a očekávání Vánoc. Je vyroben z borovicových větví a elegantního nobilisu, doplněn přírodními dekoracemi a čtyřmi svíčkami, které symbolizují čtyři adventní neděle. Krásně ozdobí sváteční stůl nebo se stane útulným doplňkem vašeho interiéru."
       }
+    },
+    {
+      "id": "jemny-mix-kvetin-v-boxu",
+      "img": "assets/img/gallery/21",
+      "name": {
+        "cs": "Jemný mix květin v boxu",
+        "uk": "Ніжний мікс квітів у боксі"
+      },
+      "flowers": {
+        "cs": "růže · eukalyptus · eustomy",
+        "uk": "троянда· евкаліпт· еустоми"
+      },
+      "alt": {
+        "cs": "Jemný mix květin v boxu",
+        "uk": "Ніжний мікс квітів у боксі"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc",
+        "kvetinove-boxy",
+        "mix-kytic"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Ніжний мікс квітів у боксі — витончена композиція, створена для особливих моментів і приємних емоцій. Розкішні троянди гармонійно поєднуються з ніжними еустомами та свіжою зеленню евкаліпта, створюючи легкий і романтичний образ. Такий квітковий подарунок стане чудовим способом висловити ніжність, любов і турботу.",
+        "cs": "Jemný mix květin v boxu je elegantní aranžmá vytvořené pro výjimečné chvíle a krásné emoce. Nádherné růže se harmonicky snoubí s něžnými eustomami a svěží zelení eukalyptu a vytvářejí lehký a romantický vzhled. Tento květinový dárek je krásným způsobem, jak vyjádřit něhu, lásku a péči."
+      }
     }
   ]
 }
