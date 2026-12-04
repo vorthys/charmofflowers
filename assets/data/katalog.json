@@ -2256,6 +2256,39 @@
         "uk": "Весільний букет із білих півоній — втілення ніжності, романтики та природної краси. Квіти створюють витончену композицію, яка стане особливим доповненням образу нареченої.",
         "cs": "Svatební kytice z bílých pivoněk je ztělesněním něhy, romantiky a přirozené krásy. Bohaté květy vytvářejí elegantní aranžmá, které bude dokonalým doplňkem nevěstina vzhledu."
       }
+    },
+    {
+      "id": "svatebni-kytice-z-pryskyrniku",
+      "img": "assets/img/gallery/svatebni-48",
+      "name": {
+        "cs": "Svatební kytice z pryskyřníků",
+        "uk": "Весільний букет з ранункулюсів"
+      },
+      "flowers": {
+        "cs": "pryskyřníky",
+        "uk": "ранункулюси"
+      },
+      "alt": {
+        "cs": "Svatební kytice z pryskyřníků",
+        "uk": "Весільний букет з ранункулюсів"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 3 000 Kč",
+        "uk": "від 3 000 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "od-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет із ранункулюсів — ніжна та романтична композиція з чарівними багатошаровими пелюстками. Витончений акцент, що підкреслить красу образу нареченої.",
+        "cs": "Svatební kytice z pryskyřníků je něžné a romantické aranžmá s půvabnými mnohovrstevnatými okvětními lístky. Elegantní doplněk, který podtrhne krásu nevěsty."
+      }
     }
   ]
 }
