@@ -1595,6 +1595,40 @@
         "uk": "Яскравий букет мікс квітів — чудове поєднання різноманітних відтінків і фактур, що створює сонячний та життєрадісний настрій. Ніжні хризантеми гармонійно доповнюються кущовими та класичними трояндами, а аспарагус надає композиції об’єму й витонченості. Ідеальний вибір для привітання, подарунка або просто приємного сюрпризу без особливого приводу.",
         "cs": "Pestrá míchaná kytice květin je krásnou kombinací různých barev a struktur, která přináší radost a dobrou náladu. Jemné chryzantémy se harmonicky doplňují s trsovými i klasickými růžemi a  asparáguі dodává kytici objem a eleganci. Ideální volba k narozeninám, jako dárek nebo jen tak pro radost."
       }
+    },
+    {
+      "id": "mix-kvetin-s-gerberou-v-boxu",
+      "img": "assets/img/gallery/24",
+      "name": {
+        "cs": "Mix květin s gerberou v boxu",
+        "uk": "Мікс квітів з герберою  у боксі"
+      },
+      "flowers": {
+        "cs": "růže · gerbera · chryzantéma · karafiát · eustoma",
+        "uk": "троянда · гербера · хризантема · гвоздика · еустома"
+      },
+      "alt": {
+        "cs": "Mix květin s gerberou v boxu",
+        "uk": "Мікс квітів з герберою  у боксі"
+      },
+      "tier": "t1",
+      "price": {
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
+      },
+      "occasions": [
+        "do-1-000-kc",
+        "mix-kytic",
+        "kvetinove-boxy"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Мікс квітів із герберою у боксі — яскрава та водночас ніжна композиція, що поєднує красу й різноманіття квітів. Гербера додає особливого настрою, а троянди, хризантеми, гвоздики та еустоми гармонійно доповнюють композицію. Стильний квітковий подарунок, який подарує приємні емоції та стане чудовим знаком уваги для будь-якого приводу.",
+        "cs": "Mix květin s gerberou v boxu je pestré a zároveň jemné aranžmá, které spojuje krásu a rozmanitost květin. Gerbera dodává kompozici osobitý nádech, zatímco růže, chryzantémy, karafiáty a eustomy ji harmonicky doplňují. Stylový květinový dárek, který potěší a stane se krásným projevem pozornosti při jakékoli příležitosti."
+      }
     }
   ]
 }
