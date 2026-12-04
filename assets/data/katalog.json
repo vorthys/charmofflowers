@@ -2618,6 +2618,39 @@
         "uk": "Весільний букет «Pure Love» — гармонійне поєднання кремових троянд Candlelight, запашної матіоли, ніжних еустом, жоржин та витонченої кампанули. М’які відтінки й різноманіття форм надають композиції особливої романтичності та шарму.",
         "cs": "Svatební kytice „Pure Love“ je harmonickou kombinací krémových růží Candlelight, voňavé matthioly, jemných eustom, jiřin a elegantního zvonku prostředního. Jemné odstíny a rozmanité tvary dodávají aranžmá romantický nádech a osobité kouzlo."
       }
+    },
+    {
+      "id": "svatebni-kytice-soft-embrace",
+      "img": "assets/img/gallery/svatebni-61",
+      "name": {
+        "cs": "Svatební kytice \"Soft Embrace\"",
+        "uk": "Весільний букет \"Soft Embrace\""
+      },
+      "flowers": {
+        "cs": "růže Playa Blanca",
+        "uk": "троянди playa blanca"
+      },
+      "alt": {
+        "cs": "Svatební kytice \"Soft Embrace\"",
+        "uk": "Весільний букет \"Soft Embrace\""
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 1 200 Kč",
+        "uk": "1 000 –  1 200 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "1-000-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет із троянд Playa Blanca — втілення ніжності, елегантності та позачасової краси. Їхні ніжні пелюстки й витончені кремово-білі відтінки створюють романтичну композицію, сповнену легкості та особливого шарму.",
+        "cs": "Svatební kytice z růží Playa Blanca je ztělesněním něhy, elegance a nadčasové krásy. Jejich jemné okvětní lístky a elegantní krémově bílé odstíny vytvářejí romantické aranžmá plné lehkosti a osobitého kouzla."
+      }
     }
   ]
 }
