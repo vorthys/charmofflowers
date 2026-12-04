@@ -2355,6 +2355,39 @@
         "uk": "Весільний букет «Ivory Dream» — вишукана композиція з кал, троянд, антуріумів та орхідей. Поєднання елегантних форм і ніжних квітів створює сучасний та розкішний образ нареченої.",
         "cs": "Svatební kytice „Ivory Dream“ je elegantní aranžmá z kal, růží, anturií a orchidejí. Spojení výrazných tvarů a jemných květin vytváří moderní a luxusní vzhled nevěsty."
       }
+    },
+    {
+      "id": "svatebni-kytice-z-bile-hortenzie",
+      "img": "assets/img/gallery/svatebni-51",
+      "name": {
+        "cs": "Svatební kytice z bílé hortenzie",
+        "uk": "Весільний букет з білої гортензії"
+      },
+      "flowers": {
+        "cs": "bílé hortenzie",
+        "uk": "біла гортензія"
+      },
+      "alt": {
+        "cs": "Svatební kytice z bílé hortenzie",
+        "uk": "Весільний букет з білої гортензії"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 200– 1 500 Kč",
+        "uk": "1 200– 1 500 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "1-000-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет із білої гортензії — втілення ніжності, легкості та природної елегантності. Об’ємні суцвіття створюють витончену композицію, яка гармонійно доповнить образ нареченої.",
+        "cs": "Svatební kytice z bílé hortenzie je ztělesněním něhy, lehkosti a přirozené elegance. Bohatá květenství vytvářejí půvabné aranžmá, které dokonale doplní vzhled nevěsty."
+      }
     }
   ]
 }
