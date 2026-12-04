@@ -2124,6 +2124,39 @@
         "uk": "Адвентний вінок із червоними свічками — традиційна різдвяна прикраса з хвойних гілок, доповнена натуральним декором. Створить атмосферу затишку та допоможе відчути наближення Різдва.",
         "cs": "Adventní věnec s červenými svíčkami je tradiční vánoční dekorace z jehličnatých větví, doplněná přírodními ozdobami. Vnese do vašeho domova útulnou atmosféru a kouzlo blížících se Vánoc."
       }
+    },
+    {
+      "id": "vanocni-aranzma-v-drevenem-kvetinaci",
+      "img": "assets/img/gallery/40",
+      "name": {
+        "cs": "Vánoční aranžmá v dřevěném květináči",
+        "uk": "Рідзвяна композиція в кашпо з дерева"
+      },
+      "flowers": {
+        "cs": "eukalyptus · větve nobilisu · přírodní dekorace · svíčky",
+        "uk": "евкаліпт · гілки нобелісу  · натуральний декор · свічки"
+      },
+      "alt": {
+        "cs": "Vánoční aranžmá v dřevěném květináči",
+        "uk": "Рідзвяна композиція в кашпо з дерева"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 1 300 Kč",
+        "uk": "1 000 – 1 300 Kč"
+      },
+      "occasions": [
+        "1-000-2-000-kc",
+        "vanoce"
+      ],
+      "tag": "season",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Різдвяна композиція в кашпо з евкаліптом — витончене поєднання хвойних гілок, свіжого евкаліпта та натурального декору. Доповнена свічками, вона створить атмосферу затишку й різдвяного тепла.",
+        "cs": "Vánoční aranžmá v květináči s eukalyptem je elegantní kombinací jehličnatých větví, svěžího eukalyptu a přírodních dekorací. Doplněné svíčkami vytvoří atmosféru útulnosti a vánoční pohody."
+      }
     }
   ]
 }
