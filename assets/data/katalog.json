@@ -2420,6 +2420,39 @@
         "uk": "Весільний букет «Delicate Beauty» — ніжне поєднання троянд White O’Hara, гвоздик, антуріумів, гортензій та еустом. Гармонія витончених форм і текстур створює елегантну композицію, що підкреслить красу образу нареченої.",
         "cs": "Svatební kytice „Delicate Beauty“ je něžnou kombinací růží White O’Hara, karafiátů, anturií, hortenzií a eustom. Harmonie elegantních tvarů a struktur vytváří půvabné aranžmá, které podtrhne krásu nevěsty."
       }
+    },
+    {
+      "id": "svatebni-kytice-white-romance",
+      "img": "assets/img/gallery/svatebni-52",
+      "name": {
+        "cs": "Svatební kytice „White Romance“",
+        "uk": "Весільний букет \"White Romance\""
+      },
+      "flowers": {
+        "cs": "eustomy · růže Playa Blanca · trsové růže · hledíky",
+        "uk": "еустоми· троянди playa blanca  · кущова троянда· антірінум"
+      },
+      "alt": {
+        "cs": "Svatební kytice „White Romance“",
+        "uk": "Весільний букет \"White Romance\""
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 800– 2 000 Kč",
+        "uk": "1 800– 2 000 Kč"
+      },
+      "occasions": [
+        "1-000-2-000-kc",
+        "svatba"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет «White Romance» — ніжне поєднання еустом, троянд Playa Blanca, кущових троянд та антиринуму. Легка й витончена композиція, сповнена романтики, що гармонійно доповнить образ нареченої.",
+        "cs": "Svatební kytice „White Romance“ je něžnou kombinací eustom, růží Playa Blanca, trsových růží a hledíků. Lehké a elegantní aranžmá plné romantiky, které dokonale doplní vzhled nevěsty."
+      }
     }
   ]
 }
