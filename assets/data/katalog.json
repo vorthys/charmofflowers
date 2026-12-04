@@ -757,7 +757,7 @@
     },
     {
       "id": "trendy-dopaminova-svatebni-kytice",
-      "img": "assets/img/gallery/kytice-26",
+      "img": "assets/img/gallery/svatebni-53",
       "w": 1120,
       "h": 1400,
       "name": {
@@ -774,13 +774,12 @@
       },
       "tier": "t3",
       "price": {
-        "cs": "od 2 000 Kč",
-        "uk": "від 2 000 Kč"
+        "cs": "od 2 300 Kč",
+        "uk": "від 2 300 Kč"
       },
       "occasions": [
         "svatba",
-        "od-2-000-kc",
-        "mix-kytic"
+        "od-2-000-kc"
       ],
       "tag": "wedding",
       "cat": "kytice",
@@ -2388,6 +2387,32 @@
         "uk": "Весільний букет із білої гортензії — втілення ніжності, легкості та природної елегантності. Об’ємні суцвіття створюють витончену композицію, яка гармонійно доповнить образ нареченої.",
         "cs": "Svatební kytice z bílé hortenzie je ztělesněním něhy, lehkosti a přirozené elegance. Bohatá květenství vytvářejí půvabné aranžmá, které dokonale doplní vzhled nevěsty."
       }
+    },
+    {
+      "id": "nova-kytice-1796396387601",
+      "img": "",
+      "name": {
+        "cs": "",
+        "uk": ""
+      },
+      "flowers": {
+        "cs": "",
+        "uk": ""
+      },
+      "alt": {
+        "cs": "",
+        "uk": ""
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad"
     }
   ]
 }
