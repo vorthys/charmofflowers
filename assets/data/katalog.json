@@ -1763,14 +1763,14 @@
     },
     {
       "id": "kytice-tenderness",
-      "img": "",
+      "img": "assets/img/gallery/29",
       "name": {
         "cs": "Kytice \"Tenderness\"",
         "uk": "Букет \"Tenderness\""
       },
       "flowers": {
-        "cs": "",
-        "uk": ""
+        "cs": "růže · trsová růže · eustoma · hortenzie",
+        "uk": "троянда · кущова троянда· еустома· гортензія"
       },
       "alt": {
         "cs": "Kytice \"Tenderness\"",
@@ -1778,14 +1778,21 @@
       },
       "tier": "t2",
       "price": {
-        "cs": "1 000 – 2 000 Kč",
-        "uk": "1 000 – 2 000 Kč"
+        "cs": "1 500– 2 000 Kč",
+        "uk": "1 500– 2 000 Kč"
       },
-      "occasions": [],
+      "occasions": [
+        "1-000-2-000-kc",
+        "mix-kytic"
+      ],
       "tag": "",
       "cat": "kytice",
       "visible": true,
-      "avail": "sklad"
+      "avail": "pre3",
+      "desc": {
+        "uk": "Букет «Tenderness» — втілення ніжності, легкості та романтичного настрою. Поєднання класичних і кущових троянд, витончених еустом та пишних гортензій створює гармонійну композицію з м’якими переходами кольорів і різноманіттям фактур. Ідеальний вибір для особливих моментів, щирих привітань або ніжного знаку уваги.",
+        "cs": "Kytice „Tenderness“ je ztělesněním něhy, lehkosti a romantické nálady. Kombinace klasických a trsových růží, elegantních eustom a bohatých hortenzií vytváří harmonické aranžmá s jemnými barevnými přechody a rozmanitými strukturami. Ideální volba pro výjimečné chvíle, upřímná blahopřání nebo jako něžné gesto pozornosti."
+      }
     }
   ]
 }
