@@ -1632,7 +1632,7 @@
     },
     {
       "id": "jemna-michana-kytice-z-ruzi-a-chryzantem",
-      "img": "assets/img/gallery/kytice-25",
+      "img": "assets/img/gallery/25",
       "name": {
         "cs": "Jemná míchaná kytice z růží a chryzantém",
         "uk": "Ніжний мікс букет з троянд та гортензій"
@@ -1760,6 +1760,32 @@
         "uk": "Букет мікс квітів із лілією — ніжна та елегантна композиція, що поєднує виразну красу лілій, тендітність еустом і пишність гортензій. Гармонійне поєднання квітів створює об’ємний та водночас легкий образ. Чудовий вибір для особливого привітання, приємного сюрпризу або подарунка, який подарує щирі емоції.",
         "cs": "**Українською**\n\nБукет мікс квітів із лілією — ніжна та елегантна композиція, що поєднує виразну красу лілій, тендітність еустом і пишність гортензій. Гармонійне поєднання квітів створює об’ємний та водночас легкий образ. Чудовий вибір для особливого привітання, приємного сюрпризу або подарунка, який подарує щирі емоції.\n\n**Чеською**\n\nMíchaná kytice květin s lilií je jemné a elegantní aranžmá, které spojuje výraznou krásu lilií, něžnost eustom a bohatost hortenzií. Harmonická kombinace květin vytváří bohatý, a přesto vzdušný vzhled. Skvělá volba pro výjimečné blahopřání, milé překvapení nebo dárek, který vykouzlí upřímnou radost."
       }
+    },
+    {
+      "id": "kytice-tenderness",
+      "img": "",
+      "name": {
+        "cs": "Kytice \"Tenderness\"",
+        "uk": "Букет \"Tenderness\""
+      },
+      "flowers": {
+        "cs": "",
+        "uk": ""
+      },
+      "alt": {
+        "cs": "Kytice \"Tenderness\"",
+        "uk": "Букет \"Tenderness\""
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "sklad"
     }
   ]
 }
