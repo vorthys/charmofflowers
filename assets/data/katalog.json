@@ -2552,6 +2552,39 @@
         "uk": "Букет «Endless Love» поєднує розкішні троянди White O’Hara, запашну матіолу, тендітні еустоми та виразний амарант. Ніжні відтінки й цікава гра фактур створюють романтичну композицію з особливим характером.",
         "cs": "Kytice „Endless Love“ spojuje nádherné růže White O’Hara, voňavou matthiolu, jemné eustomy a výrazný amarant. Jemné odstíny a zajímavá hra struktur vytvářejí romantické aranžmá s osobitým charakterem."
       }
+    },
+    {
+      "id": "svatebni-kytice-blooming-love",
+      "img": "assets/img/gallery/svatebni-58",
+      "name": {
+        "cs": "Svatební kytice „Blooming Love“",
+        "uk": "Весільний букет \"Blooming Love\""
+      },
+      "flowers": {
+        "cs": "pivoňky · frézie",
+        "uk": "піони · фрезія"
+      },
+      "alt": {
+        "cs": "Svatební kytice „Blooming Love“",
+        "uk": "Весільний букет \"Blooming Love\""
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 3 500 Kč",
+        "uk": "від 3 500 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "od-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Букет «Blooming Love» — ніжне поєднання пишних півоній та ароматної фрезії. Легка, романтична композиція, у якій природна краса квітів говорить сама за себе.",
+        "cs": "Kytice „Blooming Love“ je něžnou kombinací bohatých pivoněk a voňavých frézií. Lehké a romantické aranžmá, ve kterém přirozená krása květin vyniká sama o sobě."
+      }
     }
   ]
 }
