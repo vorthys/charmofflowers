@@ -2519,6 +2519,39 @@
         "uk": "Весільний букет «Marshmallow Kiss» — ніжне поєднання пишних жоржин, витончених еустом та антиринуму. Повітряна композиція з легким солодким настроєм, що додасть образу нареченої особливої чарівності.",
         "cs": "Svatební kytice „Marshmallow Kiss“ je něžnou kombinací bohatých jiřin, elegantních eustom a hledíků. Vzdušné aranžmá s jemně sladkým nádechem, které dodá nevěstě jedinečné kouzlo."
       }
+    },
+    {
+      "id": "svatebni-kytice-endless-love",
+      "img": "assets/img/gallery/svatebni-57",
+      "name": {
+        "cs": "Svatební kytice „Endless Love“",
+        "uk": "Весільний букет \"Еndless love\""
+      },
+      "flowers": {
+        "cs": "růže White O’Hara · matthiola · eustoma · amarant",
+        "uk": "троянди White O'Hara  · матіола· еустома· амарант"
+      },
+      "alt": {
+        "cs": "Svatební kytice „Endless Love“",
+        "uk": "Весільний букет \"Еndless love\""
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 200 Kč",
+        "uk": "від 2 200 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "od-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Букет «Endless Love» поєднує розкішні троянди White O’Hara, запашну матіолу, тендітні еустоми та виразний амарант. Ніжні відтінки й цікава гра фактур створюють романтичну композицію з особливим характером.",
+        "cs": "Kytice „Endless Love“ spojuje nádherné růže White O’Hara, voňavou matthiolu, jemné eustomy a výrazný amarant. Jemné odstíny a zajímavá hra struktur vytvářejí romantické aranžmá s osobitým charakterem."
+      }
     }
   ]
 }
