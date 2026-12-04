@@ -2322,6 +2322,39 @@
         "uk": "Весільний букет із білих еустом — втілення ніжності, легкості та елегантності. Витончені квіти створюють романтичну композицію, яка гармонійно доповнить образ нареченої.",
         "cs": "Svatební kytice z bílých eustom je ztělesněním něhy, lehkosti a elegance. Jemné květiny vytvářejí romantické aranžmá, které dokonale doplní vzhled nevěsty."
       }
+    },
+    {
+      "id": "svatebni-kytice-ivory-dream",
+      "img": "assets/img/gallery/svatebni-50",
+      "name": {
+        "cs": "Svatební kytice \"Ivory Dream\"",
+        "uk": "Весільний букет \"Ivory Dream\""
+      },
+      "flowers": {
+        "cs": "kaly · růže · anthurium · orchidej",
+        "uk": "кали · троянди  · антуріум · орхідея"
+      },
+      "alt": {
+        "cs": "Svatební kytice \"Ivory Dream\"",
+        "uk": "Весільний букет \"Ivory Dream\""
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 700 Kč",
+        "uk": "від 2 700 Kč"
+      },
+      "occasions": [
+        "svatba",
+        "od-2-000-kc"
+      ],
+      "tag": "wedding",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Весільний букет «Ivory Dream» — вишукана композиція з кал, троянд, антуріумів та орхідей. Поєднання елегантних форм і ніжних квітів створює сучасний та розкішний образ нареченої.",
+        "cs": "Svatební kytice „Ivory Dream“ je elegantní aranžmá z kal, růží, anturií a orchidejí. Spojení výrazných tvarů a jemných květin vytváří moderní a luxusní vzhled nevěsty."
+      }
     }
   ]
 }
