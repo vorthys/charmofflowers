@@ -1992,6 +1992,39 @@
         "uk": "Квітковий бокс «Blue & White» — елегантне поєднання синіх і білих троянд, що створює вишукану гармонію кольорів. Стильний подарунок для особливих моментів.",
         "cs": "Květinový box „Blue & White“ je elegantní kombinací modrých a bílých růží, které společně vytvářejí nádhernou barevnou harmonii. Stylový dárek pro výjimečné chvíle."
       }
+    },
+    {
+      "id": "vanocni-aranzma-v-kvetinaci",
+      "img": "assets/img/gallery/36",
+      "name": {
+        "cs": "Vánoční aranžmá v květináči",
+        "uk": "Рідзвяна композиція в кашпо"
+      },
+      "flowers": {
+        "cs": "borovicové větve · větve nobilisu · přírodní dekorace · svíčky",
+        "uk": "гілки сосни · гілки нобелісу · натуральний декор · свічки"
+      },
+      "alt": {
+        "cs": "Vánoční aranžmá v květináči",
+        "uk": "Рідзвяна композиція в кашпо"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000-1 500 Kč",
+        "uk": "1 000-1 500 Kč"
+      },
+      "occasions": [
+        "1-000-2-000-kc",
+        "vanoce"
+      ],
+      "tag": "season",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Різдвяна композиція в кашпо — затишне поєднання хвойних гілок, натурального декору та свічок. Стильна прикраса, що наповнить оселю теплом і святковою атмосферою.",
+        "cs": "Vánoční aranžmá v květináči je útulnou kombinací jehličnatých větví, přírodních dekorací a svíček. Stylová ozdoba, která vnese do vašeho domova teplo a sváteční atmosféru."
+      }
     }
   ]
 }
