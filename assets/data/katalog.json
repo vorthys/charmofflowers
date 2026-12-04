@@ -1727,6 +1727,39 @@
         "uk": "Ніжні еустоми — втілення легкості, витонченості та природної краси. Їхні делікатні пелюстки й тендітні бутони створюють повітряний та романтичний образ. Букет з еустом стане чудовим подарунком для особливих моментів, щирих привітань або просто приємним знаком уваги для близької людини.\n*ціна букету може змінюватися залежно від кількості квітів",
         "cs": "Jemné eustomy jsou symbolem lehkosti, elegance a přirozené krásy. Jejich něžné okvětní lístky a drobná poupata vytvářejí vzdušný a romantický vzhled. Kytice z eustom bude krásným dárkem pro výjimečné chvíle, upřímná blahopřání nebo jen jako milá pozornost pro někoho blízkého.\n*сena kytice se může lišit v závislosti na počtu květin."
       }
+    },
+    {
+      "id": "michana-kytice-kvetin-s-lilii",
+      "img": "assets/img/gallery/28",
+      "name": {
+        "cs": "Míchaná kytice květin s lilií",
+        "uk": "Букет мікс квітів з лілією"
+      },
+      "flowers": {
+        "cs": "lilie · eustoma · hortenzie",
+        "uk": "лілія· еустома· гортензія"
+      },
+      "alt": {
+        "cs": "Míchaná kytice květin s lilií",
+        "uk": "Букет мікс квітів з лілією"
+      },
+      "tier": "t1",
+      "price": {
+        "cs": "do 1 000 Kč",
+        "uk": "до 1 000 Kč"
+      },
+      "occasions": [
+        "do-1-000-kc",
+        "mix-kytic"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Букет мікс квітів із лілією — ніжна та елегантна композиція, що поєднує виразну красу лілій, тендітність еустом і пишність гортензій. Гармонійне поєднання квітів створює об’ємний та водночас легкий образ. Чудовий вибір для особливого привітання, приємного сюрпризу або подарунка, який подарує щирі емоції.",
+        "cs": "**Українською**\n\nБукет мікс квітів із лілією — ніжна та елегантна композиція, що поєднує виразну красу лілій, тендітність еустом і пишність гортензій. Гармонійне поєднання квітів створює об’ємний та водночас легкий образ. Чудовий вибір для особливого привітання, приємного сюрпризу або подарунка, який подарує щирі емоції.\n\n**Чеською**\n\nMíchaná kytice květin s lilií je jemné a elegantní aranžmá, které spojuje výraznou krásu lilií, něžnost eustom a bohatost hortenzií. Harmonická kombinace květin vytváří bohatý, a přesto vzdušný vzhled. Skvělá volba pro výjimečné blahopřání, milé překvapení nebo dárek, který vykouzlí upřímnou radost."
+      }
     }
   ]
 }
