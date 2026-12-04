@@ -1331,18 +1331,18 @@
       }
     },
     {
-      "id": "jemne-ruzova-michana-kytice",
+      "id": "jemne-ruzova-michana-kytice-kvetin",
       "img": "assets/img/gallery/12",
       "name": {
-        "cs": "Jemně růžová míchaná kytice",
+        "cs": "Jemně růžová míchaná kytice květin",
         "uk": "Ніжно-рожевий букет мікс квітів "
       },
       "flowers": {
-        "cs": "Chryzantéma · trsová růže · eustoma · hortenzie · anturie",
-        "uk": "хризантема · кущова троянда· еустома · гортензія · антуріум"
+        "cs": "chryzantéma · trsová růže · růže · asparágus",
+        "uk": "хризантема · кущова троянда· гортензія· антуріум · еустома "
       },
       "alt": {
-        "cs": "Jemně růžová míchaná kytice",
+        "cs": "Jemně růžová míchaná kytice květin",
         "uk": "Ніжно-рожевий букет мікс квітів "
       },
       "tier": "t2",
