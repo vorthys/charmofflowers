@@ -1530,19 +1530,19 @@
       }
     },
     {
-      "id": "jemny-mix-kvetin-v-boxu",
+      "id": "ruze-a-eustomy-v-boxu",
       "img": "assets/img/gallery/21",
       "name": {
-        "cs": "Jemný mix květin v boxu",
-        "uk": "Ніжний мікс квітів у боксі"
+        "cs": "Růže a eustomy v boxu",
+        "uk": "Троянди та еустоми у боксі"
       },
       "flowers": {
         "cs": "růže · eukalyptus · eustomy",
         "uk": "троянда· евкаліпт· еустоми"
       },
       "alt": {
-        "cs": "Jemný mix květin v boxu",
-        "uk": "Ніжний мікс квітів у боксі"
+        "cs": "Růže a eustomy v boxu",
+        "uk": "Троянди та еустоми у боксі"
       },
       "tier": "t3",
       "price": {
