@@ -1859,6 +1859,38 @@
         "uk": "Букет з чарівних кущових троянд однойменного сорту. Їхні пишні суцвіття та витончений рожевий відтінок створюють романтичний і водночас елегантний образ. Чудовий вибір для привітання, особливого подарунка або просто приємного знаку уваги.\n*ціна букету може змінюватися залежно від кількості квітів",
         "cs": "Kytice z půvabných trsových růží stejnojmenné odrůdy. Jejich bohatá květenství a elegantní růžový odstín vytvářejí romantický a zároveň sofistikovaný vzhled. Skvělá volba k narozeninám, jako výjimečný dárek nebo jen tak pro radost.\n*сena kytice se může lišit v závislosti na počtu květin."
       }
+    },
+    {
+      "id": "vanocni-aranzma-v-boxu-christmas-elegance",
+      "img": "assets/img/gallery/32",
+      "name": {
+        "cs": "Vánoční aranžmá v boxu \"Christmas Elegance\"",
+        "uk": "Різдвяна композиція в боксі \"Christmas Elegance\""
+      },
+      "flowers": {
+        "cs": "růže · ilex · amarylis · karafiát · exotické květiny",
+        "uk": "троянди · ілекс  · амариліс· гвоздика · екзотичні квіти"
+      },
+      "alt": {
+        "cs": "Vánoční aranžmá v boxu \"Christmas Elegance\"",
+        "uk": "Різдвяна композиція в боксі \"Christmas Elegance\""
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "vanoce"
+      ],
+      "tag": "season",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Різдвяна композиція «Christmas Elegance» — вишукане поєднання троянд, амарилісу, гвоздик та ілексу. Стильна святкова прикраса, що додасть вашому інтер’єру особливої атмосфери Різдва.",
+        "cs": "Vánoční aranžmá „Christmas Elegance“ je elegantní kombinací růží, amarylisu, karafiátů a ilexu. Stylová vánoční dekorace, která vnese do vašeho interiéru kouzelnou sváteční atmosféru."
+      }
     }
   ]
 }
