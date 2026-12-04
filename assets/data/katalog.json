@@ -1662,6 +1662,39 @@
         "uk": "Ніжний мікс-букет із троянд та хризантем — витончена композиція, що поєднує різноманіття квітів, відтінків і фактур. Чудовий вибір для особливого привітання, приємного сюрпризу або подарунка без особливого приводу.",
         "cs": "Jemná míchaná kytice z růží a chryzantém je elegantní aranžmá, které spojuje rozmanité květiny, odstíny a struktury. Romantické růže, bohaté hortenzie, výrazné jiřiny a jemné chryzantémy, karafiáty a eustomy vytvářejí harmonickou kytici plnou lehkosti a něhy. Skvělá volba pro výjimečné blahopřání, milé překvapení nebo dárek jen tak pro radost."
       }
+    },
+    {
+      "id": "kytice-pink",
+      "img": "assets/img/gallery/26",
+      "name": {
+        "cs": "Kytice \"Pink\"",
+        "uk": "Букет \"Pink\""
+      },
+      "flowers": {
+        "cs": "růže · trsová růže · anthurium · gerbera · chryzantéma",
+        "uk": "троянда · кущова троянда · антуріум· гербера· хризантема "
+      },
+      "alt": {
+        "cs": "Kytice \"Pink\"",
+        "uk": "Букет \"Pink\""
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc",
+        "mix-kytic"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Букет «Pink» — яскрава та стильна композиція, у якій поєднуються ніжність і виразність. Різноманіття форм і фактур створює особливий характер букета, який стане чудовим подарунком для привітання, особливої події або приємного сюрпризу.",
+        "cs": "Kytice „Pink“ je výrazné a stylové aranžmá, které spojuje jemnost a originalitu. Různorodost tvarů a struktur dodává kytici osobitý charakter. Bude krásným dárkem k narozeninám, výjimečné příležitosti nebo jen tak pro radost."
+      }
     }
   ]
 }
