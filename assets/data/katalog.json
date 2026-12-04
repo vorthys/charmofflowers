@@ -1925,6 +1925,39 @@
         "uk": "Екзотичний мікс у боксі — яскрава та стильна композиція, що поєднує троянди, ароматну фрезію, хризантеми, еустоми та незвичайні екзотичні квіти. Оригінальний подарунок для особливих моментів і приємних емоцій.",
         "cs": "Exotický mix květin v boxu je pestré a stylové aranžmá, které spojuje růže, voňavé frézie, chryzantémy, eustomy a nevšední exotické květiny. Originální dárek pro výjimečné chvíle a radostné okamžiky."
       }
+    },
+    {
+      "id": "vanocni-interierove-aranzma",
+      "img": "assets/img/gallery/34",
+      "name": {
+        "cs": "Vánoční interiérové aranžmá",
+        "uk": "Різдвяна інтер'єрна композиція"
+      },
+      "flowers": {
+        "cs": "exotické květiny · borovicové větve · větve nobilisu · ilex · přírodní dekorace",
+        "uk": "екзотичні квіти· гілки сосни · гілки нобелісу · ілекс · натуральний декор"
+      },
+      "alt": {
+        "cs": "Vánoční interiérové aranžmá",
+        "uk": "Різдвяна інтер'єрна композиція"
+      },
+      "tier": "t2",
+      "price": {
+        "cs": "1 000 – 2 000 Kč",
+        "uk": "1 000 – 2 000 Kč"
+      },
+      "occasions": [
+        "1-000-2-000-kc",
+        "vanoce"
+      ],
+      "tag": "season",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Різдвяна інтер’єрна композиція — гармонійне поєднання екзотичних квітів, хвойних гілок та натурального декору. Стильна святкова прикраса, що додасть вашому простору затишку й особливої атмосфери Різдва.",
+        "cs": "Vánoční interiérové aranžmá je harmonickou kombinací exotických květin, jehličnatých větví a přírodních dekorací. Stylová sváteční ozdoba, která vnese do vašeho prostoru útulnost a jedinečnou vánoční atmosféru."
+      }
     }
   ]
 }
