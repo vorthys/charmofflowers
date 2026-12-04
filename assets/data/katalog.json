@@ -1793,6 +1793,39 @@
         "uk": "Букет «Tenderness» — втілення ніжності, легкості та романтичного настрою. Поєднання класичних і кущових троянд, витончених еустом та пишних гортензій створює гармонійну композицію з м’якими переходами кольорів і різноманіттям фактур. Ідеальний вибір для особливих моментів, щирих привітань або ніжного знаку уваги.",
         "cs": "Kytice „Tenderness“ je ztělesněním něhy, lehkosti a romantické nálady. Kombinace klasických a trsových růží, elegantních eustom a bohatých hortenzií vytváří harmonické aranžmá s jemnými barevnými přechody a rozmanitými strukturami. Ideální volba pro výjimečné chvíle, upřímná blahopřání nebo jako něžné gesto pozornosti."
       }
+    },
+    {
+      "id": "kytice-blue-romance",
+      "img": "assets/img/gallery/30",
+      "name": {
+        "cs": "Kytice \"Blue Romance\"",
+        "uk": "Букет \"Blue Romance\""
+      },
+      "flowers": {
+        "cs": "trsové růže · hortenzie",
+        "uk": "кущові троянди  · гортензії"
+      },
+      "alt": {
+        "cs": "Kytice \"Blue Romance\"",
+        "uk": "Букет \"Blue Romance\""
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 000 Kč",
+        "uk": "від 2 000 Kč"
+      },
+      "occasions": [
+        "mix-kytic",
+        "od-2-000-kc"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Букет «Blue Romance» — ніжне поєднання блакитних гортензій і персикових кущових троянд, що створює вишукану гармонію кольорів. Об’ємні гортензії додають композиції легкості та свіжості, а ніжні троянди — тепла й романтичного настрою. Елегантний букет для особливих моментів, щирих привітань або красивого прояву уваги.",
+        "cs": "Kytice „Blue Romance“ je něžnou kombinací modrých hortenzií a meruňkových trsových růží, které společně vytvářejí elegantní barevnou harmonii. Bohaté hortenzie dodávají kytici lehkost a svěžest, zatímco jemné růže přinášejí teplo a romantickou atmosféru. Elegantní kytice pro výjimečné chvíle, upřímná blahopřání nebo krásné gesto pozornosti."
+      }
     }
   ]
 }
