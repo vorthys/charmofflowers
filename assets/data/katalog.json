@@ -2025,6 +2025,39 @@
         "uk": "Різдвяна композиція в кашпо — затишне поєднання хвойних гілок, натурального декору та свічок. Стильна прикраса, що наповнить оселю теплом і святковою атмосферою.",
         "cs": "Vánoční aranžmá v květináči je útulnou kombinací jehličnatých větví, přírodních dekorací a svíček. Stylová ozdoba, která vnese do vašeho domova teplo a sváteční atmosféru."
       }
+    },
+    {
+      "id": "vanocni-aranzma-v-krabicce",
+      "img": "assets/img/gallery/37",
+      "name": {
+        "cs": "Vánoční aranžmá v krabičce",
+        "uk": "Рідзвяна композиція в коробці"
+      },
+      "flowers": {
+        "cs": "borovicové větve · větve nobilisu · ilex · přírodní dekorace · svíčky",
+        "uk": "гілки сосни · гілки нобелісу  · ілекс · натуральний декор · свічки"
+      },
+      "alt": {
+        "cs": "Vánoční aranžmá v krabičce",
+        "uk": "Рідзвяна композиція в коробці"
+      },
+      "tier": "t1",
+      "price": {
+        "cs": "800- 1 000 Kč",
+        "uk": "800- 1 000 Kč"
+      },
+      "occasions": [
+        "vanoce",
+        "do-1-000-kc"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Різдвяна композиція в коробці — гармонійне поєднання хвойних гілок, яскравого ілексу, натурального декору та свічок. Створить затишну атмосферу й стане красивою прикрасою святкового інтер’єру.",
+        "cs": "Vánoční aranžmá v krabičce je harmonickou kombinací jehličnatých větví, výrazného ilexu, přírodních dekorací a svíček. Vytvoří útulnou atmosféru a krásně ozdobí váš sváteční interiér."
+      }
     }
   ]
 }
