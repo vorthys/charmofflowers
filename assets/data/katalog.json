@@ -1695,6 +1695,38 @@
         "uk": "Букет «Pink» — яскрава та стильна композиція, у якій поєднуються ніжність і виразність. Різноманіття форм і фактур створює особливий характер букета, який стане чудовим подарунком для привітання, особливої події або приємного сюрпризу.",
         "cs": "Kytice „Pink“ je výrazné a stylové aranžmá, které spojuje jemnost a originalitu. Různorodost tvarů a struktur dodává kytici osobitý charakter. Bude krásným dárkem k narozeninám, výjimečné příležitosti nebo jen tak pro radost."
       }
+    },
+    {
+      "id": "jemne-eustomy-25-ks",
+      "img": "assets/img/gallery/27",
+      "name": {
+        "cs": "Jemné eustomy (25 ks)",
+        "uk": "Ніжні еустоми (25 шт)"
+      },
+      "flowers": {
+        "cs": "eustomy",
+        "uk": "еустоми"
+      },
+      "alt": {
+        "cs": "Jemné eustomy",
+        "uk": "Ніжні еустоми"
+      },
+      "tier": "t3",
+      "price": {
+        "cs": "od 2 500 Kč",
+        "uk": "від 2 500 Kč"
+      },
+      "occasions": [
+        "od-2-000-kc"
+      ],
+      "tag": "",
+      "cat": "kytice",
+      "visible": true,
+      "avail": "pre3",
+      "desc": {
+        "uk": "Ніжні еустоми — втілення легкості, витонченості та природної краси. Їхні делікатні пелюстки й тендітні бутони створюють повітряний та романтичний образ. Букет з еустом стане чудовим подарунком для особливих моментів, щирих привітань або просто приємним знаком уваги для близької людини.\n*ціна букету може змінюватися залежно від кількості квітів",
+        "cs": "Jemné eustomy jsou symbolem lehkosti, elegance a přirozené krásy. Jejich něžné okvětní lístky a drobná poupata vytvářejí vzdušný a romantický vzhled. Kytice z eustom bude krásným dárkem pro výjimečné chvíle, upřímná blahopřání nebo jen jako milá pozornost pro někoho blízkého.\n*сena kytice se může lišit v závislosti na počtu květin."
+      }
     }
   ]
 }
